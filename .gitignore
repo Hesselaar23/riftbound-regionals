@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local tooling / OS
+.DS_Store
+.claude/settings.local.json
+
+# Vite build caches (the committed web/dist is force-added — see wrangler.jsonc)
+web/dist-ssr/
+*.local

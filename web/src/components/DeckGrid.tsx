@@ -1,0 +1,112 @@
+import { useMemo, useState } from "react";
+import type { Deck, EventMeta } from "@/types";
+import { Card } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
+import { baseLegend } from "@/lib/events";
+import { TierBadge } from "./TierBadge";
+import { DeckDialog } from "./DeckDialog";
+import { Search } from "lucide-react";
+
+function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
+  const [legendName, ...rest] = deck.legend.split(",");
+  const legendSub = rest.join(",").trim();
+  return (
+    <Card
+      onClick={onClick}
+      className="relative cursor-pointer overflow-hidden p-4 gap-0 transition-all hover:-translate-y-0.5 hover:border-ring/60 hover:shadow-lg"
+    >
+      <TierBadge tier={deck.tier} className="absolute top-0 right-0 rounded-none rounded-bl-lg">
+        {deck.placement}
+      </TierBadge>
+      <div className="text-xs font-bold text-muted-foreground">
+        {deck.overallRank ? `#${deck.overallRank} overall` : "Notable deck"}
+      </div>
+      <div className="mt-1 pr-14 text-lg font-extrabold leading-tight">{legendName}</div>
+      {legendSub && <div className="text-xs font-semibold text-muted-foreground">{legendSub}</div>}
+      <div className="mt-2 text-sm font-semibold rb-teal">▸ {deck.player}</div>
+      <div className="mt-2.5 flex gap-3 text-[11px] text-muted-foreground">
+        <span>{deck.counts.main} main</span>
+        <span>{deck.counts.battlefields} battlefields</span>
+        <span>{deck.counts.sideboard} side</span>
+      </div>
+    </Card>
+  );
+}
+
+export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventMeta }) {
+  const [q, setQ] = useState("");
+  const [legend, setLegend] = useState("");
+  const [active, setActive] = useState<Deck | null>(null);
+  const [open, setOpen] = useState(false);
+
+  const legends = useMemo(
+    () => [...new Set(decks.map((d) => baseLegend(d.legend)))].sort(),
+    [decks]
+  );
+
+  const filtered = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    return decks.filter((d) => {
+      if (legend && baseLegend(d.legend) !== legend) return false;
+      if (needle && !`${d.player} ${d.legend} ${d.champion}`.toLowerCase().includes(needle)) return false;
+      return true;
+    });
+  }, [decks, q, legend]);
+
+  return (
+    <section className="space-y-4">
+      <div>
+        <h2 className="text-lg font-semibold">Decklists</h2>
+        <p className="text-sm text-muted-foreground">
+          Full published lists — click any deck for main, battlefields, rune pool &amp; sideboard. Sorted by finish.
+        </p>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-3">
+        <div className="relative flex-1 min-w-[220px]">
+          <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+          <Input
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="Search by player or legend…"
+            className="pl-9"
+          />
+        </div>
+        <span className="text-sm text-muted-foreground">{filtered.length} deck{filtered.length === 1 ? "" : "s"}</span>
+      </div>
+
+      <div className="flex flex-wrap gap-1.5">
+        <FilterChip label="All legends" active={legend === ""} onClick={() => setLegend("")} />
+        {legends.map((l) => (
+          <FilterChip key={l} label={l} active={legend === l} onClick={() => setLegend(l)} />
+        ))}
+      </div>
+
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-3">
+        {filtered.map((d) => (
+          <DeckTile key={d.id} deck={d} onClick={() => { setActive(d); setOpen(true); }} />
+        ))}
+      </div>
+      {filtered.length === 0 && <p className="py-10 text-center text-muted-foreground">No decks match.</p>}
+
+      <DeckDialog deck={active} event={event} open={open} onOpenChange={setOpen} />
+    </section>
+  );
+}
+
+function FilterChip({ label, active, onClick }: { label: string; active: boolean; onClick: () => void }) {
+  return (
+    <Badge
+      variant={active ? "default" : "outline"}
+      onClick={onClick}
+      className={cn(
+        "cursor-pointer rounded-full px-3 py-1 text-xs font-medium transition-colors",
+        active ? "bg-[var(--rb-teal)] text-[#042a26] hover:bg-[var(--rb-teal)]" : "hover:text-foreground"
+      )}
+    >
+      {label}
+    </Badge>
+  );
+}

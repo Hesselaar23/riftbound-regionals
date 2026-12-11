@@ -1,0 +1,9 @@
+// Cloudflare Workers config: serve the built static site in ./web/dist (no build step on Cloudflare's side).
+// Rebuild locally with `cd web && npm run build`, then commit web/dist and push to main.
+{
+  "name": "riftbound-regionals",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./web/dist"
+  }
+}

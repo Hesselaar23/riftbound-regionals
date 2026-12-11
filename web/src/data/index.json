@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-11T10:50:46.473Z",
+  "events": [
+    {
+      "slug": "vegas-rc",
+      "name": "North American Regional Championship",
+      "kind": "championship",
+      "date": "2026-12-11",
+      "dateRange": "Dec 11–13, 2026",
+      "location": "Las Vegas Convention Center, NV, USA",
+      "live": true,
+      "decksHidden": true,
+      "players": 391,
+      "publishedDecks": null,
+      "champion": null,
+      "source": "Riftbound Organized Play — official event page",
+      "sourceUrl": "https://playriftbound.com/en-US/events/117670866933751199"
+    },
+    {
+      "slug": "utrecht-rq",
+      "name": "Utrecht Regional Qualifier",
+      "kind": "rq",
+      "date": "2026-06-14",
+      "dateRange": null,
+      "location": "Utrecht, Netherlands",
+      "live": false,
+      "decksHidden": false,
+      "players": null,
+      "publishedDecks": 40,
+      "champion": {
+        "player": "Squirtle",
+        "legend": "Azir, Emperor of the Sands"
+      },
+      "source": "Riftbound Organized Play — Utrecht’s Top Decks",
+      "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/utrechts-top-decks/"
+    },
+    {
+      "slug": "vancouver-rq",
+      "name": "Vancouver Regional Qualifier",
+      "kind": "rq",
+      "date": "2026-06-04",
+      "dateRange": null,
+      "location": "Vancouver, Canada",
+      "live": false,
+      "decksHidden": false,
+      "players": null,
+      "publishedDecks": 42,
+      "champion": {
+        "player": "Alanzq",
+        "legend": "Diana, Scorn of the Moon"
+      },
+      "source": "Riftbound Organized Play — Vancouver’s Top Decks",
+      "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vancouvers-top-decks/"
+    }
+  ]
+}
