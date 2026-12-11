@@ -1,0 +1,154 @@
+#!/usr/bin/env node
+// Daily updater: discover official results articles, scrape the new/changed ones, keep the
+// committed caches in data/, and regenerate the site's data files in web/.
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { parseArticleTables } from './lib/parse.mjs';
+import { INDEX_URL, listResultsArticles, indexTruncated, parseRoster, contentHash } from './lib/official.mjs';
+import { playerKey, suspectDuplicates } from './lib/identity.mjs';
+import { upsertFromArticle } from './lib/registry.mjs';
+import { buildSite } from './lib/site.mjs';
+
+const readJSON = (p, fallback) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback);
+const toText = (x) => JSON.stringify(x, null, 1) + '\n';
+/** Write only when the content differs, so an unchanged run leaves every file untouched. */
+function writeJSON(path, value) {
+  const text = toText(value);
+  if (existsSync(path) && readFileSync(path, 'utf8') === text) return false;
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, text);
+  return true;
+}
+
+/**
+ * @param {{ loadIndexHtml: () => Promise<string>,
+ *   scrapeArticle: (url: string) => Promise<{ title: string, lead: string, published: string|null, tables: string[][][] }>,
+ *   fetchText: (url: string) => Promise<string>, dataDir: string, outDir: string, log: (m: string) => void,
+ *   now?: () => string }} deps
+ */
+export async function runUpdate(deps) {
+  const { loadIndexHtml, scrapeArticle, fetchText, dataDir, outDir, log } = deps;
+  const now = deps.now ?? (() => new Date().toISOString());
+
+  // Nothing is written until the index has loaded and listed articles.
+  const indexHtml = await loadIndexHtml();
+  const listed = listResultsArticles(indexHtml);
+  if (!listed.length) throw new Error('Index lists no results articles — the news page layout probably changed.');
+  if (indexTruncated(indexHtml)) log('warning: the news index has more items than one page shows; older articles may be missed');
+
+  const regPath = join(dataDir, 'events.registry.json');
+  let registry = readJSON(regPath, { entries: [] });
+  const aliases = readJSON(join(dataDir, 'aliases.json'), {});
+  const prefixes = readJSON(join(dataDir, 'team-prefixes.json'), []);
+  const articlesDir = join(dataDir, 'articles');
+
+  const result = { changed: [], added: [], unparseable: [], failed: [], suspects: [] };
+  const pending = [];
+  for (const { slug, url } of listed) {
+    let page;
+    try {
+      page = await scrapeArticle(url);
+    } catch (err) {
+      log(`failed: ${slug} (${err.message}) — keeping the cached version`);
+      result.failed.push(slug);
+      continue;
+    }
+    pending.push({ slug, url, page });
+  }
+  if (result.failed.length === listed.length) throw new Error(`all ${listed.length} articles failed to load`);
+
+  for (const { slug, url, page } of pending) {
+    const cachePath = join(articlesDir, `${slug}.json`);
+    const existing = readJSON(cachePath, null);
+    const parsed = parseArticleTables(page.tables);
+    const hash = contentHash(parsed);
+    const meta = { articleSlug: slug, url, hash, title: page.title, lead: page.lead, published: page.published };
+    if (!parsed.decks.length) {
+      result.unparseable.push(slug);
+      log(`unparseable: ${slug} — ${existing?.status === 'ok' ? 'keeping the cached version' : 'no decks found'}`);
+      if (!existing || (existing.status !== 'ok' && existing.hash !== hash)) {
+        writeJSON(cachePath, { ...meta, status: 'unparseable', ...parsed, capturedAt: now() });
+      }
+    } else if (!existing || existing.hash !== hash || existing.status !== 'ok') {
+      writeJSON(cachePath, { ...meta, status: 'ok', ...parsed, capturedAt: now() });
+      result.changed.push(slug);
+    }
+    const up = upsertFromArticle(registry, { articleSlug: slug, title: page.title, lead: page.lead, published: page.published });
+    if (up.added) {
+      registry = up.registry;
+      result.added.push(slug);
+      log(`new event: ${up.added.name} (${up.added.slug}, ${up.added.kind}) — check data/events.registry.json`);
+    }
+  }
+  if (result.added.length) writeJSON(regPath, registry);
+
+  // Rosters for events with a hand-supplied event id and no roster yet.
+  const rosters = {};
+  for (const e of registry.entries) {
+    const p = join(dataDir, 'rosters', `${e.slug}.json`);
+    if (existsSync(p)) rosters[e.slug] = readJSON(p);
+    else if (e.rosterEventId) {
+      try {
+        const players = parseRoster(await fetchText(`https://playriftbound.com/en-US/events/${e.rosterEventId}`));
+        rosters[e.slug] = { eventId: e.rosterEventId, players };
+        writeJSON(p, rosters[e.slug]);
+        log(`roster: ${e.slug} (${players.length} players)`);
+      } catch (err) {
+        log(`roster failed: ${e.slug} (${err.message})`);
+      }
+    }
+  }
+
+  // Regenerate the site data from every cached article.
+  const articles = {};
+  if (existsSync(articlesDir)) {
+    for (const f of readdirSync(articlesDir).filter((f) => f.endsWith('.json')).sort()) {
+      const a = readJSON(join(articlesDir, f));
+      articles[a.articleSlug] = a;
+    }
+  }
+  const { site, details } = buildSite({ registry, articles, rosters, aliases, prefixes });
+  writeJSON(join(outDir, 'src', 'data', 'site.json'), site);
+  const eventsDir = join(outDir, 'public', 'data', 'events');
+  mkdirSync(eventsDir, { recursive: true });
+  const keep = new Set(details.map((d) => `${d.event.slug}.json`));
+  for (const f of readdirSync(eventsDir)) if (!keep.has(f)) rmSync(join(eventsDir, f));
+  for (const d of details) writeJSON(join(eventsDir, `${d.event.slug}.json`), d);
+
+  const keys = Object.values(articles)
+    .filter((a) => a.status === 'ok')
+    .flatMap((a) => a.decks.map((d) => playerKey(d.player, prefixes, aliases)));
+  result.suspects = suspectDuplicates(keys);
+  for (const [a, b] of result.suspects) log(`possible duplicate: "${a}" ↔ "${b}" (add to data/aliases.json to merge)`);
+  return result;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const { openBrowser } = await import('./scrape.mjs');
+  const browser = await openBrowser();
+  try {
+    const r = await runUpdate({
+      loadIndexHtml: browser.loadIndexHtml,
+      scrapeArticle: browser.scrapeArticle,
+      fetchText: async (url) => {
+        const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0' } });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+      },
+      dataDir: join(root, 'data'),
+      outDir: join(root, 'web'),
+      log: (m) => console.log(m),
+    });
+    console.log(`\nchanged: ${r.changed.length ? r.changed.join(', ') : 'none'}`);
+    console.log(`new events: ${r.added.length ? r.added.join(', ') : 'none'}`);
+    console.log(`unparseable: ${r.unparseable.length ? r.unparseable.join(', ') : 'none'}`);
+    console.log(`failed: ${r.failed.length ? r.failed.join(', ') : 'none'}`);
+  } catch (err) {
+    console.error(`update failed: ${err.message}`);
+    process.exitCode = 1;
+  } finally {
+    await browser.close();
+  }
+}

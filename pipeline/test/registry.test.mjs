@@ -1,9 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { inferKind, cityFromTitle, upsertFromArticle } from '../lib/registry.mjs';
 
-const seed = JSON.parse(readFileSync(new URL('../../data/events.registry.json', import.meta.url), 'utf8'));
+// Inline seed: the real data/events.registry.json grows as the updater runs.
+const seed = { entries: [
+  { articleSlug: 'vancouvers-top-decks', slug: 'vancouver-rq', name: 'Vancouver Regional Qualifier', kind: 'RQ', city: 'Vancouver', location: 'Vancouver, Canada', date: '2026-06-04' },
+  { articleSlug: 'vegas-top-decks', slug: 'vegas-rc', name: 'North American Regional Championship', kind: 'RC', city: 'Las Vegas', location: 'Las Vegas Convention Center, NV, USA', date: '2026-12-11', rosterEventId: '117670866933751199' },
+] };
 
 test('cityFromTitle strips the possessive "Top Decks" suffix', () => {
   assert.equal(cityFromTitle('Vancouver’s Top Decks'), 'Vancouver');
@@ -14,9 +17,10 @@ test('cityFromTitle turns an all-caps heading into title case', () => {
   assert.equal(cityFromTitle('HARTFORD’S TOP DECKS'), 'Hartford');
 });
 
-test('inferKind finds "Regional Championship" in the title or lead', () => {
-  assert.equal(inferKind('Vegas’ Top Decks', 'Here are the top decks from the North American Regional Championship'), 'RC');
-  assert.equal(inferKind('Lille’s Top Decks', ''), 'RQ');
+test("inferKind uses the title only (RQ leads mention the Championship as a qualification target)", () => {
+  assert.equal(inferKind("Best Ofs for the European Championship", ""), "RC");
+  assert.equal(inferKind("Vegas’ Top Decks", "players fought for a spot at the European Regional Championship"), "RQ");
+  assert.equal(inferKind("Lille’s Top Decks", ""), "RQ");
 });
 
 test('a known article never changes the registry (owner edits win)', () => {
@@ -30,14 +34,14 @@ test('a new RQ article adds a derived entry', () => {
   assert.deepEqual(added, { articleSlug: 'lilles-top-decks', slug: 'lille-rq', name: 'Lille Regional Qualifier', kind: 'RQ', city: 'Lille', location: 'Lille', date: '2026-05-02' });
   assert.equal(registry.entries.length, seed.entries.length + 1);
   assert.deepEqual(registry.entries.map((e) => e.articleSlug), [...registry.entries.map((e) => e.articleSlug)].sort());
-  assert.equal(seed.entries.length, 6, 'input not mutated');
+  assert.equal(seed.entries.length, 2, "input not mutated");
 });
 
-test('a new RC article is named "<City> Regional Championship"', () => {
-  const { added } = upsertFromArticle(seed, { articleSlug: 'tokyos-top-decks', title: 'Tokyo’s Top Decks', lead: 'The Asia Regional Championship wrapped up', published: null });
-  assert.equal(added.name, 'Tokyo Regional Championship');
-  assert.equal(added.slug, 'tokyo-rc');
-  assert.equal(added.kind, 'RC');
+test("a Championship title gives an RC entry (named from the title for the owner to tidy)", () => {
+  const { added } = upsertFromArticle(seed, { articleSlug: "best-ofs-for-the-asia-championship", title: "Best Ofs for the Asia Championship", lead: "", published: null });
+  assert.equal(added.kind, "RC");
+  assert.equal(added.name, "Best Ofs For The Asia Championship");
+  assert.equal(added.slug, "best-ofs-for-the-asia-championship");
 });
 
 test('a derived slug that already exists gets -2', () => {

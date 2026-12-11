@@ -1,0 +1,186 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { runUpdate } from '../update.mjs';
+
+const indexHtml = (paths) =>
+  `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ items: paths.map((url) => ({ url })), limit: 200, totalItems: 2 })}</script>`;
+
+const legendTable = [['Legend', '# Day 1', '# Day 2', '% Day 1', '% Day 2'], ['Diana', '10', '2', '5%', '6%']];
+const deckTable = (player, rank, legend = 'Diana, Scorn of the Moon') => [
+  [`${player}\nOverall Ranking: #${rank}`],
+  [`Legend:\n${legend}\nChampion:\nDiana, Bladed\nMain Deck:\n3 Moonfall`, 'Battlefields:\n1 Star Spring\nSideboard:\n2 Ward'],
+];
+const scraped = (title, decks) => ({ title, lead: '', published: '2026-05-02', tables: [legendTable, ...decks] });
+
+function setup({ registry = { entries: [
+  { articleSlug: 'vancouvers-top-decks', slug: 'vancouver-rq', name: 'Vancouver Regional Qualifier', kind: 'RQ', city: 'Vancouver', location: 'Vancouver, Canada', date: '2026-06-04' },
+] } } = {}) {
+  const root = mkdtempSync(join(tmpdir(), 'rb-update-'));
+  const dataDir = join(root, 'data');
+  const outDir = join(root, 'web');
+  mkdirSync(join(dataDir, 'articles'), { recursive: true });
+  writeFileSync(join(dataDir, 'events.registry.json'), JSON.stringify(registry));
+  writeFileSync(join(dataDir, 'aliases.json'), '{}');
+  writeFileSync(join(dataDir, 'team-prefixes.json'), '["CTCG"]');
+  return { root, dataDir, outDir };
+}
+
+const pages = {
+  'https://playriftbound.com/en-us/news/organizedplay/vancouvers-top-decks/': scraped('Vancouver’s Top Decks', [deckTable('Alanzq', 1)]),
+  'https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/': scraped('Lille’s Top Decks', [deckTable('CTCG Collin K', 2)]),
+};
+const twoArticles = indexHtml(['/en-us/news/organizedplay/vancouvers-top-decks', '/en-us/news/organizedplay/lilles-top-decks']);
+
+function deps(dirs, over = {}) {
+  const logs = [];
+  return {
+    loadIndexHtml: async () => twoArticles,
+    scrapeArticle: async (url) => {
+      if (!pages[url]) throw new Error(`unexpected ${url}`);
+      return structuredClone(pages[url]);
+    },
+    fetchText: async () => { throw new Error('no network in tests'); },
+    dataDir: dirs.dataDir,
+    outDir: dirs.outDir,
+    log: (m) => logs.push(m),
+    logs,
+    ...over,
+  };
+}
+
+/** every file under dir → content */
+function snapshot(dir) {
+  const out = {};
+  const walk = (d) => {
+    if (!existsSync(d)) return;
+    for (const e of readdirSync(d, { withFileTypes: true })) {
+      const p = join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else out[p] = readFileSync(p, 'utf8');
+    }
+  };
+  walk(dir);
+  return out;
+}
+const readJSON = (p) => JSON.parse(readFileSync(p, 'utf8'));
+
+test('happy path: caches articles, registers the new event, writes site data', async () => {
+  const dirs = setup();
+  const r = await runUpdate(deps(dirs));
+  assert.deepEqual(r.changed, ['lilles-top-decks', 'vancouvers-top-decks']);
+  assert.deepEqual(r.added, ['lilles-top-decks']);
+  assert.deepEqual(r.failed, []);
+  assert.deepEqual(r.unparseable, []);
+  const cache = readJSON(join(dirs.dataDir, 'articles', 'lilles-top-decks.json'));
+  assert.equal(cache.status, 'ok');
+  assert.equal(cache.url, 'https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/');
+  assert.equal(cache.decks[0].player, 'CTCG Collin K');
+  const reg = readJSON(join(dirs.dataDir, 'events.registry.json'));
+  assert.ok(reg.entries.some((e) => e.slug === 'lille-rq'));
+  const site = readJSON(join(dirs.outDir, 'src', 'data', 'site.json'));
+  assert.deepEqual(site.events.map((e) => e.slug).sort(), ['lille-rq', 'vancouver-rq']);
+  assert.deepEqual(site.players.map((p) => p.slug), ['alanzq', 'collin-k']);
+  assert.ok(existsSync(join(dirs.outDir, 'public', 'data', 'events', 'lille-rq.json')));
+  assert.ok(existsSync(join(dirs.outDir, 'public', 'data', 'events', 'vancouver-rq.json')));
+});
+
+test('a rerun with nothing new changes no file at all', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs, { now: () => '2026-12-11T00:00:00.000Z' }));
+  const before = snapshot(dirs.root);
+  const r = await runUpdate(deps(dirs, { now: () => '2030-01-01T00:00:00.000Z' }));
+  assert.deepEqual(r.changed, []);
+  assert.deepEqual(r.added, []);
+  assert.deepEqual(snapshot(dirs.root), before);
+});
+
+test('an unparseable article keeps an existing good cache', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs));
+  const good = readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8');
+  const broken = { ...pages, 'https://playriftbound.com/en-us/news/organizedplay/vancouvers-top-decks/': { title: 'Vancouver’s Top Decks', lead: '', published: null, tables: [[['Some', 'new', 'layout']]] } };
+  const r = await runUpdate(deps(dirs, { scrapeArticle: async (url) => structuredClone(broken[url]) }));
+  assert.deepEqual(r.unparseable, ['vancouvers-top-decks']);
+  assert.equal(readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8'), good);
+  const site = readJSON(join(dirs.outDir, 'src', 'data', 'site.json'));
+  assert.equal(site.events.find((e) => e.slug === 'vancouver-rq').deckCount, 1);
+});
+
+test('an unparseable article with no cache is recorded as unparseable and left off the site', async () => {
+  const dirs = setup();
+  const broken = { ...pages, 'https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/': { title: 'Lille’s Top Decks', lead: '', published: null, tables: [] } };
+  const r = await runUpdate(deps(dirs, { scrapeArticle: async (url) => structuredClone(broken[url]) }));
+  assert.deepEqual(r.unparseable, ['lilles-top-decks']);
+  assert.equal(readJSON(join(dirs.dataDir, 'articles', 'lilles-top-decks.json')).status, 'unparseable');
+  const site = readJSON(join(dirs.outDir, 'src', 'data', 'site.json'));
+  assert.deepEqual(site.events.map((e) => e.slug), ['vancouver-rq']);
+});
+
+test('an index that fails to load rejects before anything is written', async () => {
+  const dirs = setup();
+  const before = snapshot(dirs.root);
+  await assert.rejects(runUpdate(deps(dirs, { loadIndexHtml: async () => { throw new Error('503'); } })), /503/);
+  assert.deepEqual(snapshot(dirs.root), before);
+});
+
+test('an index with no results articles rejects (page layout probably changed)', async () => {
+  const dirs = setup();
+  await assert.rejects(runUpdate(deps(dirs, { loadIndexHtml: async () => indexHtml(['/en-us/news/patch-notes']) })), /no results articles/i);
+});
+
+test('one failed article keeps its cache; the others still update', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs));
+  const vanc = readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8');
+  const newer = { ...pages, 'https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/': scraped('Lille’s Top Decks', [deckTable('CTCG Collin K', 2), deckTable('Bob', 5)]) };
+  const r = await runUpdate(deps(dirs, {
+    scrapeArticle: async (url) => {
+      if (url.includes('vancouver')) throw new Error('timeout');
+      return structuredClone(newer[url]);
+    },
+  }));
+  assert.deepEqual(r.failed, ['vancouvers-top-decks']);
+  assert.deepEqual(r.changed, ['lilles-top-decks']);
+  assert.equal(readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8'), vanc);
+});
+
+test('every article failing rejects', async () => {
+  const dirs = setup();
+  await assert.rejects(runUpdate(deps(dirs, { scrapeArticle: async () => { throw new Error('timeout'); } })), /all .*failed/i);
+});
+
+test('a registry roster id without a roster file is fetched once; an existing file is not refetched', async () => {
+  const dirs = setup({ registry: { entries: [
+    { articleSlug: 'vancouvers-top-decks', slug: 'vancouver-rq', name: 'Vancouver Regional Qualifier', kind: 'RQ', city: 'Vancouver', location: 'Vancouver, Canada', date: '2026-06-04', rosterEventId: '42' },
+  ] } });
+  const calls = [];
+  const fetchText = async (url) => {
+    calls.push(url);
+    return 'x{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"Alanzq\\"}{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"Zed\\"}';
+  };
+  await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(calls, ['https://playriftbound.com/en-US/events/42']);
+  assert.deepEqual(readJSON(join(dirs.dataDir, 'rosters', 'vancouver-rq.json')), { eventId: '42', players: ['Alanzq', 'Zed'] });
+  await runUpdate(deps(dirs, { fetchText }));
+  assert.equal(calls.length, 1);
+});
+
+test('possible duplicate players are reported and logged', async () => {
+  const dirs = setup();
+  const dup = { ...pages, 'https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/': scraped('Lille’s Top Decks', [deckTable('Alan zq', 2)]) };
+  const d = deps(dirs, { scrapeArticle: async (url) => structuredClone(dup[url]) });
+  const r = await runUpdate(d);
+  assert.deepEqual(r.suspects, [['alan zq', 'alanzq']]);
+  assert.ok(d.logs.some((l) => l.includes('possible duplicate') && l.includes('alanzq')));
+});
+
+test('stale event detail files are removed', async () => {
+  const dirs = setup();
+  mkdirSync(join(dirs.outDir, 'public', 'data', 'events'), { recursive: true });
+  writeFileSync(join(dirs.outDir, 'public', 'data', 'events', 'gone-rq.json'), '{}');
+  await runUpdate(deps(dirs));
+  assert.deepEqual(readdirSync(join(dirs.outDir, 'public', 'data', 'events')).sort(), ['lille-rq.json', 'vancouver-rq.json']);
+});

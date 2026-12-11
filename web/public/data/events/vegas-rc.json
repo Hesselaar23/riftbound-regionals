@@ -1,0 +1,6353 @@
+{
+ "event": {
+  "slug": "vegas-rc",
+  "name": "North American Regional Championship",
+  "kind": "RC",
+  "date": "2026-12-11",
+  "location": "Las Vegas Convention Center, NV, USA",
+  "deckCount": 33,
+  "rosterCount": 391,
+  "hasDecks": true,
+  "champion": {
+   "player": "SAMDSHERMAN",
+   "playerSlug": "samdsherman",
+   "legend": "Draven, Glorious Executioner"
+  },
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vegas-top-decks/"
+ },
+ "legendMeta": [
+  {
+   "legend": "Draven",
+   "day1": 216,
+   "day2": 80,
+   "pctDay1": "15.2%",
+   "pctDay2": "34.0%"
+  },
+  {
+   "legend": "Irelia",
+   "day1": 132,
+   "day2": 33,
+   "pctDay1": "9.3%",
+   "pctDay2": "14.0%"
+  },
+  {
+   "legend": "Kai’sa",
+   "day1": 97,
+   "day2": 21,
+   "pctDay1": "6.9%",
+   "pctDay2": "8.9%"
+  },
+  {
+   "legend": "Ezreal",
+   "day1": 74,
+   "day2": 11,
+   "pctDay1": "5.2%",
+   "pctDay2": "4.7%"
+  },
+  {
+   "legend": "Viktor",
+   "day1": 67,
+   "day2": 12,
+   "pctDay1": "4.7%",
+   "pctDay2": "5.1%"
+  },
+  {
+   "legend": "Sivir",
+   "day1": 55,
+   "day2": 5,
+   "pctDay1": "3.9%",
+   "pctDay2": "2.1%"
+  },
+  {
+   "legend": "Ornn",
+   "day1": 52,
+   "day2": 3,
+   "pctDay1": "3.7%",
+   "pctDay2": "1.3%"
+  },
+  {
+   "legend": "Azir",
+   "day1": 51,
+   "day2": 9,
+   "pctDay1": "3.6%",
+   "pctDay2": "3.8%"
+  },
+  {
+   "legend": "Lucian",
+   "day1": 51,
+   "day2": 8,
+   "pctDay1": "3.6%",
+   "pctDay2": "3.4%"
+  },
+  {
+   "legend": "Fiora",
+   "day1": 50,
+   "day2": 3,
+   "pctDay1": "3.5%",
+   "pctDay2": "1.3%"
+  },
+  {
+   "legend": "Lux",
+   "day1": 45,
+   "day2": 3,
+   "pctDay1": "3.2%",
+   "pctDay2": "1.3%"
+  },
+  {
+   "legend": "Rek’sai",
+   "day1": 44,
+   "day2": 12,
+   "pctDay1": "3.1%",
+   "pctDay2": "5.1%"
+  },
+  {
+   "legend": "Jax",
+   "day1": 44,
+   "day2": 3,
+   "pctDay1": "3.1%",
+   "pctDay2": "1.3%"
+  },
+  {
+   "legend": "Ahri",
+   "day1": 42,
+   "day2": 4,
+   "pctDay1": "3.0%",
+   "pctDay2": "1.7%"
+  },
+  {
+   "legend": "Renata Glasc",
+   "day1": 42,
+   "day2": 1,
+   "pctDay1": "3.0%",
+   "pctDay2": "0.4%"
+  },
+  {
+   "legend": "Miss Fortune",
+   "day1": 40,
+   "day2": 2,
+   "pctDay1": "2.8%",
+   "pctDay2": "0.9%"
+  },
+  {
+   "legend": "Yasuo",
+   "day1": 36,
+   "day2": 1,
+   "pctDay1": "2.5%",
+   "pctDay2": "0.4%"
+  },
+  {
+   "legend": "Leona",
+   "day1": 35,
+   "day2": 0,
+   "pctDay1": "2.5%",
+   "pctDay2": ""
+  },
+  {
+   "legend": "Rumble",
+   "day1": 35,
+   "day2": 0,
+   "pctDay1": "2.5%",
+   "pctDay2": ""
+  },
+  {
+   "legend": "Jinx",
+   "day1": 33,
+   "day2": 2,
+   "pctDay1": "2.3%",
+   "pctDay2": "0.9%"
+  },
+  {
+   "legend": "Teemo",
+   "day1": 32,
+   "day2": 3,
+   "pctDay1": "2.3%",
+   "pctDay2": "1.3%"
+  },
+  {
+   "legend": "Master Yi",
+   "day1": 31,
+   "day2": 8,
+   "pctDay1": "2.2%",
+   "pctDay2": "3.4%"
+  },
+  {
+   "legend": "Annie",
+   "day1": 31,
+   "day2": 3,
+   "pctDay1": "2.2%",
+   "pctDay2": "1.3%"
+  },
+  {
+   "legend": "Sett",
+   "day1": 22,
+   "day2": 4,
+   "pctDay1": "1.6%",
+   "pctDay2": "1.7%"
+  },
+  {
+   "legend": "Darius",
+   "day1": 19,
+   "day2": 2,
+   "pctDay1": "1.3%",
+   "pctDay2": "0.9%"
+  },
+  {
+   "legend": "Lee Sin",
+   "day1": 18,
+   "day2": 0,
+   "pctDay1": "1.3%",
+   "pctDay2": ""
+  },
+  {
+   "legend": "Volibear",
+   "day1": 15,
+   "day2": 2,
+   "pctDay1": "1.1%",
+   "pctDay2": "0.9%"
+  },
+  {
+   "legend": "Garen",
+   "day1": 8,
+   "day2": 0,
+   "pctDay1": "<1%",
+   "pctDay2": ""
+  }
+ ],
+ "legendSpotlight": [
+  {
+   "legend": "Draven",
+   "decks": 6,
+   "best": 1
+  },
+  {
+   "legend": "Irelia",
+   "decks": 1,
+   "best": 6
+  },
+  {
+   "legend": "Jax",
+   "decks": 1,
+   "best": 7
+  },
+  {
+   "legend": "Ezreal",
+   "decks": 1,
+   "best": 8
+  },
+  {
+   "legend": "Sivir",
+   "decks": 1,
+   "best": 9
+  },
+  {
+   "legend": "Kai'Sa",
+   "decks": 1,
+   "best": 11
+  },
+  {
+   "legend": "Azir",
+   "decks": 1,
+   "best": 13
+  },
+  {
+   "legend": "Viktor",
+   "decks": 1,
+   "best": 19
+  },
+  {
+   "legend": "Master Yi",
+   "decks": 1,
+   "best": 27
+  },
+  {
+   "legend": "Jinx",
+   "decks": 1,
+   "best": 36
+  },
+  {
+   "legend": "Rek'Sai",
+   "decks": 1,
+   "best": 49
+  },
+  {
+   "legend": "Ornn",
+   "decks": 1,
+   "best": 54
+  },
+  {
+   "legend": "Lucian",
+   "decks": 1,
+   "best": 56
+  },
+  {
+   "legend": "Teemo",
+   "decks": 1,
+   "best": 63
+  },
+  {
+   "legend": "Lux",
+   "decks": 1,
+   "best": 67
+  },
+  {
+   "legend": "Annie",
+   "decks": 1,
+   "best": 69
+  },
+  {
+   "legend": "Fiora",
+   "decks": 1,
+   "best": 70
+  },
+  {
+   "legend": "Ahri",
+   "decks": 1,
+   "best": 77
+  },
+  {
+   "legend": "Volibear",
+   "decks": 1,
+   "best": 87
+  },
+  {
+   "legend": "Darius",
+   "decks": 1,
+   "best": 112
+  },
+  {
+   "legend": "Sett",
+   "decks": 1,
+   "best": 117
+  },
+  {
+   "legend": "Miss Fortune",
+   "decks": 1,
+   "best": 134
+  },
+  {
+   "legend": "Yasuo",
+   "decks": 1,
+   "best": 178
+  },
+  {
+   "legend": "Renata Glasc",
+   "decks": 1,
+   "best": 218
+  },
+  {
+   "legend": "Leona",
+   "decks": 1,
+   "best": 263
+  },
+  {
+   "legend": "Rumble",
+   "decks": 1,
+   "best": 268
+  },
+  {
+   "legend": "Lee Sin",
+   "decks": 1,
+   "best": 324
+  },
+  {
+   "legend": "Garen",
+   "decks": 1,
+   "best": 362
+  }
+ ],
+ "decks": [
+  {
+   "player": "SAMDSHERMAN",
+   "legend": "Draven, Glorious Executioner",
+   "champion": "Draven, Vanquisher",
+   "overallRank": 1,
+   "main": [
+    {
+     "n": 2,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 3,
+     "name": "Overzealous Fan"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 2,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Spinning Axe"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Tideturner"
+    },
+    {
+     "n": 3,
+     "name": "Treasure Hunter"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "Targon's Peak"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 1,
+     "name": "Falling Star"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 2,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Switcheroo"
+    },
+    {
+     "n": 1,
+     "name": "Thermo Beam"
+    }
+   ],
+   "id": "vegas-rc-27",
+   "playerSlug": "samdsherman",
+   "placement": "Champion",
+   "tier": "t1",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "AMDSHERMAN",
+   "legend": "Draven, Glorious Executioner",
+   "champion": "Draven, Vanquisher",
+   "overallRank": 1,
+   "main": [
+    {
+     "n": 2,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 3,
+     "name": "Overzealous Fan"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 2,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Spinning Axe"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Tideturner"
+    },
+    {
+     "n": 3,
+     "name": "Treasure Hunter"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "Targon's Peak"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 1,
+     "name": "Falling Star"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 2,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Switcheroo"
+    },
+    {
+     "n": 1,
+     "name": "Thermo Beam"
+    }
+   ],
+   "id": "vegas-rc-32",
+   "playerSlug": "amdsherman",
+   "placement": "Champion",
+   "tier": "t1",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "TTA",
+   "legend": "Draven, Glorious Executioner",
+   "champion": "Draven, Vanquisher",
+   "overallRank": 2,
+   "main": [
+    {
+     "n": 3,
+     "name": "Battering Ram"
+    },
+    {
+     "n": 2,
+     "name": "Bushwhack"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 2,
+     "name": "Spinning Axe"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 5,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 3,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 2,
+     "name": "Switcheroo"
+    }
+   ],
+   "id": "vegas-rc-31",
+   "playerSlug": "tta",
+   "placement": "Finalist",
+   "tier": "t2",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Argan",
+   "legend": "Draven, Glorious Executioner",
+   "champion": "Draven, Vanquisher",
+   "overallRank": 3,
+   "main": [
+    {
+     "n": 3,
+     "name": "Battering Ram"
+    },
+    {
+     "n": 1,
+     "name": "Bushwhack"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 2,
+     "name": "Nocturne, Horrifying"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 1,
+     "name": "Overzealous Fan"
+    },
+    {
+     "n": 1,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 1,
+     "name": "Spinning Axe"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Targon's Peak"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 8,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 4,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Against the Odds"
+    },
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 1,
+     "name": "Bushwhack"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Invert Timelines"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Thermo Beam"
+    }
+   ],
+   "id": "vegas-rc-30",
+   "playerSlug": "argan",
+   "placement": "Top 4",
+   "tier": "t4",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Shizzle",
+   "legend": "Draven, Glorious Executioner",
+   "champion": "Draven, Vanquisher",
+   "overallRank": 4,
+   "main": [
+    {
+     "n": 2,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 2,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 1,
+     "name": "Edge of Night"
+    },
+    {
+     "n": 3,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 1,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 2,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 3,
+     "name": "Overzealous Fan"
+    },
+    {
+     "n": 2,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Spinning Axe"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Tideturner"
+    },
+    {
+     "n": 3,
+     "name": "Treasure Hunter"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "Targon's Peak"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Against the Odds"
+    },
+    {
+     "n": 2,
+     "name": "Factory Recall1"
+    },
+    {
+     "n": 1,
+     "name": "Falling Star"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 1,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 2,
+     "name": "Switcheroo"
+    }
+   ],
+   "id": "vegas-rc-29",
+   "playerSlug": "shizzle",
+   "placement": "Top 4",
+   "tier": "t4",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Prismaticismism",
+   "legend": "Draven, Glorious Executioner",
+   "champion": "Draven, Vanquisher",
+   "overallRank": 5,
+   "main": [
+    {
+     "n": 3,
+     "name": "Battering Ram"
+    },
+    {
+     "n": 2,
+     "name": "Bushwhack"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Nocturne, Horrifying"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 1,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 1,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 1,
+     "name": "Spinning Axe"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 5,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Against the Odds"
+    },
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 1,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Invert Timelines"
+    },
+    {
+     "n": 1,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    }
+   ],
+   "id": "vegas-rc-28",
+   "playerSlug": "prismaticismism",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "DeluxePhilCheese",
+   "legend": "Irelia, Blade Dancer",
+   "champion": "Irelia, Fervent",
+   "overallRank": 6,
+   "main": [
+    {
+     "n": 3,
+     "name": "Boots of Swiftness"
+    },
+    {
+     "n": 3,
+     "name": "Defiant Dance"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "En Garde"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 3,
+     "name": "Guardian Angel"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Heart of Dark Ice"
+    },
+    {
+     "n": 3,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Stellacorn Herder"
+    },
+    {
+     "n": 3,
+     "name": "Vex, Cheerless"
+    },
+    {
+     "n": 3,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 5,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 7,
+     "name": "Chaos Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Adaptatron"
+    },
+    {
+     "n": 1,
+     "name": "Defy"
+    },
+    {
+     "n": 2,
+     "name": "Disarming Rake"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    }
+   ],
+   "id": "vegas-rc-26",
+   "playerSlug": "deluxephilcheese",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Theverybestgamer",
+   "legend": "Jax, Grandmaster at Arms",
+   "champion": "Jax, Unmatched",
+   "overallRank": 7,
+   "main": [
+    {
+     "n": 1,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 2,
+     "name": "Aphelios, Exalted"
+    },
+    {
+     "n": 2,
+     "name": "Boneshiver"
+    },
+    {
+     "n": 3,
+     "name": "Brutalizer"
+    },
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 2,
+     "name": "Charm"
+    },
+    {
+     "n": 3,
+     "name": "Clockwork Keeper"
+    },
+    {
+     "n": 3,
+     "name": "Counter Strike"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 1,
+     "name": "Discipline"
+    },
+    {
+     "n": 2,
+     "name": "First Mate"
+    },
+    {
+     "n": 3,
+     "name": "Guardian Angel"
+    },
+    {
+     "n": 2,
+     "name": "Lucian, Merciless"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 1,
+     "name": "Ruin Runner"
+    },
+    {
+     "n": 3,
+     "name": "Stellacorn Herder"
+    },
+    {
+     "n": 3,
+     "name": "Warmog's Armor"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "Sunken Temple"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 5,
+     "name": "Body Rune"
+    },
+    {
+     "n": 7,
+     "name": "Calm Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Adaptatron"
+    },
+    {
+     "n": 1,
+     "name": "Cannon Barrage"
+    },
+    {
+     "n": 1,
+     "name": "Defy"
+    },
+    {
+     "n": 1,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    },
+    {
+     "n": 1,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "id": "vegas-rc-25",
+   "playerSlug": "theverybestgamer",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Alanzq1",
+   "legend": "Ezreal, Prodigal Explorer",
+   "champion": "Ezreal, Prodigy",
+   "overallRank": 8,
+   "main": [
+    {
+     "n": 2,
+     "name": "Arcane Shift"
+    },
+    {
+     "n": 3,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 1,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 2,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 1,
+     "name": "Frigid Touch"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Morbid Return"
+    },
+    {
+     "n": 3,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 1,
+     "name": "Singularity"
+    },
+    {
+     "n": 1,
+     "name": "Smoke Screen"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 1,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 3,
+     "name": "Vex, Cheerless"
+    },
+    {
+     "n": 3,
+     "name": "Wages of Pain"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Sigil of the Storm"
+    },
+    {
+     "n": 1,
+     "name": "Void Gate"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Downwell"
+    },
+    {
+     "n": 1,
+     "name": "Dr. Mundo, Expert"
+    },
+    {
+     "n": 1,
+     "name": "Factory Recall"
+    },
+    {
+     "n": 3,
+     "name": "Pickpocket"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Rocket Barrage"
+    }
+   ],
+   "id": "vegas-rc-24",
+   "playerSlug": "alanzq1",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "NoVeggies",
+   "legend": "Sivir, Battle Mistress",
+   "champion": "Sivir, Mercenary",
+   "overallRank": 9,
+   "main": [
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 2,
+     "name": "Challenge"
+    },
+    {
+     "n": 1,
+     "name": "Confront"
+    },
+    {
+     "n": 1,
+     "name": "Edge of Night"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 3,
+     "name": "Nocturne, Horrifying"
+    },
+    {
+     "n": 1,
+     "name": "On the Hunt"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 3,
+     "name": "Sabotage"
+    },
+    {
+     "n": 2,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "The Candlelit Sanctum"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 4,
+     "name": "Body Rune"
+    },
+    {
+     "n": 8,
+     "name": "Chaos Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 2,
+     "name": "Cannon Barrage"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Invert Timelines"
+    }
+   ],
+   "id": "vegas-rc-23",
+   "playerSlug": "noveggies",
+   "placement": "Top 16",
+   "tier": "t16",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 5
+   }
+  },
+  {
+   "player": "aggresia",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "champion": "Kai'Sa, Survivor",
+   "overallRank": 11,
+   "main": [
+    {
+     "n": 2,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 3,
+     "name": "Falling Star"
+    },
+    {
+     "n": 1,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Hextech Ray"
+    },
+    {
+     "n": 3,
+     "name": "Lecturing Yordle"
+    },
+    {
+     "n": 2,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 3,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 3,
+     "name": "Plundering Poro"
+    },
+    {
+     "n": 1,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 2,
+     "name": "Progress Day"
+    },
+    {
+     "n": 2,
+     "name": "Rocket Barrage"
+    },
+    {
+     "n": 3,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 2,
+     "name": "Time Warp"
+    },
+    {
+     "n": 3,
+     "name": "Watchful Sentry"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "Void Gate"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 2,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 1,
+     "name": "Get Excited!"
+    },
+    {
+     "n": 1,
+     "name": "Icathian Rain"
+    },
+    {
+     "n": 2,
+     "name": "Thermo Beam"
+    }
+   ],
+   "id": "vegas-rc-22",
+   "playerSlug": "aggresia",
+   "placement": "Top 16",
+   "tier": "t16",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Rocklho",
+   "legend": "Azir, Emperor of the Sands",
+   "champion": "Azir, Sovereign",
+   "overallRank": 13,
+   "main": [
+    {
+     "n": 3,
+     "name": "Arise!"
+    },
+    {
+     "n": 3,
+     "name": "B.F. Sword"
+    },
+    {
+     "n": 3,
+     "name": "Brutalizer"
+    },
+    {
+     "n": 2,
+     "name": "Charm"
+    },
+    {
+     "n": 2,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 2,
+     "name": "Deathgrip"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Desert's Call"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "Doran's Shield"
+    },
+    {
+     "n": 3,
+     "name": "Eye of the Herald"
+    },
+    {
+     "n": 1,
+     "name": "Guardian Angel"
+    },
+    {
+     "n": 2,
+     "name": "Guards!"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 1,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 2,
+     "name": "Sacred Shears"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Ornn's Forge"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 1,
+     "name": "Defy"
+    },
+    {
+     "n": 2,
+     "name": "Facebreaker"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Wind Wall"
+    }
+   ],
+   "id": "vegas-rc-21",
+   "playerSlug": "rocklho",
+   "placement": "Top 16",
+   "tier": "t16",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "CustomDipped",
+   "legend": "Viktor, Herald of the Arcane",
+   "champion": "Viktor, Leader",
+   "overallRank": 19,
+   "main": [
+    {
+     "n": 3,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 2,
+     "name": "Faithful Manufactor"
+    },
+    {
+     "n": 1,
+     "name": "Glasc Mixologist"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Honest Broker"
+    },
+    {
+     "n": 2,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 3,
+     "name": "Pickpocket"
+    },
+    {
+     "n": 1,
+     "name": "Plundering Poro"
+    },
+    {
+     "n": 1,
+     "name": "Riptide Rex"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    },
+    {
+     "n": 1,
+     "name": "Vengeance"
+    },
+    {
+     "n": 3,
+     "name": "Wages of Pain"
+    },
+    {
+     "n": 3,
+     "name": "Xin Zhao, Vigilant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Ravenbloom Conservatory"
+    },
+    {
+     "n": 1,
+     "name": "Treasure Hoard"
+    },
+    {
+     "n": 1,
+     "name": "Void Gate"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Mind Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Card Sharp"
+    },
+    {
+     "n": 1,
+     "name": "Faithful Manufactor"
+    },
+    {
+     "n": 2,
+     "name": "Glasc Mixologist"
+    },
+    {
+     "n": 1,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 1,
+     "name": "Riptide Rex"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    }
+   ],
+   "id": "vegas-rc-20",
+   "playerSlug": "customdipped",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Villionaire",
+   "legend": "Master Yi, Wuju Bladesman",
+   "champion": "Master Yi, Honed",
+   "overallRank": 27,
+   "main": [
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 3,
+     "name": "Charm"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Desert's Call"
+    },
+    {
+     "n": 2,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "Find Your Center"
+    },
+    {
+     "n": 2,
+     "name": "Mobilize"
+    },
+    {
+     "n": 1,
+     "name": "Mountain Drake"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Tasty Faefolk"
+    },
+    {
+     "n": 1,
+     "name": "Thwonk!"
+    },
+    {
+     "n": 2,
+     "name": "Whiteflame Protector"
+    },
+    {
+     "n": 3,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    },
+    {
+     "n": 1,
+     "name": "Thwonk!"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    }
+   ],
+   "id": "vegas-rc-19",
+   "playerSlug": "villionaire",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Eric",
+   "legend": "Jinx, Loose Cannon",
+   "champion": "Jinx, Rebel",
+   "overallRank": 36,
+   "main": [
+    {
+     "n": 3,
+     "name": "Battering Ram"
+    },
+    {
+     "n": 2,
+     "name": "Bushwhack"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 1,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 3,
+     "name": "Nocturne, Horrifying"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 2,
+     "name": "Super Mega Death Rocket!"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Candlelit Sanctum"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 8,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 4,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 2,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Switcheroo"
+    }
+   ],
+   "id": "vegas-rc-18",
+   "playerSlug": "eric",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Vouz",
+   "legend": "Rek'Sai, Void Burrower",
+   "champion": "Rek'Sai, Swarm Queen",
+   "overallRank": 49,
+   "main": [
+    {
+     "n": 3,
+     "name": "Battering Ram"
+    },
+    {
+     "n": 1,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 3,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 3,
+     "name": "Faithful Manufactor"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 2,
+     "name": "Rally the Troops"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Unity"
+    },
+    {
+     "n": 3,
+     "name": "Trifarian Gloryseeker"
+    },
+    {
+     "n": 2,
+     "name": "Trusty Ramhound"
+    },
+    {
+     "n": 3,
+     "name": "Undertitan"
+    },
+    {
+     "n": 3,
+     "name": "Vanguard Captain"
+    },
+    {
+     "n": 3,
+     "name": "Void Drone"
+    },
+    {
+     "n": 3,
+     "name": "Void Rush"
+    },
+    {
+     "n": 1,
+     "name": "Xin Zhao, Vigilant"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Power Nexus"
+    },
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 12,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Forge of the Future"
+    },
+    {
+     "n": 2,
+     "name": "Grand Strategem"
+    }
+   ],
+   "id": "vegas-rc-17",
+   "playerSlug": "vouz",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "lunasky",
+   "legend": "Ornn, Fire Below the Mountain",
+   "champion": "Ornn, Forge God",
+   "overallRank": 54,
+   "main": [
+    {
+     "n": 2,
+     "name": "Azir, Ascendant"
+    },
+    {
+     "n": 3,
+     "name": "Cloth Armor"
+    },
+    {
+     "n": 3,
+     "name": "Consult the Past"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Guardian Angel"
+    },
+    {
+     "n": 2,
+     "name": "Meditation"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 2,
+     "name": "Ornn, Forge God"
+    },
+    {
+     "n": 3,
+     "name": "Pit Crew"
+    },
+    {
+     "n": 3,
+     "name": "Poro Snax"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Focus"
+    },
+    {
+     "n": 1,
+     "name": "Shurelya's Requiem"
+    },
+    {
+     "n": 2,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Svellsongur"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    },
+    {
+     "n": 3,
+     "name": "World Atlas"
+    },
+    {
+     "n": 1,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Ornn's Forge"
+    },
+    {
+     "n": 1,
+     "name": "Sigil of the Storm"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 1,
+     "name": "Charm"
+    },
+    {
+     "n": 1,
+     "name": "Forgefire Cape"
+    },
+    {
+     "n": 1,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 2,
+     "name": "Pickpocket"
+    },
+    {
+     "n": 2,
+     "name": "Wind Wall"
+    }
+   ],
+   "id": "vegas-rc-16",
+   "playerSlug": "lunasky",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "DaemonXGG",
+   "legend": "Lucian, Purifier",
+   "champion": "Lucian, Merciless",
+   "overallRank": 56,
+   "main": [
+    {
+     "n": 1,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 2,
+     "name": "Boneshiver"
+    },
+    {
+     "n": 2,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Doran's Blade"
+    },
+    {
+     "n": 3,
+     "name": "First Mate"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 2,
+     "name": "Long Sword"
+    },
+    {
+     "n": 2,
+     "name": "Lucian, Merciless"
+    },
+    {
+     "n": 3,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 3,
+     "name": "Punch First"
+    },
+    {
+     "n": 3,
+     "name": "Relentless Pursuit"
+    },
+    {
+     "n": 3,
+     "name": "Ruin Runner"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 2,
+     "name": "Skyfall of Areion"
+    },
+    {
+     "n": 3,
+     "name": "Trinity Force"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Forge of the Fluft"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Sunken Temple"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Body Rune"
+    },
+    {
+     "n": 5,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 2,
+     "name": "Angle Shot"
+    },
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 2,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    }
+   ],
+   "id": "vegas-rc-15",
+   "playerSlug": "daemonxgg",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "FLY T1 LS",
+   "legend": "Teemo, Swift Scout",
+   "champion": "Teemo, Scout",
+   "overallRank": 63,
+   "main": [
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 1,
+     "name": "Dr. Mundo, Expert"
+    },
+    {
+     "n": 1,
+     "name": "Edge of Night"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 1,
+     "name": "Fizz, Trickster"
+    },
+    {
+     "n": 1,
+     "name": "Guerilla Warfare"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Retreat"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 1,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 2,
+     "name": "Stupefy"
+    },
+    {
+     "n": 2,
+     "name": "Switcheroo"
+    },
+    {
+     "n": 1,
+     "name": "Teemo, Scout"
+    },
+    {
+     "n": 1,
+     "name": "Tideturner"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    },
+    {
+     "n": 2,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 1,
+     "name": "Wages of Pain"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Bandle Tree"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 1,
+     "name": "Downwell"
+    },
+    {
+     "n": 1,
+     "name": "Dr. Mundo, Expert"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Singularity"
+    },
+    {
+     "n": 1,
+     "name": "Unchecked Power"
+    },
+    {
+     "n": 1,
+     "name": "Wages of Pain"
+    }
+   ],
+   "id": "vegas-rc-14",
+   "playerSlug": "fly-t1-ls",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Vekx3r",
+   "legend": "Lux, Lady of Luminosity",
+   "champion": "Lux, Crownguard",
+   "overallRank": 67,
+   "main": [
+    {
+     "n": 3,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 2,
+     "name": "Card Sharp"
+    },
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Drag Under"
+    },
+    {
+     "n": 3,
+     "name": "Falling Comet"
+    },
+    {
+     "n": 1,
+     "name": "Garbage Grabber"
+    },
+    {
+     "n": 3,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 3,
+     "name": "Jayce, Man of Progress"
+    },
+    {
+     "n": 3,
+     "name": "Plundering Poro"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    },
+    {
+     "n": 3,
+     "name": "Singularity"
+    },
+    {
+     "n": 2,
+     "name": "Stupefy"
+    },
+    {
+     "n": 2,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    },
+    {
+     "n": 3,
+     "name": "Vanguard Armory"
+    },
+    {
+     "n": 3,
+     "name": "Wages of Pain"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Sigil of the Storm"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Mind Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Garbage Grabber"
+    },
+    {
+     "n": 3,
+     "name": "Pickpocket"
+    },
+    {
+     "n": 1,
+     "name": "Recruit the Vanguard"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    }
+   ],
+   "id": "vegas-rc-13",
+   "playerSlug": "vekx3r",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Kenkou",
+   "legend": "Annie, Dark Child",
+   "champion": "Annie, Stubborn",
+   "overallRank": 69,
+   "main": [
+    {
+     "n": 3,
+     "name": "Battering Ram"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 3,
+     "name": "Ezreal, Prodigy"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 3,
+     "name": "Nocturne, Horrifying"
+    },
+    {
+     "n": 2,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 1,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Discord"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 3,
+     "name": "Treasure Hunter"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Minefield"
+    },
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 12,
+     "name": "Chaos Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 1,
+     "name": "Downwell"
+    },
+    {
+     "n": 1,
+     "name": "Factory Recall"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Last Rites"
+    },
+    {
+     "n": 2,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Switcheroo"
+    }
+   ],
+   "id": "vegas-rc-12",
+   "playerSlug": "kenkou",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "his depression",
+   "legend": "Fiora, Grand Duelist",
+   "champion": "Fiora, Worthy",
+   "overallRank": 70,
+   "main": [
+    {
+     "n": 2,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 3,
+     "name": "B.F. Sword"
+    },
+    {
+     "n": 2,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 2,
+     "name": "Deathgrip"
+    },
+    {
+     "n": 3,
+     "name": "Doran's Blade"
+    },
+    {
+     "n": 2,
+     "name": "Fiora, Victorious"
+    },
+    {
+     "n": 2,
+     "name": "First Mate"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Lucian, Merciless"
+    },
+    {
+     "n": 3,
+     "name": "Pit Rookie"
+    },
+    {
+     "n": 2,
+     "name": "Punch First"
+    },
+    {
+     "n": 3,
+     "name": "Riposte"
+    },
+    {
+     "n": 3,
+     "name": "Sett, Brawler"
+    },
+    {
+     "n": 2,
+     "name": "Spectral Matron"
+    },
+    {
+     "n": 3,
+     "name": "Unsung Hero"
+    },
+    {
+     "n": 1,
+     "name": "Warmog's Armor"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "Sunken Temple"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 5,
+     "name": "Body Rune"
+    },
+    {
+     "n": 7,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    }
+   ],
+   "id": "vegas-rc-11",
+   "playerSlug": "his-depression",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "KnightinGale",
+   "legend": "Ahri, Nine-Tailed Fox",
+   "champion": "Ahri, Inquisitive",
+   "overallRank": 77,
+   "main": [
+    {
+     "n": 2,
+     "name": "Azir, Ascendant"
+    },
+    {
+     "n": 2,
+     "name": "Brutalizer"
+    },
+    {
+     "n": 2,
+     "name": "Charm"
+    },
+    {
+     "n": 2,
+     "name": "Cloth Armor"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 2,
+     "name": "En Garde"
+    },
+    {
+     "n": 2,
+     "name": "Janna, Savior"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 3,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 1,
+     "name": "Singularity"
+    },
+    {
+     "n": 1,
+     "name": "Sona, Harmonious"
+    },
+    {
+     "n": 2,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 3,
+     "name": "Stellacorn Herder"
+    },
+    {
+     "n": 2,
+     "name": "Sterak's Gage"
+    },
+    {
+     "n": 2,
+     "name": "Sunlit Guardian"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 1,
+     "name": "Thwonk!"
+    },
+    {
+     "n": 2,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Forge of the Fluft"
+    },
+    {
+     "n": 1,
+     "name": "The Papertree"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Adaptatron"
+    },
+    {
+     "n": 1,
+     "name": "Ahri, Alluring"
+    },
+    {
+     "n": 1,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 1,
+     "name": "Blitzcrank, Impassive"
+    },
+    {
+     "n": 1,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 1,
+     "name": "Thwonk!"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    }
+   ],
+   "id": "vegas-rc-10",
+   "playerSlug": "knightingale",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "E3TCG",
+   "legend": "Volibear, Relentless Storm",
+   "champion": "Volibear, Furious",
+   "overallRank": 87,
+   "main": [
+    {
+     "n": 1,
+     "name": "Carnivorous Snapvine"
+    },
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Confront"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 1,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Kadregrin the Infernal"
+    },
+    {
+     "n": 1,
+     "name": "Magma Wurm"
+    },
+    {
+     "n": 3,
+     "name": "Minotaur Reckoner"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 3,
+     "name": "Sky Splitter"
+    },
+    {
+     "n": 3,
+     "name": "Stormbringer"
+    },
+    {
+     "n": 1,
+     "name": "Trinity Force"
+    },
+    {
+     "n": 1,
+     "name": "Vi, Destructive"
+    },
+    {
+     "n": 3,
+     "name": "Yone, Blademaster"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 2,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 2,
+     "name": "Carnivorous Snapvine"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 1,
+     "name": "Vi, Destructive"
+    }
+   ],
+   "id": "vegas-rc-9",
+   "playerSlug": "e3tcg",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "carryboy denni",
+   "legend": "Darius, Hand of Noxus",
+   "champion": "Darius, Trifarian",
+   "overallRank": 112,
+   "main": [
+    {
+     "n": 1,
+     "name": "Blood Rush"
+    },
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 2,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 2,
+     "name": "Deathgrip"
+    },
+    {
+     "n": 2,
+     "name": "Draven, Vanquisher"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 2,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Honest Broker"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 1,
+     "name": "Rek'Sai, Breacher"
+    },
+    {
+     "n": 2,
+     "name": "Rengar, Pouncing"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    },
+    {
+     "n": 3,
+     "name": "Soaring Scout"
+    },
+    {
+     "n": 2,
+     "name": "Vengeance"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Seat of Power"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Brynhir Thundersong"
+    },
+    {
+     "n": 1,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 1,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 1,
+     "name": "Grand Strategem"
+    },
+    {
+     "n": 2,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    }
+   ],
+   "id": "vegas-rc-8",
+   "playerSlug": "carryboy-denni",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "VictorLupin",
+   "legend": "Sett, The Boss",
+   "champion": "Sett, Brawler",
+   "overallRank": 117,
+   "main": [
+    {
+     "n": 3,
+     "name": "Boneshiver"
+    },
+    {
+     "n": 2,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 1,
+     "name": "Deathgrip"
+    },
+    {
+     "n": 2,
+     "name": "Doran's Blade"
+    },
+    {
+     "n": 3,
+     "name": "Fiora, Victorious"
+    },
+    {
+     "n": 2,
+     "name": "First Mate"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Lucian, Merciless"
+    },
+    {
+     "n": 3,
+     "name": "Pit Rookie"
+    },
+    {
+     "n": 3,
+     "name": "Punch First"
+    },
+    {
+     "n": 2,
+     "name": "Qiyana, Victorious"
+    },
+    {
+     "n": 2,
+     "name": "Ruin Runner2 Se"
+    },
+    {
+     "n": 1,
+     "name": "a Monkey"
+    },
+    {
+     "n": 3,
+     "name": "Showstopper"
+    },
+    {
+     "n": 2,
+     "name": "Warmog's Armor"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "Sunken Temple"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 8,
+     "name": "Body Rune"
+    },
+    {
+     "n": 4,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 1,
+     "name": "Trinity Force"
+    },
+    {
+     "n": 1,
+     "name": "Unyielding Spirit"
+    }
+   ],
+   "id": "vegas-rc-7",
+   "playerSlug": "victorlupin",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 38,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "sly",
+   "legend": "Miss Fortune, Bounty Hunter",
+   "champion": "Miss Fortune, Captain",
+   "overallRank": 134,
+   "main": [
+    {
+     "n": 2,
+     "name": "Bullet Time"
+    },
+    {
+     "n": 3,
+     "name": "Called Shot"
+    },
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 2,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Invert Timelines"
+    },
+    {
+     "n": 2,
+     "name": "Last Rites"
+    },
+    {
+     "n": 3,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 2,
+     "name": "Punch First"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 2,
+     "name": "Volibear, Imposing"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Sigil of the Storm"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Factory Recall"
+    },
+    {
+     "n": 1,
+     "name": "Fading Memories"
+    },
+    {
+     "n": 1,
+     "name": "Gust"
+    },
+    {
+     "n": 1,
+     "name": "Invert Timelines"
+    },
+    {
+     "n": 1,
+     "name": "Miss Fortune, Buccaneer"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    }
+   ],
+   "id": "vegas-rc-6",
+   "playerSlug": "sly",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "GentleGiant",
+   "legend": "Yasuo, Unforgiven",
+   "champion": "Yasuo, Remorseful",
+   "overallRank": 178,
+   "main": [
+    {
+     "n": 2,
+     "name": "Boots of Swiftness"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 1,
+     "name": "Edge of Night"
+    },
+    {
+     "n": 3,
+     "name": "En Garde"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 1,
+     "name": "Flash"
+    },
+    {
+     "n": 3,
+     "name": "Guardian Angel"
+    },
+    {
+     "n": 3,
+     "name": "Irelia, Fervent"
+    },
+    {
+     "n": 1,
+     "name": "Last Breath"
+    },
+    {
+     "n": 2,
+     "name": "Lonely Poro"
+    },
+    {
+     "n": 2,
+     "name": "Mask of Foresight"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Stellacorn Herder"
+    },
+    {
+     "n": 2,
+     "name": "Teemo, Scout"
+    },
+    {
+     "n": 1,
+     "name": "Vex, Cheerless"
+    },
+    {
+     "n": 1,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Back-Alley Bar"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 5,
+     "name": "Chaos Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Adaptatron"
+    },
+    {
+     "n": 1,
+     "name": "Hard Bargain"
+    },
+    {
+     "n": 1,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 2,
+     "name": "Sneaky Deckhand"
+    },
+    {
+     "n": 1,
+     "name": "Vex, Cheerless"
+    },
+    {
+     "n": 1,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "id": "vegas-rc-5",
+   "playerSlug": "gentlegiant",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Ryujin Shin",
+   "legend": "Renata Glasc, Chem-Baroness",
+   "champion": "Renata Glasc, Mastermind",
+   "overallRank": 218,
+   "main": [
+    {
+     "n": 1,
+     "name": "Blood Money"
+    },
+    {
+     "n": 2,
+     "name": "Card Sharp"
+    },
+    {
+     "n": 1,
+     "name": "Cloth Armor"
+    },
+    {
+     "n": 1,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 1,
+     "name": "Deathgrip"
+    },
+    {
+     "n": 2,
+     "name": "Ekko, Recurrent"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Honest Broker"
+    },
+    {
+     "n": 3,
+     "name": "Hostile Takeover"
+    },
+    {
+     "n": 3,
+     "name": "Ornn, Forge God"
+    },
+    {
+     "n": 3,
+     "name": "Plundering Poro"
+    },
+    {
+     "n": 2,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Shen, Kinkou"
+    },
+    {
+     "n": 2,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Time Warp"
+    },
+    {
+     "n": 1,
+     "name": "Trove Golem"
+    },
+    {
+     "n": 2,
+     "name": "Wages of Pain"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "Treasure Hoard"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Mind Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 1,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 2,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 2,
+     "name": "Pickpocket"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    }
+   ],
+   "id": "vegas-rc-4",
+   "playerSlug": "ryujin-shin",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Lafinte",
+   "legend": "Leona, Radiant Dawn",
+   "champion": "Leona, Determined",
+   "overallRank": 263,
+   "main": [
+    {
+     "n": 2,
+     "name": "B.F. Sword"
+    },
+    {
+     "n": 2,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 2,
+     "name": "Emperor's Divide"
+    },
+    {
+     "n": 2,
+     "name": "Facebreaker"
+    },
+    {
+     "n": 2,
+     "name": "Fiora, Victorious"
+    },
+    {
+     "n": 3,
+     "name": "Guardian Angel"
+    },
+    {
+     "n": 2,
+     "name": "Janna, Savior"
+    },
+    {
+     "n": 2,
+     "name": "Leona, Determined"
+    },
+    {
+     "n": 3,
+     "name": "Lonely Poro"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 3,
+     "name": "Noxian Drummer"
+    },
+    {
+     "n": 3,
+     "name": "Stellacorn Herder"
+    },
+    {
+     "n": 2,
+     "name": "Thwonk!"
+    },
+    {
+     "n": 2,
+     "name": "Zenith Blade"
+    },
+    {
+     "n": 2,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Sunken Temple"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 1,
+     "name": "Leona, Zealot"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Solari Shieldbearer"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    }
+   ],
+   "id": "vegas-rc-3",
+   "playerSlug": "lafinte",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "prosteel",
+   "legend": "Rumble, Mechanized Menace",
+   "champion": "Rumble, Hotheaded",
+   "overallRank": 268,
+   "main": [
+    {
+     "n": 3,
+     "name": "Bubble Bot"
+    },
+    {
+     "n": 2,
+     "name": "Cleave"
+    },
+    {
+     "n": 1,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Ferrous Forerunner"
+    },
+    {
+     "n": 3,
+     "name": "Forecaster"
+    },
+    {
+     "n": 2,
+     "name": "Frigid Touch"
+    },
+    {
+     "n": 2,
+     "name": "Gem Jammer"
+    },
+    {
+     "n": 2,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 2,
+     "name": "Piercing Light"
+    },
+    {
+     "n": 3,
+     "name": "Plundering Poro"
+    },
+    {
+     "n": 1,
+     "name": "Progress Day"
+    },
+    {
+     "n": 2,
+     "name": "Retreat"
+    },
+    {
+     "n": 2,
+     "name": "Rumble, Hotheaded"
+    },
+    {
+     "n": 3,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Targon's Peak"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Against the Odds"
+    },
+    {
+     "n": 2,
+     "name": "Bellows Breath"
+    },
+    {
+     "n": 1,
+     "name": "Progress Day"
+    },
+    {
+     "n": 1,
+     "name": "Rocket Barrage"
+    },
+    {
+     "n": 2,
+     "name": "Thermo Beam"
+    }
+   ],
+   "id": "vegas-rc-2",
+   "playerSlug": "prosteel",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Silverman",
+   "legend": "Lee Sin, Blind Monk",
+   "champion": "Lee Sin, Centered",
+   "overallRank": 324,
+   "main": [
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Charm"
+    },
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 2,
+     "name": "Doran's Blade"
+    },
+    {
+     "n": 1,
+     "name": "Emperor's Divide"
+    },
+    {
+     "n": 1,
+     "name": "En Garde"
+    },
+    {
+     "n": 3,
+     "name": "First Mate"
+    },
+    {
+     "n": 3,
+     "name": "Irelia, Fervent"
+    },
+    {
+     "n": 3,
+     "name": "Lonely Poro"
+    },
+    {
+     "n": 3,
+     "name": "Lucian, Merciless"
+    },
+    {
+     "n": 2,
+     "name": "Not So Fast"
+    },
+    {
+     "n": 3,
+     "name": "Punch First"
+    },
+    {
+     "n": 3,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 3,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "Sunken Temple"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 7,
+     "name": "Body Rune"
+    },
+    {
+     "n": 5,
+     "name": "Calm Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Akshan, Mischievous"
+    },
+    {
+     "n": 1,
+     "name": "Janna, Savior"
+    },
+    {
+     "n": 1,
+     "name": "Ruin Runner"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    },
+    {
+     "n": 1,
+     "name": "Sett, Brawler"
+    },
+    {
+     "n": 1,
+     "name": "Thwonk!"
+    }
+   ],
+   "id": "vegas-rc-1",
+   "playerSlug": "silverman",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Duality",
+   "legend": "Garen, Might of Demacia",
+   "champion": "Garen, Commander",
+   "overallRank": 362,
+   "main": [
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 1,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Confront"
+    },
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 1,
+     "name": "Deathgrip"
+    },
+    {
+     "n": 2,
+     "name": "Drag Under"
+    },
+    {
+     "n": 3,
+     "name": "Forge of the Future"
+    },
+    {
+     "n": 3,
+     "name": "Harnessed Dragon"
+    },
+    {
+     "n": 2,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 3,
+     "name": "Rally the Troops"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Vanguard Armory"
+    },
+    {
+     "n": 1,
+     "name": "Volibear, Imposing"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Sigil of the Storm"
+    }
+   ],
+   "runePool": [
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Challenge"
+    },
+    {
+     "n": 2,
+     "name": "Divine Judgment"
+    },
+    {
+     "n": 1,
+     "name": "Punch First"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Salvage"
+    }
+   ],
+   "id": "vegas-rc-0",
+   "playerSlug": "duality",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 39,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "0AK1IN",
+   "playerSlug": null
+  },
+  {
+   "name": "100T Alex",
+   "playerSlug": "alex"
+  },
+  {
+   "name": "100T Manten",
+   "playerSlug": null
+  },
+  {
+   "name": "100T Minh",
+   "playerSlug": null
+  },
+  {
+   "name": "100T Mirru",
+   "playerSlug": "mirru"
+  },
+  {
+   "name": "100T Relivia",
+   "playerSlug": "relivia"
+  },
+  {
+   "name": "100T Villionaire",
+   "playerSlug": "villionaire"
+  },
+  {
+   "name": "100T Zrob",
+   "playerSlug": "zrob"
+  },
+  {
+   "name": "3vo",
+   "playerSlug": null
+  },
+  {
+   "name": "AA Balou",
+   "playerSlug": null
+  },
+  {
+   "name": "ABG JiHoonAah",
+   "playerSlug": null
+  },
+  {
+   "name": "ABG matcharuzu",
+   "playerSlug": null
+  },
+  {
+   "name": "Aedric",
+   "playerSlug": null
+  },
+  {
+   "name": "aggresia",
+   "playerSlug": "aggresia"
+  },
+  {
+   "name": "Aikado",
+   "playerSlug": null
+  },
+  {
+   "name": "aionlights",
+   "playerSlug": null
+  },
+  {
+   "name": "Alex",
+   "playerSlug": "alex"
+  },
+  {
+   "name": "Alex Shans",
+   "playerSlug": "alex-shans"
+  },
+  {
+   "name": "An Qi Xu",
+   "playerSlug": null
+  },
+  {
+   "name": "andurieldani",
+   "playerSlug": null
+  },
+  {
+   "name": "AnimationModule",
+   "playerSlug": null
+  },
+  {
+   "name": "Anzid To Win",
+   "playerSlug": null
+  },
+  {
+   "name": "apexlyy",
+   "playerSlug": "apexlyy"
+  },
+  {
+   "name": "Apexy",
+   "playerSlug": null
+  },
+  {
+   "name": "Argan",
+   "playerSlug": "argan"
+  },
+  {
+   "name": "Arya",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC A Turtle",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC Brandon",
+   "playerSlug": "brandon"
+  },
+  {
+   "name": "ASC CustomDipped",
+   "playerSlug": "customdipped"
+  },
+  {
+   "name": "ASC D1agram",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC Deamon",
+   "playerSlug": "deamon"
+  },
+  {
+   "name": "ASC Evansrhim",
+   "playerSlug": "evansrhim"
+  },
+  {
+   "name": "ASC Hfang",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC Jaraoh",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC JUN",
+   "playerSlug": "jun"
+  },
+  {
+   "name": "ASC Loofbone",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC Marcus",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC nalkpas",
+   "playerSlug": "nalkpas"
+  },
+  {
+   "name": "ASC PAUL",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC rien",
+   "playerSlug": "rien"
+  },
+  {
+   "name": "ASC Ryan",
+   "playerSlug": null
+  },
+  {
+   "name": "ASC samdsherman",
+   "playerSlug": "samdsherman"
+  },
+  {
+   "name": "ASC weiseguy",
+   "playerSlug": null
+  },
+  {
+   "name": "Aserenation",
+   "playerSlug": null
+  },
+  {
+   "name": "ASH Ashwin",
+   "playerSlug": null
+  },
+  {
+   "name": "ASH DanNoble",
+   "playerSlug": null
+  },
+  {
+   "name": "ASH rRat69ly",
+   "playerSlug": null
+  },
+  {
+   "name": "ASH ue",
+   "playerSlug": null
+  },
+  {
+   "name": "AshenOCE",
+   "playerSlug": "ashenoce"
+  },
+  {
+   "name": "Ashome",
+   "playerSlug": null
+  },
+  {
+   "name": "asiptofu",
+   "playerSlug": "asiptofu"
+  },
+  {
+   "name": "Assassin Km",
+   "playerSlug": null
+  },
+  {
+   "name": "AURL Xapo",
+   "playerSlug": null
+  },
+  {
+   "name": "AverageManStan",
+   "playerSlug": null
+  },
+  {
+   "name": "bakedkale",
+   "playerSlug": null
+  },
+  {
+   "name": "BaoBaoaz",
+   "playerSlug": "baobaoaz"
+  },
+  {
+   "name": "Battle Cattle",
+   "playerSlug": "battle-cattle"
+  },
+  {
+   "name": "Ben Bigger",
+   "playerSlug": null
+  },
+  {
+   "name": "BlackSesame",
+   "playerSlug": null
+  },
+  {
+   "name": "Blade",
+   "playerSlug": null
+  },
+  {
+   "name": "Blank",
+   "playerSlug": "blank"
+  },
+  {
+   "name": "bloody",
+   "playerSlug": "bloody"
+  },
+  {
+   "name": "Blunder",
+   "playerSlug": "blunder"
+  },
+  {
+   "name": "Bolun Zhang",
+   "playerSlug": null
+  },
+  {
+   "name": "Boulevard",
+   "playerSlug": "boulevard"
+  },
+  {
+   "name": "BOY W0ND3R",
+   "playerSlug": null
+  },
+  {
+   "name": "BQO Caravaggio",
+   "playerSlug": "bqo-caravaggio"
+  },
+  {
+   "name": "Brinster",
+   "playerSlug": null
+  },
+  {
+   "name": "bsweitz",
+   "playerSlug": "bsweitz"
+  },
+  {
+   "name": "Burn Victim",
+   "playerSlug": null
+  },
+  {
+   "name": "BurningX",
+   "playerSlug": null
+  },
+  {
+   "name": "buttöns",
+   "playerSlug": null
+  },
+  {
+   "name": "Caban",
+   "playerSlug": null
+  },
+  {
+   "name": "CarmenHandiego",
+   "playerSlug": null
+  },
+  {
+   "name": "Cash",
+   "playerSlug": null
+  },
+  {
+   "name": "CATL DrRickMarsh",
+   "playerSlug": null
+  },
+  {
+   "name": "CATL KactusKing",
+   "playerSlug": null
+  },
+  {
+   "name": "CATL Riuzake",
+   "playerSlug": "riuzake"
+  },
+  {
+   "name": "CATL rmdljet",
+   "playerSlug": null
+  },
+  {
+   "name": "CATL WasianSwag",
+   "playerSlug": null
+  },
+  {
+   "name": "CB Bradykin",
+   "playerSlug": null
+  },
+  {
+   "name": "CB Darkvoider",
+   "playerSlug": null
+  },
+  {
+   "name": "CB vAzn",
+   "playerSlug": null
+  },
+  {
+   "name": "CB Vekx3r",
+   "playerSlug": null
+  },
+  {
+   "name": "CB Vouz",
+   "playerSlug": null
+  },
+  {
+   "name": "CC Prymor",
+   "playerSlug": null
+  },
+  {
+   "name": "cftsoc3",
+   "playerSlug": null
+  },
+  {
+   "name": "Chicas",
+   "playerSlug": null
+  },
+  {
+   "name": "ChiếnThầnLậnĐận",
+   "playerSlug": null
+  },
+  {
+   "name": "Clyde",
+   "playerSlug": "clyde"
+  },
+  {
+   "name": "cmeks",
+   "playerSlug": null
+  },
+  {
+   "name": "conconman",
+   "playerSlug": null
+  },
+  {
+   "name": "CTCG DZiden",
+   "playerSlug": "dziden"
+  },
+  {
+   "name": "CTCG GeorgeG",
+   "playerSlug": "georgeg"
+  },
+  {
+   "name": "CTCG SwagYolo420",
+   "playerSlug": null
+  },
+  {
+   "name": "CTCG TSS MERC Ve",
+   "playerSlug": null
+  },
+  {
+   "name": "CTY Dokgebi",
+   "playerSlug": null
+  },
+  {
+   "name": "Cuoemrei",
+   "playerSlug": "cuoemrei"
+  },
+  {
+   "name": "Danix",
+   "playerSlug": null
+  },
+  {
+   "name": "DanOz",
+   "playerSlug": "danoz"
+  },
+  {
+   "name": "dantalius",
+   "playerSlug": null
+  },
+  {
+   "name": "DareMx",
+   "playerSlug": null
+  },
+  {
+   "name": "Death and Doom",
+   "playerSlug": null
+  },
+  {
+   "name": "DeluxePhilCheeze",
+   "playerSlug": null
+  },
+  {
+   "name": "Detra63Youtube",
+   "playerSlug": null
+  },
+  {
+   "name": "Doctor Snuffles",
+   "playerSlug": "doctor-snuffles"
+  },
+  {
+   "name": "Doomdg",
+   "playerSlug": null
+  },
+  {
+   "name": "drinkmaker888",
+   "playerSlug": "drinkmaker888"
+  },
+  {
+   "name": "DSG Alanzq",
+   "playerSlug": "dsg-alanzq"
+  },
+  {
+   "name": "DSG AwesumRosum",
+   "playerSlug": "dsg-awesumrosum"
+  },
+  {
+   "name": "DSG Prismaticism",
+   "playerSlug": "dsg-prismaticism"
+  },
+  {
+   "name": "DSG Sehnbon",
+   "playerSlug": null
+  },
+  {
+   "name": "DSS Arito",
+   "playerSlug": null
+  },
+  {
+   "name": "DSS Ddragon999",
+   "playerSlug": null
+  },
+  {
+   "name": "DSS Feynman F",
+   "playerSlug": null
+  },
+  {
+   "name": "DSS Powlow",
+   "playerSlug": null
+  },
+  {
+   "name": "DSS VVES",
+   "playerSlug": null
+  },
+  {
+   "name": "dts",
+   "playerSlug": null
+  },
+  {
+   "name": "Duckling",
+   "playerSlug": null
+  },
+  {
+   "name": "Durantula",
+   "playerSlug": null
+  },
+  {
+   "name": "EclipseCasanova",
+   "playerSlug": null
+  },
+  {
+   "name": "EclipseFactor",
+   "playerSlug": "eclipsefactor"
+  },
+  {
+   "name": "EclipseJaffa",
+   "playerSlug": null
+  },
+  {
+   "name": "EDG Et3rna1ly",
+   "playerSlug": null
+  },
+  {
+   "name": "EDG Rico1997",
+   "playerSlug": "edg-rico1997"
+  },
+  {
+   "name": "EEP Bonk Repeat",
+   "playerSlug": "eep-bonk-repeat"
+  },
+  {
+   "name": "Egoist",
+   "playerSlug": "egoist"
+  },
+  {
+   "name": "Ekpilot",
+   "playerSlug": "ekpilot"
+  },
+  {
+   "name": "ElderGargaroth",
+   "playerSlug": null
+  },
+  {
+   "name": "eldist101",
+   "playerSlug": null
+  },
+  {
+   "name": "EmmeMoure",
+   "playerSlug": null
+  },
+  {
+   "name": "Employee 427",
+   "playerSlug": "employee-427"
+  },
+  {
+   "name": "EmpyreanHorizon",
+   "playerSlug": null
+  },
+  {
+   "name": "EN1AK",
+   "playerSlug": null
+  },
+  {
+   "name": "Ezib",
+   "playerSlug": null
+  },
+  {
+   "name": "Fatpoe",
+   "playerSlug": null
+  },
+  {
+   "name": "FH JahWick",
+   "playerSlug": null
+  },
+  {
+   "name": "FIshyLube",
+   "playerSlug": null
+  },
+  {
+   "name": "Flamekilla",
+   "playerSlug": "flamekilla"
+  },
+  {
+   "name": "FLX Mrtoolshed",
+   "playerSlug": null
+  },
+  {
+   "name": "Fr0zen54",
+   "playerSlug": null
+  },
+  {
+   "name": "FujitoraHS",
+   "playerSlug": null
+  },
+  {
+   "name": "GAG Auria",
+   "playerSlug": null
+  },
+  {
+   "name": "GAG Xun",
+   "playerSlug": null
+  },
+  {
+   "name": "GG Boky",
+   "playerSlug": null
+  },
+  {
+   "name": "GG Dhawally",
+   "playerSlug": null
+  },
+  {
+   "name": "Ghosty",
+   "playerSlug": null
+  },
+  {
+   "name": "GLHF Jolly",
+   "playerSlug": null
+  },
+  {
+   "name": "GLT V0LKATA2",
+   "playerSlug": null
+  },
+  {
+   "name": "Grifatronic",
+   "playerSlug": null
+  },
+  {
+   "name": "Guukboii",
+   "playerSlug": null
+  },
+  {
+   "name": "Harablo",
+   "playerSlug": null
+  },
+  {
+   "name": "HaruKaze",
+   "playerSlug": "harukaze"
+  },
+  {
+   "name": "Haxoruslove",
+   "playerSlug": null
+  },
+  {
+   "name": "Hendy",
+   "playerSlug": null
+  },
+  {
+   "name": "Hi Im Fenton",
+   "playerSlug": null
+  },
+  {
+   "name": "HighAPM Hot Wife",
+   "playerSlug": null
+  },
+  {
+   "name": "his depression",
+   "playerSlug": "his-depression"
+  },
+  {
+   "name": "HO JIN",
+   "playerSlug": null
+  },
+  {
+   "name": "HO jordenjorden",
+   "playerSlug": null
+  },
+  {
+   "name": "HTO Juicy",
+   "playerSlug": "hto-juicy"
+  },
+  {
+   "name": "Htpiper151",
+   "playerSlug": "htpiper151"
+  },
+  {
+   "name": "HXN Gonkra",
+   "playerSlug": "hxn-gonkra"
+  },
+  {
+   "name": "HXN Jace",
+   "playerSlug": null
+  },
+  {
+   "name": "HXN Pandanaconda",
+   "playerSlug": null
+  },
+  {
+   "name": "HXN TEMPETE一些雪",
+   "playerSlug": "hxn-tempete"
+  },
+  {
+   "name": "I Missed My Q",
+   "playerSlug": "i-missed-my-q"
+  },
+  {
+   "name": "IGC SketchyMan",
+   "playerSlug": null
+  },
+  {
+   "name": "IllaoiWowi",
+   "playerSlug": null
+  },
+  {
+   "name": "ImGonnaGoAFK",
+   "playerSlug": null
+  },
+  {
+   "name": "inazumi",
+   "playerSlug": null
+  },
+  {
+   "name": "IPO BigWillyDfoe",
+   "playerSlug": null
+  },
+  {
+   "name": "JABMTG",
+   "playerSlug": null
+  },
+  {
+   "name": "JarbsX",
+   "playerSlug": "jarbsx"
+  },
+  {
+   "name": "JasonILTG",
+   "playerSlug": null
+  },
+  {
+   "name": "Javier D",
+   "playerSlug": null
+  },
+  {
+   "name": "JDW",
+   "playerSlug": null
+  },
+  {
+   "name": "Jerri",
+   "playerSlug": null
+  },
+  {
+   "name": "John riftbound",
+   "playerSlug": null
+  },
+  {
+   "name": "JSTR barczek",
+   "playerSlug": null
+  },
+  {
+   "name": "JSTR Fase",
+   "playerSlug": "jstr-fase"
+  },
+  {
+   "name": "justcuz",
+   "playerSlug": null
+  },
+  {
+   "name": "justmilkey",
+   "playerSlug": "justmilkey"
+  },
+  {
+   "name": "jyk",
+   "playerSlug": null
+  },
+  {
+   "name": "Kaalor",
+   "playerSlug": null
+  },
+  {
+   "name": "keahyun",
+   "playerSlug": null
+  },
+  {
+   "name": "kensho",
+   "playerSlug": null
+  },
+  {
+   "name": "KGo",
+   "playerSlug": null
+  },
+  {
+   "name": "Kiiro",
+   "playerSlug": "kiiro"
+  },
+  {
+   "name": "KING TDARK",
+   "playerSlug": null
+  },
+  {
+   "name": "Kitzuo",
+   "playerSlug": null
+  },
+  {
+   "name": "KKayn",
+   "playerSlug": null
+  },
+  {
+   "name": "krowz",
+   "playerSlug": "krowz"
+  },
+  {
+   "name": "Ksdden",
+   "playerSlug": "ksdden"
+  },
+  {
+   "name": "KurisuBee",
+   "playerSlug": null
+  },
+  {
+   "name": "Kxmzzy",
+   "playerSlug": null
+  },
+  {
+   "name": "KZG Rowan",
+   "playerSlug": "kzg-rowan"
+  },
+  {
+   "name": "Lambda",
+   "playerSlug": null
+  },
+  {
+   "name": "lambyseries",
+   "playerSlug": "lambyseries"
+  },
+  {
+   "name": "Lansen",
+   "playerSlug": null
+  },
+  {
+   "name": "LeBronze Gems",
+   "playerSlug": null
+  },
+  {
+   "name": "Leseandre",
+   "playerSlug": null
+  },
+  {
+   "name": "lets see lol",
+   "playerSlug": "lets-see-lol"
+  },
+  {
+   "name": "linsanity",
+   "playerSlug": "linsanity"
+  },
+  {
+   "name": "LMJeffJones",
+   "playerSlug": "lmjeffjones"
+  },
+  {
+   "name": "LND Migan",
+   "playerSlug": null
+  },
+  {
+   "name": "LND Vendorty",
+   "playerSlug": null
+  },
+  {
+   "name": "LockOn",
+   "playerSlug": "lockon"
+  },
+  {
+   "name": "Lordpet",
+   "playerSlug": null
+  },
+  {
+   "name": "Lunar",
+   "playerSlug": "lunar"
+  },
+  {
+   "name": "lunasky",
+   "playerSlug": "lunasky"
+  },
+  {
+   "name": "lunch",
+   "playerSlug": null
+  },
+  {
+   "name": "LURK xSimo",
+   "playerSlug": null
+  },
+  {
+   "name": "LvLupcoaching",
+   "playerSlug": null
+  },
+  {
+   "name": "MajiinBae",
+   "playerSlug": null
+  },
+  {
+   "name": "Majority",
+   "playerSlug": null
+  },
+  {
+   "name": "Malakx",
+   "playerSlug": "malakx"
+  },
+  {
+   "name": "MANA DerrickD",
+   "playerSlug": null
+  },
+  {
+   "name": "MANA ominousmilk",
+   "playerSlug": null
+  },
+  {
+   "name": "MANA Shade",
+   "playerSlug": null
+  },
+  {
+   "name": "Maxx C",
+   "playerSlug": null
+  },
+  {
+   "name": "Mayor",
+   "playerSlug": null
+  },
+  {
+   "name": "McKillins",
+   "playerSlug": null
+  },
+  {
+   "name": "MERC Aadesh",
+   "playerSlug": null
+  },
+  {
+   "name": "MERC GYAT",
+   "playerSlug": null
+  },
+  {
+   "name": "MERC keenan",
+   "playerSlug": null
+  },
+  {
+   "name": "MERC Koopastar",
+   "playerSlug": null
+  },
+  {
+   "name": "Micah Catelan",
+   "playerSlug": "micah-catelan"
+  },
+  {
+   "name": "MICE Dr Mateo",
+   "playerSlug": null
+  },
+  {
+   "name": "MICE itsAdro",
+   "playerSlug": null
+  },
+  {
+   "name": "Mice manukoka",
+   "playerSlug": null
+  },
+  {
+   "name": "MICE Squirtle",
+   "playerSlug": "squirtle"
+  },
+  {
+   "name": "MICE TheManLand",
+   "playerSlug": "themanland"
+  },
+  {
+   "name": "MICE xTacio",
+   "playerSlug": "xtacio"
+  },
+  {
+   "name": "MILL TwistedTCG",
+   "playerSlug": "mill-twistedtcg"
+  },
+  {
+   "name": "Minjuu",
+   "playerSlug": "minjuu"
+  },
+  {
+   "name": "mirage",
+   "playerSlug": null
+  },
+  {
+   "name": "Miralis",
+   "playerSlug": null
+  },
+  {
+   "name": "mito",
+   "playerSlug": null
+  },
+  {
+   "name": "MrMordekaiser",
+   "playerSlug": null
+  },
+  {
+   "name": "MtyAlley Kuroji",
+   "playerSlug": "mtyalley-kuroji"
+  },
+  {
+   "name": "Myelinme",
+   "playerSlug": null
+  },
+  {
+   "name": "naLa",
+   "playerSlug": null
+  },
+  {
+   "name": "Nammersquats",
+   "playerSlug": null
+  },
+  {
+   "name": "Nashun",
+   "playerSlug": "nashun"
+  },
+  {
+   "name": "Nathan",
+   "playerSlug": null
+  },
+  {
+   "name": "NBC Eric",
+   "playerSlug": null
+  },
+  {
+   "name": "NBC Frosty",
+   "playerSlug": null
+  },
+  {
+   "name": "NBC Tawkos",
+   "playerSlug": null
+  },
+  {
+   "name": "NexusKnight",
+   "playerSlug": null
+  },
+  {
+   "name": "nice boy",
+   "playerSlug": "nice-boy"
+  },
+  {
+   "name": "Ninetales",
+   "playerSlug": null
+  },
+  {
+   "name": "NRG Gorica",
+   "playerSlug": null
+  },
+  {
+   "name": "NRW Darisu",
+   "playerSlug": null
+  },
+  {
+   "name": "NRW Olliluke",
+   "playerSlug": null
+  },
+  {
+   "name": "NRW Rocklho",
+   "playerSlug": "nrw-rocklho"
+  },
+  {
+   "name": "NRWGhosterdriver",
+   "playerSlug": null
+  },
+  {
+   "name": "nUitWlTuiAZEWIKX",
+   "playerSlug": null
+  },
+  {
+   "name": "Nutty",
+   "playerSlug": null
+  },
+  {
+   "name": "O Golfinho Voraz",
+   "playerSlug": null
+  },
+  {
+   "name": "OneZoa",
+   "playerSlug": null
+  },
+  {
+   "name": "Opettino",
+   "playerSlug": null
+  },
+  {
+   "name": "OrangeOctober",
+   "playerSlug": "orangeoctober"
+  },
+  {
+   "name": "Ozmister",
+   "playerSlug": null
+  },
+  {
+   "name": "Paggro",
+   "playerSlug": null
+  },
+  {
+   "name": "Papelito",
+   "playerSlug": null
+  },
+  {
+   "name": "perk",
+   "playerSlug": null
+  },
+  {
+   "name": "PEsh",
+   "playerSlug": null
+  },
+  {
+   "name": "Petunia04",
+   "playerSlug": null
+  },
+  {
+   "name": "pieisgood15",
+   "playerSlug": null
+  },
+  {
+   "name": "Pittunk",
+   "playerSlug": null
+  },
+  {
+   "name": "PocketMith",
+   "playerSlug": null
+  },
+  {
+   "name": "POG CHUNGUS",
+   "playerSlug": "chungus"
+  },
+  {
+   "name": "poke",
+   "playerSlug": null
+  },
+  {
+   "name": "PorkFlavour",
+   "playerSlug": null
+  },
+  {
+   "name": "PoW MonteCapana",
+   "playerSlug": null
+  },
+  {
+   "name": "PoW WhiteWolf",
+   "playerSlug": null
+  },
+  {
+   "name": "PP LilacAngel",
+   "playerSlug": null
+  },
+  {
+   "name": "PP Maryillo",
+   "playerSlug": null
+  },
+  {
+   "name": "PP Qemsu",
+   "playerSlug": null
+  },
+  {
+   "name": "Ppoong",
+   "playerSlug": "ppoong"
+  },
+  {
+   "name": "QCK Sanan",
+   "playerSlug": "qck-sanan"
+  },
+  {
+   "name": "R650 GrandpaRoji",
+   "playerSlug": null
+  },
+  {
+   "name": "R650 Kidleotcg",
+   "playerSlug": null
+  },
+  {
+   "name": "R650 Puyshpii",
+   "playerSlug": null
+  },
+  {
+   "name": "Randyyy",
+   "playerSlug": "randyyy"
+  },
+  {
+   "name": "raodawgzz",
+   "playerSlug": null
+  },
+  {
+   "name": "Raqqoon",
+   "playerSlug": null
+  },
+  {
+   "name": "Ricemaster",
+   "playerSlug": "ricemaster"
+  },
+  {
+   "name": "RiftboundPlus",
+   "playerSlug": "riftboundplus"
+  },
+  {
+   "name": "RiftlabPentestag",
+   "playerSlug": null
+  },
+  {
+   "name": "Ritaqua",
+   "playerSlug": null
+  },
+  {
+   "name": "Riyze",
+   "playerSlug": null
+  },
+  {
+   "name": "RoyY",
+   "playerSlug": "royy"
+  },
+  {
+   "name": "Ryan Ferries",
+   "playerSlug": null
+  },
+  {
+   "name": "s1m0n",
+   "playerSlug": null
+  },
+  {
+   "name": "SamRS",
+   "playerSlug": null
+  },
+  {
+   "name": "Sand Bird",
+   "playerSlug": null
+  },
+  {
+   "name": "Sargent pickle",
+   "playerSlug": null
+  },
+  {
+   "name": "Sccflame",
+   "playerSlug": null
+  },
+  {
+   "name": "SD AHumanBean",
+   "playerSlug": null
+  },
+  {
+   "name": "SDK StarDust",
+   "playerSlug": null
+  },
+  {
+   "name": "SeaweedStrangler",
+   "playerSlug": null
+  },
+  {
+   "name": "Serkesul",
+   "playerSlug": null
+  },
+  {
+   "name": "seven",
+   "playerSlug": null
+  },
+  {
+   "name": "sexybeast",
+   "playerSlug": null
+  },
+  {
+   "name": "Shaßßat Shalom",
+   "playerSlug": "sha-at-shalom"
+  },
+  {
+   "name": "shekki",
+   "playerSlug": null
+  },
+  {
+   "name": "shizzle",
+   "playerSlug": "shizzle"
+  },
+  {
+   "name": "Sinzari",
+   "playerSlug": "sinzari"
+  },
+  {
+   "name": "Sir",
+   "playerSlug": null
+  },
+  {
+   "name": "Sirch",
+   "playerSlug": null
+  },
+  {
+   "name": "skilliton",
+   "playerSlug": null
+  },
+  {
+   "name": "slabshark2025",
+   "playerSlug": "slabshark2025"
+  },
+  {
+   "name": "Snake",
+   "playerSlug": "snake"
+  },
+  {
+   "name": "Soul",
+   "playerSlug": null
+  },
+  {
+   "name": "Staroson",
+   "playerSlug": null
+  },
+  {
+   "name": "Steven",
+   "playerSlug": null
+  },
+  {
+   "name": "Stigit",
+   "playerSlug": null
+  },
+  {
+   "name": "Strudel",
+   "playerSlug": null
+  },
+  {
+   "name": "SuBobo",
+   "playerSlug": null
+  },
+  {
+   "name": "Suoo",
+   "playerSlug": "suoo"
+  },
+  {
+   "name": "Supreme",
+   "playerSlug": null
+  },
+  {
+   "name": "SWAGALISK",
+   "playerSlug": "swagalisk"
+  },
+  {
+   "name": "Szychu",
+   "playerSlug": null
+  },
+  {
+   "name": "T1 LS",
+   "playerSlug": null
+  },
+  {
+   "name": "Tabris",
+   "playerSlug": null
+  },
+  {
+   "name": "Talion",
+   "playerSlug": null
+  },
+  {
+   "name": "TariqPatel",
+   "playerSlug": null
+  },
+  {
+   "name": "Taytay9113",
+   "playerSlug": null
+  },
+  {
+   "name": "TCD GdayMaverick",
+   "playerSlug": null
+  },
+  {
+   "name": "TCG Dantelush",
+   "playerSlug": null
+  },
+  {
+   "name": "TCG SogeKing",
+   "playerSlug": "tcg-sogeking"
+  },
+  {
+   "name": "TCR Ch0b1",
+   "playerSlug": null
+  },
+  {
+   "name": "TCR Jorge",
+   "playerSlug": null
+  },
+  {
+   "name": "TCR Zokla",
+   "playerSlug": null
+  },
+  {
+   "name": "TCS ElderKane",
+   "playerSlug": null
+  },
+  {
+   "name": "Teh Bestest One",
+   "playerSlug": "teh-bestest-one"
+  },
+  {
+   "name": "Th3 RaT",
+   "playerSlug": null
+  },
+  {
+   "name": "TheForbiddenOne",
+   "playerSlug": null
+  },
+  {
+   "name": "TheMansh",
+   "playerSlug": null
+  },
+  {
+   "name": "TheTopDeckHero",
+   "playerSlug": null
+  },
+  {
+   "name": "TheVeryBestGamer",
+   "playerSlug": "theverybestgamer"
+  },
+  {
+   "name": "ThiefSouls",
+   "playerSlug": null
+  },
+  {
+   "name": "ThunderTrees",
+   "playerSlug": null
+  },
+  {
+   "name": "tingfw",
+   "playerSlug": "tingfw"
+  },
+  {
+   "name": "TinyXTheXGiant",
+   "playerSlug": null
+  },
+  {
+   "name": "TM2",
+   "playerSlug": "tm2"
+  },
+  {
+   "name": "tofu",
+   "playerSlug": null
+  },
+  {
+   "name": "Transience",
+   "playerSlug": null
+  },
+  {
+   "name": "TrinityJohn",
+   "playerSlug": "trinityjohn"
+  },
+  {
+   "name": "Tristan",
+   "playerSlug": null
+  },
+  {
+   "name": "Triton",
+   "playerSlug": null
+  },
+  {
+   "name": "TSS CamerenK",
+   "playerSlug": null
+  },
+  {
+   "name": "TSS DaemonXGG",
+   "playerSlug": "daemonxgg"
+  },
+  {
+   "name": "TSS Dezaster",
+   "playerSlug": null
+  },
+  {
+   "name": "TSS GhaelWinds",
+   "playerSlug": "ghaelwinds"
+  },
+  {
+   "name": "TSS housesarebig",
+   "playerSlug": "housesarebig"
+  },
+  {
+   "name": "TSS icer",
+   "playerSlug": null
+  },
+  {
+   "name": "TSS Jibbs",
+   "playerSlug": "jibbs"
+  },
+  {
+   "name": "TSS KnightinGale",
+   "playerSlug": "knightingale"
+  },
+  {
+   "name": "TSS NoVeggies",
+   "playerSlug": "noveggies"
+  },
+  {
+   "name": "TSS RiftboundTee",
+   "playerSlug": "riftboundtee"
+  },
+  {
+   "name": "TSS SaintAuz",
+   "playerSlug": "saintauz"
+  },
+  {
+   "name": "TSS SouledOut",
+   "playerSlug": "souledout"
+  },
+  {
+   "name": "TTA",
+   "playerSlug": "tta"
+  },
+  {
+   "name": "Uch1haa13x",
+   "playerSlug": null
+  },
+  {
+   "name": "urlichmtg",
+   "playerSlug": "urlichmtg"
+  },
+  {
+   "name": "VG Blayzd",
+   "playerSlug": null
+  },
+  {
+   "name": "Vian",
+   "playerSlug": null
+  },
+  {
+   "name": "VinzHS",
+   "playerSlug": "vinzhs"
+  },
+  {
+   "name": "Voidliss",
+   "playerSlug": null
+  },
+  {
+   "name": "WARP Fuwalos",
+   "playerSlug": null
+  },
+  {
+   "name": "will win",
+   "playerSlug": null
+  },
+  {
+   "name": "wojtek",
+   "playerSlug": "wojtek"
+  },
+  {
+   "name": "Wugtrio",
+   "playerSlug": null
+  },
+  {
+   "name": "wysley",
+   "playerSlug": null
+  },
+  {
+   "name": "Xatu",
+   "playerSlug": null
+  },
+  {
+   "name": "Xeloo",
+   "playerSlug": null
+  },
+  {
+   "name": "Xeno",
+   "playerSlug": "xeno"
+  },
+  {
+   "name": "xjonag",
+   "playerSlug": null
+  },
+  {
+   "name": "YATAI",
+   "playerSlug": null
+  },
+  {
+   "name": "YBE FSK piorro",
+   "playerSlug": null
+  },
+  {
+   "name": "Yoshi",
+   "playerSlug": null
+  },
+  {
+   "name": "YoungNewNew",
+   "playerSlug": "youngnewnew"
+  },
+  {
+   "name": "Zaboomafoo",
+   "playerSlug": "zaboomafoo"
+  },
+  {
+   "name": "Zent",
+   "playerSlug": "zent"
+  },
+  {
+   "name": "Zile",
+   "playerSlug": "zile"
+  },
+  {
+   "name": "Zoe",
+   "playerSlug": null
+  },
+  {
+   "name": "Zult",
+   "playerSlug": "zult"
+  },
+  {
+   "name": "Zwiing",
+   "playerSlug": null
+  }
+ ]
+}

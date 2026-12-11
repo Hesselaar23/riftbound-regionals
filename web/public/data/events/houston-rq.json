@@ -1,0 +1,2872 @@
+{
+ "event": {
+  "slug": "houston-rq",
+  "name": "Houston Regional Qualifier",
+  "kind": "RQ",
+  "date": "2025-12-07",
+  "location": "Houston, TX, USA",
+  "deckCount": 21,
+  "rosterCount": null,
+  "hasDecks": true,
+  "champion": {
+   "player": "Dhawally",
+   "playerSlug": "dhawally",
+   "legend": "Annie, Dark Child"
+  },
+  "sourceUrl": "https://playriftbound.com/en-us/news/announcements/from-garen-to-annie-rq-houstons-top-decks/"
+ },
+ "legendMeta": [
+  {
+   "legend": "Kai’sa, Daughter of the Void",
+   "day1": 372,
+   "day2": 27,
+   "pctDay1": "33.1%",
+   "pctDay2": "42.2%"
+  },
+  {
+   "legend": "Master Yi, Wuju Bladesman",
+   "day1": 166,
+   "day2": 11,
+   "pctDay1": "14.8%",
+   "pctDay2": "17.2%"
+  },
+  {
+   "legend": "Annie, Dark Child",
+   "day1": 122,
+   "day2": 11,
+   "pctDay1": "10.9%",
+   "pctDay2": "17.2%"
+  },
+  {
+   "legend": "Miss Fortune, Bounty Hunter",
+   "day1": 59,
+   "day2": 7,
+   "pctDay1": "5.3%",
+   "pctDay2": "10.9%"
+  },
+  {
+   "legend": "Teemo, Swift Scout",
+   "day1": 64,
+   "day2": 3,
+   "pctDay1": "5.7%",
+   "pctDay2": "4.7%"
+  },
+  {
+   "legend": "Viktor, Herald of the Arcane",
+   "day1": 43,
+   "day2": 1,
+   "pctDay1": "3.8%",
+   "pctDay2": "1.6%"
+  },
+  {
+   "legend": "Yasuo, Unforgiven",
+   "day1": 25,
+   "day2": 1,
+   "pctDay1": "2.2%",
+   "pctDay2": "1.6%"
+  },
+  {
+   "legend": "Darius, Hand of Nox",
+   "day1": 23,
+   "day2": 1,
+   "pctDay1": "2.0%",
+   "pctDay2": "1.6%"
+  },
+  {
+   "legend": "Lee Sin, Blind Monk",
+   "day1": 21,
+   "day2": 1,
+   "pctDay1": "1.9%",
+   "pctDay2": "1.6%"
+  },
+  {
+   "legend": "Volibear, Relentless Storm",
+   "day1": 20,
+   "day2": 1,
+   "pctDay1": "1.8%",
+   "pctDay2": "1.6%"
+  },
+  {
+   "legend": "Ahri, Nine-Tailed Fox",
+   "day1": 63,
+   "day2": 0,
+   "pctDay1": "5.6%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Sett, The Boss",
+   "day1": 56,
+   "day2": 0,
+   "pctDay1": "5.0%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Leona, Radiant Dawn",
+   "day1": 31,
+   "day2": 0,
+   "pctDay1": "2.8%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Jinx, Loose Cannon",
+   "day1": 24,
+   "day2": 0,
+   "pctDay1": "2.1%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Lux, Lady of Luminosity",
+   "day1": 21,
+   "day2": 0,
+   "pctDay1": "1.9%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Garen, Might of Demacia",
+   "day1": 13,
+   "day2": 0,
+   "pctDay1": "1.2%",
+   "pctDay2": "0.0%"
+  }
+ ],
+ "legendSpotlight": [
+  {
+   "legend": "Annie",
+   "decks": 4,
+   "best": 1
+  },
+  {
+   "legend": "Master Yi",
+   "decks": 2,
+   "best": 3
+  },
+  {
+   "legend": "Kai'Sa",
+   "decks": 2,
+   "best": 5
+  },
+  {
+   "legend": "Miss Fortune",
+   "decks": 1,
+   "best": 14
+  },
+  {
+   "legend": "Teemo",
+   "decks": 1,
+   "best": 36
+  },
+  {
+   "legend": "Volibear",
+   "decks": 1,
+   "best": 47
+  },
+  {
+   "legend": "Yasuo",
+   "decks": 1,
+   "best": 50
+  },
+  {
+   "legend": "Lee Sin",
+   "decks": 1,
+   "best": 52
+  },
+  {
+   "legend": "Viktor",
+   "decks": 1,
+   "best": 53
+  },
+  {
+   "legend": "Darius",
+   "decks": 1,
+   "best": 57
+  },
+  {
+   "legend": "Ahri",
+   "decks": 1,
+   "best": 98
+  },
+  {
+   "legend": "Sett",
+   "decks": 1,
+   "best": 102
+  },
+  {
+   "legend": "Jinx",
+   "decks": 1,
+   "best": 130
+  },
+  {
+   "legend": "Garen",
+   "decks": 1,
+   "best": 156
+  },
+  {
+   "legend": "Lux",
+   "decks": 1,
+   "best": 167
+  },
+  {
+   "legend": "Leona",
+   "decks": 1,
+   "best": 234
+  }
+ ],
+ "decks": [
+  {
+   "player": "Dhawally",
+   "legend": "Annie, Dark Child",
+   "champion": "Annie, Stubborn",
+   "overallRank": 1,
+   "main": [
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 3,
+     "name": "Flash"
+    },
+    {
+     "n": 1,
+     "name": "Gust"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 3,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Sneaky Deckhand"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 3,
+     "name": "Vi, Destructive"
+    },
+    {
+     "n": 2,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Draven, Showboat"
+    },
+    {
+     "n": 1,
+     "name": "Fading Memories"
+    },
+    {
+     "n": 1,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-15",
+   "playerSlug": "dhawally",
+   "placement": "Champion",
+   "tier": "t1",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Blargh1111",
+   "legend": "Master Yi, Wuju Bladesman",
+   "champion": "Master Yi, Honed",
+   "overallRank": 3,
+   "main": [
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 1,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Charm"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 2,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "Find Your Center"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 2,
+     "name": "Mountain Drake"
+    },
+    {
+     "n": 2,
+     "name": "Rune Prison"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Tasty Faefolk"
+    },
+    {
+     "n": 1,
+     "name": "Volibear, Imposing"
+    },
+    {
+     "n": 2,
+     "name": "Whiteflame Protector"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    },
+    {
+     "n": 3,
+     "name": "Zhonya's Hourglass"
+    },
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 3,
+     "name": "Clockwork Keeper"
+    },
+    {
+     "n": 1,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-14",
+   "playerSlug": "blargh1111",
+   "placement": "Top 4",
+   "tier": "t4",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Zent",
+   "legend": "Annie, Dark Child",
+   "champion": "Annie, Stubborn",
+   "overallRank": 3,
+   "main": [
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 3,
+     "name": "Flash"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 3,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 3,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Sneaky Deckhand"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 1,
+     "name": "Vayne, Hunter"
+    },
+    {
+     "n": 3,
+     "name": "Vi, Destructive"
+    },
+    {
+     "n": 3,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Gust"
+    },
+    {
+     "n": 3,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 1,
+     "name": "Vayne, Hunter"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-20",
+   "playerSlug": "zent",
+   "placement": "Top 4",
+   "tier": "t4",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Prymor",
+   "legend": "Annie, Dark Child",
+   "champion": "Annie, Stubborn",
+   "overallRank": 4,
+   "main": [
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Flash"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 1,
+     "name": "Legion Rearguard"
+    },
+    {
+     "n": 2,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Sneaky Deckhand"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 3,
+     "name": "Vi, Destructive"
+    },
+    {
+     "n": 2,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 5,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Falling Star"
+    },
+    {
+     "n": 1,
+     "name": "Flash"
+    },
+    {
+     "n": 1,
+     "name": "Gust"
+    },
+    {
+     "n": 2,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Void Seeker"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-19",
+   "playerSlug": "prymor",
+   "placement": "Top 4",
+   "tier": "t4",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Alanzq1",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "champion": "Kai'Sa, Survivor",
+   "overallRank": 5,
+   "main": [
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 3,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Hextech Ray"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 3,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 3,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 2,
+     "name": "Retreat"
+    },
+    {
+     "n": 3,
+     "name": "Smoke Screen"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    },
+    {
+     "n": 3,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 3,
+     "name": "Watchful Sentry"
+    },
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Reaver's Row"
+    },
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "The Candlelit Sanctum"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Icathian Rain"
+    },
+    {
+     "n": 3,
+     "name": "Lecturing Yordle"
+    },
+    {
+     "n": 3,
+     "name": "Thermo Beam"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-13",
+   "playerSlug": "alanzq1",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Clyde",
+   "legend": "Master Yi, Wuju Bladesman",
+   "champion": "Master Yi, Honed",
+   "overallRank": 6,
+   "main": [
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 1,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Charm"
+    },
+    {
+     "n": 1,
+     "name": "Clockwork Keeper"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "En Garde"
+    },
+    {
+     "n": 3,
+     "name": "Find Your Center"
+    },
+    {
+     "n": 3,
+     "name": "Pit Rookie"
+    },
+    {
+     "n": 1,
+     "name": "Primal Strength"
+    },
+    {
+     "n": 1,
+     "name": "Qiyana, Victorious"
+    },
+    {
+     "n": 3,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 3,
+     "name": "Tasty Faefolk"
+    },
+    {
+     "n": 2,
+     "name": "Whiteflame Protector"
+    },
+    {
+     "n": 3,
+     "name": "Zhonya's Hourglass"
+    },
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 2,
+     "name": "Mobilize"
+    },
+    {
+     "n": 1,
+     "name": "Rune Prison"
+    },
+    {
+     "n": 1,
+     "name": "Unyielding Spirit"
+    },
+    {
+     "n": 1,
+     "name": "Volibear, Imposing"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-18",
+   "playerSlug": "clyde",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "NoVeggies",
+   "legend": "Annie, Dark Child",
+   "champion": "Annie, Stubborn",
+   "overallRank": 7,
+   "main": [
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 2,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 1,
+     "name": "Falling Star"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 3,
+     "name": "Flash"
+    },
+    {
+     "n": 1,
+     "name": "Gust"
+    },
+    {
+     "n": 3,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 2,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Sneaky Deckhand"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 1,
+     "name": "Vayne, Hunter"
+    },
+    {
+     "n": 3,
+     "name": "Vi, Destructive"
+    },
+    {
+     "n": 2,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 5,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Fading Memories"
+    },
+    {
+     "n": 1,
+     "name": "Falling Star"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Void Seeker"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-17",
+   "playerSlug": "noveggies",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "georgeg",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "champion": "Kai'Sa, Survivor",
+   "overallRank": 8,
+   "main": [
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 3,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Hextech Ray"
+    },
+    {
+     "n": 2,
+     "name": "Icathian Rain"
+    },
+    {
+     "n": 2,
+     "name": "Lecturing Yordle"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 2,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 3,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 3,
+     "name": "Retreat"
+    },
+    {
+     "n": 1,
+     "name": "Smoke Screen"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 2,
+     "name": "Time Warp"
+    },
+    {
+     "n": 3,
+     "name": "Watchful Sentry"
+    },
+    {
+     "n": 1,
+     "name": "Runes"
+    },
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    },
+    {
+     "n": 5,
+     "name": "Mind Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Grove of the God-Willow"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 2,
+     "name": "Mega-Mech"
+    },
+    {
+     "n": 2,
+     "name": "Singularity"
+    },
+    {
+     "n": 1,
+     "name": "Smoke Screen"
+    },
+    {
+     "n": 2,
+     "name": "Void Seeker"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-16",
+   "playerSlug": "georgeg",
+   "placement": "Top 8",
+   "tier": "t8",
+   "counts": {
+    "main": 52,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "TrinityJohn",
+   "legend": "Miss Fortune, Bounty Hunter",
+   "champion": "Miss Fortune, Captain",
+   "overallRank": 14,
+   "main": [
+    {
+     "n": 2,
+     "name": "Acceptable Losses"
+    },
+    {
+     "n": 2,
+     "name": "Bullet Time"
+    },
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 3,
+     "name": "Gust"
+    },
+    {
+     "n": 2,
+     "name": "Invert Timelines"
+    },
+    {
+     "n": 3,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 2,
+     "name": "Pack of Wonders"
+    },
+    {
+     "n": 2,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 1,
+     "name": "Soulgorger"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Treasure Trove"
+    },
+    {
+     "n": 2,
+     "name": "Volibear, Imposing"
+    },
+    {
+     "n": 7,
+     "name": "Body Rune"
+    },
+    {
+     "n": 5,
+     "name": "Chaos Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Challenge"
+    },
+    {
+     "n": 2,
+     "name": "Possession"
+    },
+    {
+     "n": 3,
+     "name": "Sabotage"
+    },
+    {
+     "n": 1,
+     "name": "Unyielding Spirit"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-12",
+   "playerSlug": "trinityjohn",
+   "placement": "Top 16",
+   "tier": "t16",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Gorica",
+   "legend": "Teemo, Swift Scout",
+   "champion": "Teemo, Scout",
+   "overallRank": 36,
+   "main": [
+    {
+     "n": 3,
+     "name": "Consult the Past"
+    },
+    {
+     "n": 3,
+     "name": "Dr. Mundo, Expert"
+    },
+    {
+     "n": 3,
+     "name": "Ember Monk"
+    },
+    {
+     "n": 3,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 1,
+     "name": "Flash"
+    },
+    {
+     "n": 3,
+     "name": "Gust"
+    },
+    {
+     "n": 3,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 3,
+     "name": "Retreat"
+    },
+    {
+     "n": 3,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 2,
+     "name": "Sprite Call"
+    },
+    {
+     "n": 1,
+     "name": "Sprite Mother"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 2,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 3,
+     "name": "Tideturner"
+    },
+    {
+     "n": 5,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 7,
+     "name": "Mind Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Grove of the God-Willow"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    },
+    {
+     "n": 1,
+     "name": "Windswept Hillock"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Convergent Mutation"
+    },
+    {
+     "n": 2,
+     "name": "Lecturing Yordle"
+    },
+    {
+     "n": 1,
+     "name": "Mega-Mech"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Smoke Screen"
+    },
+    {
+     "n": 1,
+     "name": "Sprite Mother"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-11",
+   "playerSlug": "gorica",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Malakx",
+   "legend": "Volibear, Relentless Storm",
+   "champion": "Volibear, Furious",
+   "overallRank": 47,
+   "main": [
+    {
+     "n": 3,
+     "name": "Anivia, Primal"
+    },
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 2,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Get Excited!"
+    },
+    {
+     "n": 3,
+     "name": "Incinerate"
+    },
+    {
+     "n": 3,
+     "name": "Iron Ballista"
+    },
+    {
+     "n": 3,
+     "name": "Kadregrin the Infernal"
+    },
+    {
+     "n": 1,
+     "name": "Magma Wurm"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 3,
+     "name": "Sabotage"
+    },
+    {
+     "n": 3,
+     "name": "Sky Splitter"
+    },
+    {
+     "n": 1,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Stormbringer"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    },
+    {
+     "n": 1,
+     "name": "Void Seeker"
+    },
+    {
+     "n": 3,
+     "name": "Warwick, Hunter"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-10",
+   "playerSlug": "malakx",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Ghael Winds",
+   "legend": "Yasuo, Unforgiven",
+   "champion": "Yasuo, Remorseful",
+   "overallRank": 50,
+   "main": [
+    {
+     "n": 1,
+     "name": "Charm"
+    },
+    {
+     "n": 2,
+     "name": "Clockwork Keeper"
+    },
+    {
+     "n": 2,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "En Garde"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Gust"
+    },
+    {
+     "n": 1,
+     "name": "Mask of Foresight"
+    },
+    {
+     "n": 3,
+     "name": "Mindsplitter"
+    },
+    {
+     "n": 1,
+     "name": "Rebuke"
+    },
+    {
+     "n": 2,
+     "name": "Rhasa the Sunderer"
+    },
+    {
+     "n": 2,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 3,
+     "name": "Stacked Deck"
+    },
+    {
+     "n": 3,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 2,
+     "name": "Tideturner"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 3,
+     "name": "Wielder of Water"
+    },
+    {
+     "n": 1,
+     "name": "Zhonya's Hourglass"
+    },
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 6,
+     "name": "Chaos Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Targon's Peak"
+    },
+    {
+     "n": 1,
+     "name": "Windswept Hillock"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Defy"
+    },
+    {
+     "n": 1,
+     "name": "Gust"
+    },
+    {
+     "n": 1,
+     "name": "Mask of Foresight"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 1,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 1,
+     "name": "Tideturner"
+    },
+    {
+     "n": 1,
+     "name": "Zhonya's Hourglass"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-9",
+   "playerSlug": "ghael-winds",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "LMJeffJones",
+   "legend": "Lee Sin, Blind Monk",
+   "champion": "Lee Sin, Centered",
+   "overallRank": 52,
+   "main": [
+    {
+     "n": 2,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Charm"
+    },
+    {
+     "n": 2,
+     "name": "Clockwork Keeper"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 1,
+     "name": "Dragon's Rage"
+    },
+    {
+     "n": 2,
+     "name": "En Garde"
+    },
+    {
+     "n": 3,
+     "name": "Find Your Center"
+    },
+    {
+     "n": 3,
+     "name": "Pit Rookie"
+    },
+    {
+     "n": 3,
+     "name": "Qiyana, Victorious"
+    },
+    {
+     "n": 2,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 2,
+     "name": "Sunlit Guardian"
+    },
+    {
+     "n": 2,
+     "name": "Tasty Faefolk"
+    },
+    {
+     "n": 1,
+     "name": "Udyr, Wildman"
+    },
+    {
+     "n": 1,
+     "name": "Wizened Elder"
+    },
+    {
+     "n": 3,
+     "name": "Zhonya's Hourglass"
+    },
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Grove of the God-Willow"
+    },
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Primal Strength"
+    },
+    {
+     "n": 2,
+     "name": "Rune Prison"
+    },
+    {
+     "n": 2,
+     "name": "Sabotage"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-8",
+   "playerSlug": "lmjeffjones",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Gambit01",
+   "legend": "Viktor, Herald of the Arcane",
+   "champion": "Viktor, Leader",
+   "overallRank": 53,
+   "main": [
+    {
+     "n": 3,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 3,
+     "name": "Faithful Manufactor"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 1,
+     "name": "Lecturing Yordle"
+    },
+    {
+     "n": 3,
+     "name": "Machine Evangel"
+    },
+    {
+     "n": 3,
+     "name": "Noxian Drummer"
+    },
+    {
+     "n": 1,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 3,
+     "name": "Riptide Rex"
+    },
+    {
+     "n": 3,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Sprite Mother"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 1,
+     "name": "Vanguard Attendant"
+    },
+    {
+     "n": 7,
+     "name": "Mind Rune"
+    },
+    {
+     "n": 5,
+     "name": "Order Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Cruel Patron"
+    },
+    {
+     "n": 1,
+     "name": "Grand Strategem"
+    },
+    {
+     "n": 2,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 1,
+     "name": "Smoke Screen"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-7",
+   "playerSlug": "gambit01",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Puyshpii",
+   "legend": "Darius, Hand of Noxus",
+   "champion": "Darius, Trifarian",
+   "overallRank": 57,
+   "main": [
+    {
+     "n": 3,
+     "name": "Baited Hook"
+    },
+    {
+     "n": 2,
+     "name": "Cleave"
+    },
+    {
+     "n": 1,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 2,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 3,
+     "name": "Draven, Showboat"
+    },
+    {
+     "n": 2,
+     "name": "Faithful Manufactor"
+    },
+    {
+     "n": 2,
+     "name": "Falling Star"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 1,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 2,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 2,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 3,
+     "name": "Pouty Poro"
+    },
+    {
+     "n": 3,
+     "name": "Seal of Unity"
+    },
+    {
+     "n": 3,
+     "name": "Spectral Matron"
+    },
+    {
+     "n": 3,
+     "name": "Trifarian Gloryseeker"
+    },
+    {
+     "n": 3,
+     "name": "Vanguard Captain"
+    },
+    {
+     "n": 1,
+     "name": "Vayne, Hunter"
+    },
+    {
+     "n": 6,
+     "name": "Fury Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "Trifarian War Camp"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Facebreaker"
+    },
+    {
+     "n": 1,
+     "name": "Grand Strategem"
+    },
+    {
+     "n": 1,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Shen, Kinkou"
+    },
+    {
+     "n": 1,
+     "name": "Vayne, Hunter"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-6",
+   "playerSlug": "puyshpii",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Kale",
+   "legend": "Ahri, Nine-Tailed Fox",
+   "champion": "Ahri, Alluring",
+   "overallRank": 98,
+   "main": [
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "En Garde"
+    },
+    {
+     "n": 2,
+     "name": "Find Your Center"
+    },
+    {
+     "n": 2,
+     "name": "Lecturing Yordle"
+    },
+    {
+     "n": 3,
+     "name": "Ravenbloom Student"
+    },
+    {
+     "n": 3,
+     "name": "Retreat"
+    },
+    {
+     "n": 2,
+     "name": "Sona, Harmonious"
+    },
+    {
+     "n": 2,
+     "name": "Sprite Mother"
+    },
+    {
+     "n": 3,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 3,
+     "name": "Stupefy"
+    },
+    {
+     "n": 2,
+     "name": "Tasty Faefolk"
+    },
+    {
+     "n": 3,
+     "name": "Thousand-Tailed Watcher"
+    },
+    {
+     "n": 2,
+     "name": "Time Warp"
+    },
+    {
+     "n": 2,
+     "name": "Watchful Sentry"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    },
+    {
+     "n": 5,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 7,
+     "name": "Mind Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Grove of the God-Willow"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Ahri, Inquisitive"
+    },
+    {
+     "n": 2,
+     "name": "Charm"
+    },
+    {
+     "n": 1,
+     "name": "Dr. Mundo, Expert"
+    },
+    {
+     "n": 1,
+     "name": "Fox-Fire"
+    },
+    {
+     "n": 1,
+     "name": "Mystic Reversal"
+    },
+    {
+     "n": 2,
+     "name": "Rune Prison"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-5",
+   "playerSlug": "kale",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "BoiWaffle",
+   "legend": "Sett, The Boss",
+   "champion": "Sett, Kingpin",
+   "overallRank": 102,
+   "main": [
+    {
+     "n": 3,
+     "name": "Arena Bar"
+    },
+    {
+     "n": 3,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 3,
+     "name": "Challenge"
+    },
+    {
+     "n": 3,
+     "name": "Cithria of Cloudfield"
+    },
+    {
+     "n": 1,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 3,
+     "name": "Fiora, Victorious"
+    },
+    {
+     "n": 3,
+     "name": "First Mate"
+    },
+    {
+     "n": 2,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 2,
+     "name": "Kinkou Monk"
+    },
+    {
+     "n": 3,
+     "name": "Pit Rookie"
+    },
+    {
+     "n": 2,
+     "name": "Primal Strength"
+    },
+    {
+     "n": 2,
+     "name": "Qiyana, Victorious"
+    },
+    {
+     "n": 3,
+     "name": "Sabotage"
+    },
+    {
+     "n": 2,
+     "name": "Sett, Brawler"
+    },
+    {
+     "n": 1,
+     "name": "Sett, Kingpin"
+    },
+    {
+     "n": 3,
+     "name": "Showstopper"
+    },
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Grove of the God-Willow"
+    },
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "The Dreaming Tree"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 1,
+     "name": "Salvage"
+    },
+    {
+     "n": 1,
+     "name": "Sett, Kingpin"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    },
+    {
+     "n": 3,
+     "name": "Vengeance"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-4",
+   "playerSlug": "boiwaffle",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Eric",
+   "legend": "Jinx, Loose Cannon",
+   "champion": "Jinx, Rebel",
+   "overallRank": 130,
+   "main": [
+    {
+     "n": 3,
+     "name": "Chemtech Enforcer"
+    },
+    {
+     "n": 3,
+     "name": "Cleave"
+    },
+    {
+     "n": 3,
+     "name": "Darius, Trifarian"
+    },
+    {
+     "n": 2,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 3,
+     "name": "Flame Chompers"
+    },
+    {
+     "n": 2,
+     "name": "Jinx, Rebel"
+    },
+    {
+     "n": 2,
+     "name": "Kai'Sa, Survivor"
+    },
+    {
+     "n": 3,
+     "name": "Legion Rearguard"
+    },
+    {
+     "n": 3,
+     "name": "Noxus Hopeful"
+    },
+    {
+     "n": 2,
+     "name": "Ride the Wind"
+    },
+    {
+     "n": 3,
+     "name": "Scrapheap"
+    },
+    {
+     "n": 2,
+     "name": "Super Mega Death Rocket!"
+    },
+    {
+     "n": 3,
+     "name": "Traveling Merchant"
+    },
+    {
+     "n": 3,
+     "name": "Unlicensed Armory"
+    },
+    {
+     "n": 2,
+     "name": "Vi, Destructive"
+    },
+    {
+     "n": 5,
+     "name": "Chaos Rune"
+    },
+    {
+     "n": 7,
+     "name": "Fury Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "The Arena's Greatest"
+    },
+    {
+     "n": 1,
+     "name": "Windswept Hillock"
+    },
+    {
+     "n": 1,
+     "name": "Zaun Warrens"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Fight or Flight"
+    },
+    {
+     "n": 2,
+     "name": "Rebuke"
+    },
+    {
+     "n": 3,
+     "name": "Sneaky Deckhand"
+    },
+    {
+     "n": 1,
+     "name": "Super Mega Death Rocket!"
+    },
+    {
+     "n": 1,
+     "name": "Vi, Destructive"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-3",
+   "playerSlug": "eric",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "RiftboundTee",
+   "legend": "Garen, Might of Demacia",
+   "champion": "Garen, Rugged",
+   "overallRank": 156,
+   "main": [
+    {
+     "n": 3,
+     "name": "Blast of Power"
+    },
+    {
+     "n": 2,
+     "name": "Carnivorous Snapvine"
+    },
+    {
+     "n": 3,
+     "name": "Catalyst of Aeons"
+    },
+    {
+     "n": 2,
+     "name": "Challenge"
+    },
+    {
+     "n": 2,
+     "name": "Confront"
+    },
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Dazzling Aurora"
+    },
+    {
+     "n": 3,
+     "name": "Deadbloom Predator"
+    },
+    {
+     "n": 3,
+     "name": "Divine Judgment"
+    },
+    {
+     "n": 1,
+     "name": "Forge of the Future"
+    },
+    {
+     "n": 3,
+     "name": "Harnessed Dragon"
+    },
+    {
+     "n": 3,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 3,
+     "name": "Mobilize"
+    },
+    {
+     "n": 1,
+     "name": "Mountain Drake"
+    },
+    {
+     "n": 1,
+     "name": "Primal Strength"
+    },
+    {
+     "n": 1,
+     "name": "Seal of Unity"
+    },
+    {
+     "n": 2,
+     "name": "Stormclaw Ursine"
+    },
+    {
+     "n": 6,
+     "name": "Body Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "Obelisk of Power"
+    },
+    {
+     "n": 1,
+     "name": "Sigil of the Storm"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 1,
+     "name": "Carnivorous Snapvine"
+    },
+    {
+     "n": 3,
+     "name": "Sabotage"
+    },
+    {
+     "n": 2,
+     "name": "Salvage"
+    },
+    {
+     "n": 2,
+     "name": "Unyielding Spirit"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-2",
+   "playerSlug": "riftboundtee",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "ryanempire",
+   "legend": "Lux, Lady of Luminosity",
+   "champion": "Lux, Crownguard",
+   "overallRank": 167,
+   "main": [
+    {
+     "n": 3,
+     "name": "Blast of Power"
+    },
+    {
+     "n": 1,
+     "name": "Consult the Past"
+    },
+    {
+     "n": 3,
+     "name": "Cull the Weak"
+    },
+    {
+     "n": 3,
+     "name": "Daring Poro"
+    },
+    {
+     "n": 3,
+     "name": "Faithful Manufactor"
+    },
+    {
+     "n": 3,
+     "name": "Falling Comet"
+    },
+    {
+     "n": 2,
+     "name": "Final Spark"
+    },
+    {
+     "n": 1,
+     "name": "Harnessed Dragon"
+    },
+    {
+     "n": 2,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 1,
+     "name": "Machine Evangel"
+    },
+    {
+     "n": 3,
+     "name": "Noxian Drummer"
+    },
+    {
+     "n": 2,
+     "name": "Recruit the Vanguard"
+    },
+    {
+     "n": 3,
+     "name": "Singularity"
+    },
+    {
+     "n": 3,
+     "name": "Soaring Scout"
+    },
+    {
+     "n": 1,
+     "name": "Time Warp"
+    },
+    {
+     "n": 3,
+     "name": "Unchecked Power"
+    },
+    {
+     "n": 2,
+     "name": "Watchful Sentry"
+    },
+    {
+     "n": 6,
+     "name": "Mind Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Aspirant's Climb"
+    },
+    {
+     "n": 1,
+     "name": "The Grand Plaza"
+    },
+    {
+     "n": 1,
+     "name": "Vilemaw's Lair"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 3,
+     "name": "Imperial Decree"
+    },
+    {
+     "n": 1,
+     "name": "Machine Evangel"
+    },
+    {
+     "n": 1,
+     "name": "Recruit the Vanguard"
+    },
+    {
+     "n": 3,
+     "name": "Salvage"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-1",
+   "playerSlug": "ryanempire",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  },
+  {
+   "player": "Frodan",
+   "legend": "Leona, Radiant Dawn",
+   "champion": "Leona, Determined",
+   "overallRank": 234,
+   "main": [
+    {
+     "n": 3,
+     "name": "Call to Glory"
+    },
+    {
+     "n": 3,
+     "name": "Clockwork Keeper"
+    },
+    {
+     "n": 3,
+     "name": "Defy"
+    },
+    {
+     "n": 3,
+     "name": "Discipline"
+    },
+    {
+     "n": 3,
+     "name": "En Garde"
+    },
+    {
+     "n": 1,
+     "name": "Facebreaker"
+    },
+    {
+     "n": 1,
+     "name": "Fiora, Victorious"
+    },
+    {
+     "n": 2,
+     "name": "Leona, Determined"
+    },
+    {
+     "n": 3,
+     "name": "Rune Prison"
+    },
+    {
+     "n": 3,
+     "name": "Sett, Kingpin"
+    },
+    {
+     "n": 3,
+     "name": "Solari Shieldbearer"
+    },
+    {
+     "n": 3,
+     "name": "Stalwart Poro"
+    },
+    {
+     "n": 3,
+     "name": "Sunlit Guardian"
+    },
+    {
+     "n": 3,
+     "name": "Zenith Blade"
+    },
+    {
+     "n": 2,
+     "name": "Zhonya's Hourglass"
+    },
+    {
+     "n": 6,
+     "name": "Calm Rune"
+    },
+    {
+     "n": 6,
+     "name": "Order Rune"
+    }
+   ],
+   "battlefields": [
+    {
+     "n": 1,
+     "name": "Grove of the God-Willow"
+    },
+    {
+     "n": 1,
+     "name": "Monastery of Hirana"
+    },
+    {
+     "n": 1,
+     "name": "Windswept Hillock"
+    }
+   ],
+   "runePool": [],
+   "sideboard": [
+    {
+     "n": 2,
+     "name": "Hidden Blade"
+    },
+    {
+     "n": 1,
+     "name": "Leona, Zealot"
+    },
+    {
+     "n": 3,
+     "name": "Salvage"
+    },
+    {
+     "n": 1,
+     "name": "Vengeance"
+    },
+    {
+     "n": 1,
+     "name": "Wind Wall"
+    }
+   ],
+   "legendInferred": true,
+   "id": "houston-rq-0",
+   "playerSlug": "frodan",
+   "placement": "Best of",
+   "tier": "bo",
+   "counts": {
+    "main": 51,
+    "battlefields": 3,
+    "sideboard": 8
+   }
+  }
+ ],
+ "roster": null
+}

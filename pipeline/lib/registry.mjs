@@ -12,8 +12,9 @@ const TOP_DECKS = /[’']s?\s+Top Decks\s*$/i;
 const titleCase = (s) => s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (_, sep, c) => sep + c.toUpperCase());
 
 /** @param {string} title @param {string} lead @returns {'RC'|'RQ'} */
-export function inferKind(title, lead) {
-  return /Regional Championship/i.test(`${title}\n${lead}`) ? 'RC' : 'RQ';
+// Title only: RQ articles' opening paragraphs mention the Championship as what players qualify for.
+export function inferKind(title, _lead) {
+  return /Championship/i.test(title) ? 'RC' : 'RQ';
 }
 
 /** @param {string} title @returns {string} the city, or "" when the title doesn't follow the pattern */

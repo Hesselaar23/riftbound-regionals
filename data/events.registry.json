@@ -1,8 +1,122 @@
-{ "entries": [
-  { "articleSlug": "best-ofs-for-the-european-championship", "slug": "stuttgart-rc", "name": "European Regional Championship", "kind": "RC", "city": "Stuttgart", "location": "Stuttgart, Germany", "date": null },
-  { "articleSlug": "from-garen-to-annie-rq-houstons-top-decks", "slug": "houston-rq", "name": "Houston Regional Qualifier", "kind": "RQ", "city": "Houston", "location": "Houston, TX, USA", "date": "2025-12-07" },
-  { "articleSlug": "the-best-decks-out-of-bologna", "slug": "bologna-rq", "name": "Bologna Regional Qualifier", "kind": "RQ", "city": "Bologna", "location": "Bologna, Italy", "date": null },
-  { "articleSlug": "utrechts-top-decks", "slug": "utrecht-rq", "name": "Utrecht Regional Qualifier", "kind": "RQ", "city": "Utrecht", "location": "Utrecht, Netherlands", "date": "2026-06-14" },
-  { "articleSlug": "vancouvers-top-decks", "slug": "vancouver-rq", "name": "Vancouver Regional Qualifier", "kind": "RQ", "city": "Vancouver", "location": "Vancouver, Canada", "date": "2026-06-04" },
-  { "articleSlug": "vegas-top-decks", "slug": "vegas-rc", "name": "North American Regional Championship", "kind": "RC", "city": "Las Vegas", "location": "Las Vegas Convention Center, NV, USA", "date": "2026-12-11", "rosterEventId": "117670866933751199" }
-] }
+{
+ "entries": [
+  {
+   "articleSlug": "atlantas-top-decks",
+   "slug": "atlanta-rq",
+   "name": "Atlanta Regional Qualifier",
+   "kind": "RQ",
+   "city": "Atlanta",
+   "location": "Atlanta",
+   "date": "2026-05-01"
+  },
+  {
+   "articleSlug": "barcelonas-top-decks",
+   "slug": "barcelona-rq",
+   "name": "Barcelona Regional Qualifier",
+   "kind": "RQ",
+   "city": "Barcelona",
+   "location": "Barcelona",
+   "date": "2026-08-26"
+  },
+  {
+   "articleSlug": "best-ofs-for-the-european-championship",
+   "slug": "stuttgart-rc",
+   "name": "European Regional Championship",
+   "kind": "RC",
+   "city": "Stuttgart",
+   "location": "Stuttgart, Germany",
+   "date": null
+  },
+  {
+   "articleSlug": "from-garen-to-annie-rq-houstons-top-decks",
+   "slug": "houston-rq",
+   "name": "Houston Regional Qualifier",
+   "kind": "RQ",
+   "city": "Houston",
+   "location": "Houston, TX, USA",
+   "date": "2025-12-07"
+  },
+  {
+   "articleSlug": "hartfords-top-decks",
+   "slug": "hartford-rq",
+   "name": "Hartford Regional Qualifier",
+   "kind": "RQ",
+   "city": "Hartford",
+   "location": "Hartford",
+   "date": "2026-06-24"
+  },
+  {
+   "articleSlug": "lilles-top-decks",
+   "slug": "lille-rq",
+   "name": "Lille Regional Qualifier",
+   "kind": "RQ",
+   "city": "Lille",
+   "location": "Lille",
+   "date": "2026-04-22"
+  },
+  {
+   "articleSlug": "los-angeles-top-decks",
+   "slug": "los-angeles-rq",
+   "name": "Los Angeles Regional Qualifier",
+   "kind": "RQ",
+   "city": "Los Angeles",
+   "location": "Los Angeles",
+   "date": "2026-09-30"
+  },
+  {
+   "articleSlug": "singapores-top-decks",
+   "slug": "singapore-rq",
+   "name": "Singapore Regional Qualifier",
+   "kind": "RQ",
+   "city": "Singapore",
+   "location": "Singapore",
+   "date": "2026-09-09"
+  },
+  {
+   "articleSlug": "sydneys-top-decks",
+   "slug": "sydney-rq",
+   "name": "Sydney Regional Qualifier",
+   "kind": "RQ",
+   "city": "Sydney",
+   "location": "Sydney",
+   "date": "2026-05-21"
+  },
+  {
+   "articleSlug": "the-best-decks-out-of-bologna",
+   "slug": "bologna-rq",
+   "name": "Bologna Regional Qualifier",
+   "kind": "RQ",
+   "city": "Bologna",
+   "location": "Bologna, Italy",
+   "date": null
+  },
+  {
+   "articleSlug": "utrechts-top-decks",
+   "slug": "utrecht-rq",
+   "name": "Utrecht Regional Qualifier",
+   "kind": "RQ",
+   "city": "Utrecht",
+   "location": "Utrecht, Netherlands",
+   "date": "2026-06-14"
+  },
+  {
+   "articleSlug": "vancouvers-top-decks",
+   "slug": "vancouver-rq",
+   "name": "Vancouver Regional Qualifier",
+   "kind": "RQ",
+   "city": "Vancouver",
+   "location": "Vancouver, Canada",
+   "date": "2026-06-04"
+  },
+  {
+   "articleSlug": "vegas-top-decks",
+   "slug": "vegas-rc",
+   "name": "North American Regional Championship",
+   "kind": "RC",
+   "city": "Las Vegas",
+   "location": "Las Vegas Convention Center, NV, USA",
+   "date": "2026-12-11",
+   "rosterEventId": "117670866933751199"
+  }
+ ]
+}
