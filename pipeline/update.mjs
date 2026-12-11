@@ -13,6 +13,9 @@ import { GALLERY_URL, parseGallery, buildCardIndex } from './lib/cards.mjs';
 
 /** Fewer cards than this means the gallery page changed shape; keep the cached art instead. */
 const MIN_GALLERY_CARDS = 500;
+/** The real gallery has ~145 legends and ~76 battlefields; far fewer means a field was renamed. */
+const MIN_GALLERY_LEGENDS = 30;
+const MIN_GALLERY_LANDSCAPE = 30;
 
 const readJSON = (p, fallback) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback);
 const toText = (x) => JSON.stringify(x, null, 1) + '\n';
@@ -110,10 +113,12 @@ export async function runUpdate(deps) {
   const cardsPath = join(dataDir, 'cards.json');
   try {
     const gallery = parseGallery(await fetchText(GALLERY_URL));
-    if (gallery.length >= MIN_GALLERY_CARDS) {
+    const legends = gallery.filter((c) => c.type === 'legend').length;
+    const landscape = gallery.filter((c) => c.orientation === 'landscape').length;
+    if (gallery.length >= MIN_GALLERY_CARDS && legends >= MIN_GALLERY_LEGENDS && landscape >= MIN_GALLERY_LANDSCAPE) {
       if (writeJSON(cardsPath, buildCardIndex(gallery))) log(`card gallery: updated (${gallery.length} cards)`);
     } else {
-      log(`card gallery: only ${gallery.length} cards found — keeping the cached art`);
+      log(`card gallery: unexpected shape (${gallery.length} cards, ${legends} legends, ${landscape} landscape) — keeping the cached art`);
     }
   } catch (err) {
     log(`card gallery failed (${err.message}) — keeping the cached art`);

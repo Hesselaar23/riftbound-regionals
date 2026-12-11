@@ -198,9 +198,13 @@ test('an article that lost its legend table is unparseable and keeps the good ca
 
 // --- card gallery (official) ---
 const IMG = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
-const galleryHtml = (n) => {
+/** n cards; the first 40 fillers are legends and the next 40 landscape battlefields, like the real gallery. */
+const galleryHtml = (n, { legends = true } = {}) => {
   const items = [{ name: 'Moonfall', publicCode: 'OGN-001/298', orientation: 'portrait', cardType: { type: [{ id: 'spell' }] }, cardImage: { url: `${IMG}moonfall.png?accountingTag=RB` } }];
-  for (let i = 1; i < n; i++) items.push({ name: `Filler ${i}`, publicCode: `OGN-${i}/999`, orientation: 'portrait', cardType: { type: [{ id: 'unit' }] }, cardImage: { url: `${IMG}f${i}.png` } });
+  for (let i = 1; i < n; i++) {
+    const type = legends && i <= 40 ? 'legend' : legends && i <= 80 ? 'battlefield' : 'unit';
+    items.push({ name: `Filler ${i}`, publicCode: `OGN-${i}/999`, orientation: type === 'battlefield' ? 'landscape' : 'portrait', cardType: { type: [{ id: type }] }, cardImage: { url: `${IMG}f${i}.png` } });
+  }
   return `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ cards: { items } })}</script>`;
 };
 const withGallery = (html) => async (url) => {
@@ -229,4 +233,14 @@ test('a failed or suspiciously small gallery keeps the cached cards and the run 
   assert.equal(readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8'), good);
   const ev = readJSON(join(dirs.outDir, 'public', 'data', 'events', 'vancouver-rq.json'));
   assert.equal(ev.decks[0].main[0].img, 'moonfall.png', 'art still comes from the cache');
+});
+
+test('a gallery that parses but has lost its legends or landscape cards keeps the cached art (review)', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs, { fetchText: withGallery(galleryHtml(600)) }));
+  const good = readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8');
+  const d = deps(dirs, { fetchText: withGallery(galleryHtml(600, { legends: false })) });
+  await runUpdate(d);
+  assert.equal(readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8'), good);
+  assert.ok(d.logs.some((l) => l.includes('card gallery') && l.includes('keeping')));
 });

@@ -51,7 +51,7 @@ export function CardArt({ name, img, land, n, width = 160, className }: {
         </span>
       )}
       {showArt && (
-        <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-full bg-black/80 px-2 py-1 text-[11px] font-semibold leading-tight text-white transition-transform group-hover:translate-y-0 group-focus-visible:translate-y-0">
+        <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-full bg-black/80 px-2 py-1 text-[11px] font-semibold leading-tight text-white transition-transform group-hover:translate-y-0 group-focus:translate-y-0">
           {name}
         </figcaption>
       )}

@@ -1,6 +1,5 @@
 import type { CardLine, Deck, EventSummary } from "@/types";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { ScrollArea } from "@/components/ui/scroll-area";
 import { cn } from "@/lib/utils";
 import { TierBadge } from "./TierBadge";
 import { PlayerLink } from "./PlayerLink";
@@ -42,7 +41,12 @@ export function DeckDialog({ deck, event, open, onOpenChange }: {
   const { name: legendName, sub: legendSub } = splitLegend(deck.legend);
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[94dvh] gap-0 p-0 sm:max-w-[min(1240px,calc(100vw-2rem))]">
+      <DialogContent
+        // flex column: the scroll area takes whatever height the header leaves (header height varies on phones)
+        className="flex max-h-[94dvh] flex-col gap-0 overflow-hidden p-0 sm:max-w-[min(1240px,calc(100vw-2rem))]"
+        // don't focus the first card on open (that would pop up its name caption)
+        onOpenAutoFocus={(e) => e.preventDefault()}
+      >
         <DialogHeader className="flex-row items-end gap-4 space-y-0 border-b p-4 sm:p-5">
           <div className="flex shrink-0 gap-2.5">
             {deck.legendImg && <CardArt name={deck.legend} img={deck.legendImg} width={120} className="w-20 sm:w-28" />}
@@ -64,7 +68,7 @@ export function DeckDialog({ deck, event, open, onOpenChange }: {
             </div>
           </div>
         </DialogHeader>
-        <ScrollArea className="max-h-[calc(94dvh-10rem)]">
+        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
           <div className="space-y-6 p-4 sm:p-5">
             <CardSection title="Main deck" cards={deck.main} min={92} width={180} />
             <div className={cn("grid gap-6", deck.sideboard.length > 0 && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]")}>
@@ -84,7 +88,7 @@ export function DeckDialog({ deck, event, open, onOpenChange }: {
               </p>
             )}
           </div>
-        </ScrollArea>
+        </div>
       </DialogContent>
     </Dialog>
   );
