@@ -1,103 +1,96 @@
-# Riftbound Regionals — deck & meta explorer
+# Riftbound Regionals: deck, meta and player explorer
 
-Browse Riftbound Regional tournament data: **enrolled players (rosters), legend/meta breakdowns,
-and full decklists** — all from **official Riot Organized Play** pages.
+Browse every Riftbound Regional Qualifier (RQ) and Regional Championship (RC) that Riot has
+published results for: **legend meta breakdowns, full decklists, rosters, and a page per player**
+with all of their published placements. All data comes from **official Riot Organized Play** pages
+on playriftbound.com.
 
-There are two front-ends over the same data:
+Live at **https://riftbound.hesselaar.dev**. It updates itself daily.
 
-- **`web/`** — the primary app, built with **React + Vite + Tailwind + shadcn/ui**.
-- **`index.html`** (+ `assets/`) — a zero-build, double-click static fallback (bundled data).
+## How the data flows
 
-## View it
-
-**shadcn/ui app (recommended):**
-
-```bash
-cd web
-npm install        # first time only
-npm run dev        # dev server with hot reload  → http://localhost:5173
-# or:
-npm run build && python3 -m http.server 8756 --directory dist   # production build
+```
+playriftbound.com/en-us/news/   (all-news index, one page)
+        │  results articles = slugs containing top-decks / best-decks / best-ofs
+        ▼
+pipeline/scrape.mjs             Playwright: the article tables render client-side
+        ▼
+pipeline/lib/parse.mjs          tables → legend meta + decks
+        ▼
+data/articles/<slug>.json       committed cache, one per article (only rewritten when content changes)
+data/events.registry.json       one entry per article: slug, name, kind, city, location, date
+data/rosters/<event>.json       optional full rosters (see "RC rosters" below)
+        ▼
+pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
+        ▼
+web/src/data/site.json          bundled: event list + every player's results
+web/public/data/events/*.json   fetched per event: decks, legend table, roster
 ```
 
-**Static fallback:** just open **`index.html`** in your browser (no server needed — data is
-bundled into `assets/js/data.js`).
+`npm run update` (`pipeline/update.mjs`) does all of it. A run with nothing new changes no files.
+If one article fails to load or parse, its last good cache is kept and the rest still update.
+The run fails outright only when the index can't be loaded or every article fails.
 
-## What's in it
+### Daily run
 
-| Event | What's shown | Source |
-|-------|--------------|--------|
-| **North American Regional Championship** (Las Vegas, Dec 11–13 2026) | All **391 enrolled players** (searchable). Decklists are **hidden** by the organizer until Riot publishes a post-event breakdown. | Official event page |
-| **Utrecht Regional Qualifier** | Legend meta (Day 1 vs Day 2) + **40 full decklists** (Top 8 + Best-of), winner: Squirtle / Azir. | Riot "Utrecht's Top Decks" |
-| **Vancouver Regional Qualifier** | Legend meta + **42 full decklists**, winner: Alanzq / Diana. | Riot "Vancouver's Top Decks" |
+`.github/workflows/update.yml` runs at 05:00 UTC every day, and on demand
+(`gh workflow run update.yml`). It tests, updates, builds `web/`, deploys with
+`wrangler deploy`, then commits any data changes back to `main`. It needs two repo secrets:
+`CLOUDFLARE_API_TOKEN` (from the "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`.
 
-Each decklist opens to show main deck, battlefields, rune pool and sideboard.
+## Things you may want to edit by hand
 
-## Why these sources
+**New events.** When a new results article appears, the updater adds a registry entry derived
+from its title (for example "Lille's Top Decks" becomes `lille-rq`, "Lille Regional Qualifier",
+kind from whether the title says "Championship"), and logs `new event: …`. Entries are never
+overwritten afterwards, so you can fix the name, kind, location or date in
+`data/events.registry.json` and it sticks. Changing `slug` changes the event's URL.
 
-Riftbound tournament data lives in two official places:
+**Merging players.** Players are matched cautiously: same handle (case-insensitive, team prefix
+stripped) = same player. Each run logs likely splits:
 
-- **The event platform** (`playriftbound.com/events/...`) is server-rendered and exposes the
-  **enrolled roster** directly. Decklists are governed by a per-event *deck visibility* setting
-  that is **hidden for Regional Championships** (competitive integrity) — so only names are public
-  until/after the event.
-- **The "Top Decks" news articles** publish the **legend meta tables and full Top-8 + Best-of
-  decklists** for completed RQs. These render client-side, so they were captured with a browser.
+```
+possible duplicate: "alanzq" ↔ "dsg alanzq" (add to data/aliases.json to merge)
+```
 
-(Mobalytics has similar data but sits behind Cloudflare and isn't script-fetchable.)
+To merge, map the variant key to the canonical key in `data/aliases.json`:
 
-## Refresh the data
+```json
+{ "alan zq": "alanzq" }
+```
 
-- **Vegas roster** (live, scriptable):
+**Team prefixes.** `data/team-prefixes.json` lists team tags that are stripped from the front of a
+handle ("CTCG Collin K" → "collin k"). Add a tag there when a team's players show up split.
 
-  ```bash
-  node scripts/refresh-vegas.mjs
-  ```
+**Legends.** Some articles (e.g. Houston) list only the champion. The legend is then filled in
+when exactly one known legend matches that champion, and the site marks it "from champion".
 
-  Re-fetches the official event page and rebuilds everything.
+**RC rosters.** The full player list of an RC is only on its event page. Add the event's id as
+`"rosterEventId"` to its registry entry and the next run fetches the roster once into
+`data/rosters/<event>.json`.
 
-- **RQ decklists / meta**: these come from client-rendered articles, so they're captured with a
-  browser rather than a cron job. The captured inputs live in `scripts/raw/*.result.txt`; to add
-  another RQ, capture its "Top Decks" article the same way and extend `scripts/build-data.mjs`.
+## Local commands
 
-- **Rebuild from existing raw inputs:**
-
-  ```bash
-  node scripts/build-data.mjs
-  ```
+```bash
+npm install && npx playwright install chromium   # first time
+npm test                                         # pipeline + route tests
+npm run update                                   # scrape + regenerate data (~30 s)
+npm install --prefix web && npm run dev --prefix web   # app with hot reload → http://localhost:5173
+```
 
 ## Layout
 
 ```
-web/                    # shadcn/ui + Vite + React app (primary UI)
-  src/components/        # EventView, LegendMeta, DeckGrid, DeckDialog, Roster, TierBadge
-  src/lib/events.ts      # loads src/data/*.json
-  src/data/*.json        # per-event data (synced by build-data.mjs)
-index.html              # static fallback shell
-assets/js/app.js        # static fallback UI (vanilla JS)
-assets/js/data.js       # bundled data for the fallback (generated)
-data/*.json             # per-event data + index (generated)
-scripts/build-data.mjs  # builds data/*.json, data.js AND web/src/data/*.json from scripts/raw/
-scripts/refresh-vegas.mjs
-scripts/raw/            # captured official-source inputs
+pipeline/           updater, scraper and pure helpers (parse, official, identity, registry, site) + tests
+data/               committed caches and owner-edited registry/aliases/prefixes
+web/                React + Vite + Tailwind + shadcn/ui app (hash routes: #/event/<slug>, #/players, #/player/<slug>)
+wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftbound.hesselaar.dev
 ```
 
-`node scripts/build-data.mjs` (or `refresh-vegas.mjs`) regenerates data for **both** front-ends.
-
-Fan-made; not affiliated with or endorsed by Riot Games.
-
-## Deployment
-
-Live at **https://riftbound.hesselaar.dev** — a Cloudflare Worker (`riftbound-regionals`)
-serving the static assets in `web/dist` (see `wrangler.jsonc`), with the custom domain
-provisioned by the `routes` entry. Deployed by direct upload with Wrangler, not CI.
-
-**To update the live site** (e.g. after refreshing data):
+## Deploying by hand
 
 ```bash
-cd web && npm run build          # rebuild web/dist
-cd .. && npx wrangler deploy     # upload to Cloudflare (needs `wrangler login` once)
-git add -A && git commit -m "data: refresh" && git push   # keep the repo in sync
+npm run build --prefix web && npx wrangler deploy   # needs `wrangler login` once
 ```
 
-Linked from the hesselaar.dev portfolio.
+Fan-made; not affiliated with or endorsed by Riot Games. Linked from the hesselaar.dev portfolio.

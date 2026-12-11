@@ -5,7 +5,9 @@ node_modules/
 # Local tooling / OS
 .DS_Store
 .claude/settings.local.json
+.wrangler/
 
-# Vite build caches (the committed web/dist is force-added — see wrangler.jsonc)
+# Build output (built and deployed by the daily GitHub Actions run, never committed)
+web/dist/
 web/dist-ssr/
 *.local

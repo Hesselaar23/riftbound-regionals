@@ -1,5 +1,6 @@
-// Cloudflare Workers config: serve the built static site in ./web/dist (no build step on Cloudflare's side).
-// Rebuild locally with `cd web && npm run build`, then commit web/dist and push to main.
+// Cloudflare Workers config: serve the built static site in ./web/dist (static assets only, no Worker code).
+// Built and deployed by .github/workflows/update.yml (daily + on demand); `npx wrangler deploy` after
+// `npm run build --prefix web` does the same by hand.
 {
   "name": "riftbound-regionals",
   "compatibility_date": "2026-12-01",
