@@ -4,6 +4,8 @@ import { href } from "@/lib/route";
 import { useRoute } from "@/lib/useRoute";
 import { EventView } from "@/components/EventView";
 import { NotFound } from "@/components/NotFound";
+import { PlayersIndex } from "@/components/PlayersIndex";
+import { PlayerPage } from "@/components/PlayerPage";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 
@@ -24,8 +26,11 @@ export default function App() {
   else if (route.name === "event") {
     const e = eventBySlug(route.slug);
     page = e ? <EventView key={e.slug} summary={e} /> : <NotFound what="event" />;
-  } else if (route.name === "players") page = <p className="text-muted-foreground">Players are coming soon.</p>;
-  else if (route.name === "player") page = playerBySlug(route.slug) ? <p>Player pages are coming soon.</p> : <NotFound what="player" />;
+  } else if (route.name === "players") page = <PlayersIndex />;
+  else if (route.name === "player") {
+    const p = playerBySlug(route.slug);
+    page = p ? <PlayerPage key={p.slug} player={p} /> : <NotFound what="player" />;
+  }
   else page = <NotFound />;
 
   return (

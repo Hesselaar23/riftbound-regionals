@@ -2,6 +2,7 @@ import type { CardLine, Deck, EventSummary } from "@/types";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { TierBadge } from "./TierBadge";
+import { PlayerLink } from "./PlayerLink";
 import { InferredMark, splitLegend } from "./LegendName";
 
 function CardColumn({ title, cards }: { title: string; cards: CardLine[] }) {
@@ -49,7 +50,9 @@ export function DeckDialog({ deck, event, open, onOpenChange }: {
           </div>
           <div className="text-right pr-6">
             <div className="font-bold rb-gold">{deck.overallRank ? `#${deck.overallRank}` : deck.placement}</div>
-            <div className="text-sm font-semibold rb-teal">{deck.player}</div>
+            <div className="text-sm font-semibold rb-teal">
+              <PlayerLink name={deck.player} slug={deck.playerSlug} />
+            </div>
           </div>
         </DialogHeader>
         <ScrollArea className="max-h-[70vh]">

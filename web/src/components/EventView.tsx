@@ -8,6 +8,7 @@ import { Roster } from "./Roster";
 import { LegendMeta } from "./LegendMeta";
 import { DeckGrid } from "./DeckGrid";
 import { CalendarDays, MapPin } from "lucide-react";
+import { PlayerLink } from "./PlayerLink";
 
 export function Stat({ k, v, sub, highlight }: { k: string; v: React.ReactNode; sub?: string; highlight?: boolean }) {
   return (
@@ -29,7 +30,7 @@ export function Pill({ icon, children }: { icon: React.ReactNode; children: Reac
 }
 
 function ChampionValue({ e }: { e: EventSummary }) {
-  return <>{e.champion ? e.champion.player : "—"}</>;
+  return e.champion ? <PlayerLink name={e.champion.player} slug={e.champion.playerSlug} /> : <>—</>;
 }
 
 export function EventView({ summary: e }: { summary: EventSummary }) {

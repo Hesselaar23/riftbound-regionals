@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import { baseLegend } from "@/lib/format";
 import { InferredMark, splitLegend } from "./LegendName";
 import { TierBadge } from "./TierBadge";
+import { PlayerLink } from "./PlayerLink";
 import { DeckDialog } from "./DeckDialog";
 import { Search } from "lucide-react";
 
@@ -28,7 +29,7 @@ function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
         {deck.legendInferred && <InferredMark />}
       </div>
       {legendSub && <div className="text-xs font-semibold text-muted-foreground">{legendSub}</div>}
-      <div className="mt-2 text-sm font-semibold rb-teal">▸ {deck.player}</div>
+      <div className="mt-2 text-sm font-semibold rb-teal">▸ <PlayerLink name={deck.player} slug={deck.playerSlug} /></div>
       <div className="mt-2.5 flex gap-3 text-[11px] text-muted-foreground">
         <span>{deck.counts.main} main</span>
         <span>{deck.counts.battlefields} battlefields</span>

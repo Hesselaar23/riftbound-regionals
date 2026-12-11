@@ -3,6 +3,7 @@ import type { EventDetail } from "@/types";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
+import { PlayerLink } from "./PlayerLink";
 
 export function Roster({ detail }: { detail: EventDetail }) {
   const [q, setQ] = useState("");
@@ -40,7 +41,7 @@ export function Roster({ detail }: { detail: EventDetail }) {
         {filtered.map((p, i) => (
           <Card key={p.name} className="flex-row items-center gap-2 px-3 py-2.5 text-sm">
             <span className="min-w-6 text-[11px] tabular-nums text-muted-foreground">{i + 1}</span>
-            <span className="truncate">{p.name}</span>
+            <PlayerLink name={p.name} slug={p.playerSlug} className={p.playerSlug ? "truncate font-semibold rb-teal" : "truncate"} />
           </Card>
         ))}
       </div>
