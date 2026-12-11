@@ -1,0 +1,187 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { placement, fillMissingLegends, buildSite } from '../lib/site.mjs';
+
+const P = ['CTCG'];
+const mk = (player, legend, champion, overallRank = null, extra = {}) => ({
+  player, legend, champion, overallRank, main: [], battlefields: [], runePool: [], sideboard: [], ...extra,
+});
+const article = (articleSlug, decks, extra = {}) => ({
+  articleSlug, url: `https://x/${articleSlug}/`, hash: 'h', title: articleSlug, lead: '', published: null,
+  status: 'ok', legendMeta: [], decks, capturedAt: '2026-12-11T00:00:00.000Z', ...extra,
+});
+
+const registry = { entries: [
+  { articleSlug: 'a-top-decks', slug: 'aaa-rq', name: 'Aaa Regional Qualifier', kind: 'RQ', city: 'Aaa', location: 'Aaa', date: '2026-06-01' },
+  { articleSlug: 'b-top-decks', slug: 'bbb-rc', name: 'Bbb Regional Championship', kind: 'RC', city: 'Bbb', location: 'Bbb', date: null, rosterEventId: '9' },
+  { articleSlug: 'c-top-decks', slug: 'ccc-rq', name: 'Ccc Regional Qualifier', kind: 'RQ', city: 'Ccc', location: 'Ccc', date: '2026-01-01' },
+  { articleSlug: 'd-top-decks', slug: 'ddd-rc', name: 'Ddd Regional Championship', kind: 'RC', city: 'Ddd', location: 'Ddd', date: '2026-08-01' },
+] };
+const articles = {
+  'a-top-decks': article('a-top-decks', [
+    mk('Alanzq', 'Diana, Scorn of the Moon', 'Diana, Bladed', 1, {
+      main: [{ n: 3, name: 'X' }, { n: 2, name: 'Y' }],
+      battlefields: [{ n: 1, name: 'B1' }, { n: 1, name: 'B2' }],
+      sideboard: [{ n: 2, name: 'S' }],
+    }),
+    mk('CTCG Collin K', 'Azir, Emperor of the Sands', 'Azir, Sovereign', null),
+  ], { published: '2026-06-02' }),
+  'b-top-decks': article('b-top-decks', [mk('Collin K', 'Kennen, Heart of the Tempest', 'Kennen, Swift', 3)], { published: '2026-07-01' }),
+  'd-top-decks': article('d-top-decks', [], { status: 'unparseable' }),
+};
+const rosters = {
+  'bbb-rc': { eventId: '9', players: ['Alanzq', 'Zed'] },
+  'ddd-rc': { eventId: '10', players: ['Q'] },
+};
+const input = { registry, articles, rosters, aliases: {}, prefixes: P };
+
+test('placement tiers', () => {
+  assert.deepEqual(placement(1), { label: 'Champion', tier: 't1' });
+  assert.deepEqual(placement(2), { label: 'Finalist', tier: 't2' });
+  assert.deepEqual(placement(3), { label: 'Top 4', tier: 't4' });
+  assert.deepEqual(placement(8), { label: 'Top 8', tier: 't8' });
+  assert.deepEqual(placement(16), { label: 'Top 16', tier: 't16' });
+  assert.deepEqual(placement(17), { label: 'Best of', tier: 'bo' });
+  assert.deepEqual(placement(null), { label: 'Best of', tier: 'bo' });
+});
+
+test('events: sorted by date desc, empty events dropped, roster-only kept, date falls back to published', () => {
+  const { site } = buildSite(input);
+  assert.deepEqual(site.events.map((e) => e.slug), ['ddd-rc', 'bbb-rc', 'aaa-rq']);
+  const [d, b, a] = site.events;
+  assert.deepEqual(a, {
+    slug: 'aaa-rq', name: 'Aaa Regional Qualifier', kind: 'RQ', date: '2026-06-01', location: 'Aaa',
+    deckCount: 2, rosterCount: null, hasDecks: true,
+    champion: { player: 'Alanzq', playerSlug: 'alanzq', legend: 'Diana, Scorn of the Moon' },
+    sourceUrl: 'https://x/a-top-decks/',
+  });
+  assert.equal(b.date, '2026-07-01');
+  assert.equal(b.rosterCount, 2);
+  assert.equal(b.champion, null);
+  assert.equal(d.hasDecks, false);
+  assert.equal(d.deckCount, 0);
+  assert.equal(d.rosterCount, 1);
+  assert.equal(d.sourceUrl, null);
+});
+
+test('players: only people with published decks; results across events, newest first', () => {
+  const { site } = buildSite(input);
+  assert.deepEqual(site.players.map((p) => p.slug), ['alanzq', 'collin-k']);
+  const collin = site.players[1];
+  assert.equal(collin.name, 'Collin K');
+  assert.deepEqual(collin.handles, ['CTCG Collin K', 'Collin K']);
+  assert.deepEqual(collin.results.map((r) => [r.eventSlug, r.tier, r.placement]), [
+    ['bbb-rc', 't4', 'Top 4'],
+    ['aaa-rq', 'bo', 'Best of'],
+  ]);
+  assert.deepEqual(collin.results[0], {
+    eventSlug: 'bbb-rc', eventName: 'Bbb Regional Championship', date: '2026-07-01', kind: 'RC',
+    deckId: 'bbb-rc-0', placement: 'Top 4', tier: 't4', overallRank: 3,
+    legend: 'Kennen, Heart of the Tempest', champion: 'Kennen, Swift',
+  });
+});
+
+test('event details: deck ids, player links, counts, roster links', () => {
+  const { details } = buildSite(input);
+  const a = details.find((x) => x.event.slug === 'aaa-rq');
+  assert.deepEqual(a.decks.map((d) => [d.id, d.playerSlug]), [['aaa-rq-0', 'alanzq'], ['aaa-rq-1', 'collin-k']]);
+  assert.deepEqual(a.decks[0].counts, { main: 5, battlefields: 2, sideboard: 2 });
+  assert.equal(a.roster, null);
+  const b = details.find((x) => x.event.slug === 'bbb-rc');
+  assert.deepEqual(b.roster, [{ name: 'Alanzq', playerSlug: 'alanzq' }, { name: 'Zed', playerSlug: null }]);
+  const d = details.find((x) => x.event.slug === 'ddd-rc');
+  assert.deepEqual(d.decks, []);
+  assert.equal(details.length, 3);
+});
+
+test('decks are ordered by overall rank, unranked last', () => {
+  const arts = { ...articles, 'a-top-decks': article('a-top-decks', [
+    mk('U', 'L1, a', 'C1, a', null), mk('Two', 'L2, a', 'C2, a', 2), mk('One', 'L3, a', 'C3, a', 1),
+  ]) };
+  const { details } = buildSite({ ...input, articles: arts });
+  const a = details.find((x) => x.event.slug === 'aaa-rq');
+  assert.deepEqual(a.decks.map((d) => [d.player, d.id]), [['One', 'aaa-rq-2'], ['Two', 'aaa-rq-1'], ['U', 'aaa-rq-0']]);
+});
+
+test('output is deterministic regardless of input key order', () => {
+  const reversed = Object.fromEntries(Object.entries(articles).reverse());
+  const one = JSON.stringify(buildSite(input));
+  assert.equal(JSON.stringify(buildSite(input)), one);
+  assert.equal(JSON.stringify(buildSite({ ...input, articles: reversed })), one);
+});
+
+test('a deck with no legend is kept, and the spotlight skips it', () => {
+  const arts = { 'a-top-decks': article('a-top-decks', [mk('Frodan', '', 'Zed, Unknown', 234), mk('Alanzq', 'Diana, Scorn', 'Diana, Bladed', 1)]) };
+  const { details, site } = buildSite({ ...input, articles: arts, rosters: {} });
+  const a = details.find((x) => x.event.slug === 'aaa-rq');
+  assert.equal(a.decks.length, 2);
+  assert.deepEqual(a.legendSpotlight.map((s) => s.legend), ['Diana']);
+  assert.equal(site.players.find((p) => p.slug === 'frodan').results[0].legend, '');
+});
+
+test('fillMissingLegends: champion seen in another deck → that legend, flagged', () => {
+  const arts = {
+    x: article('x', [mk('A', 'Leona, Radiant Dawn', 'Leona, Determined')]),
+    h: article('h', [mk('Frodan', '', 'Leona, Determined', 234)]),
+  };
+  const out = fillMissingLegends(arts);
+  assert.equal(out.h.decks[0].legend, 'Leona, Radiant Dawn');
+  assert.equal(out.h.decks[0].legendInferred, true);
+  assert.equal(out.x.decks[0].legendInferred, undefined);
+  assert.equal(arts.h.decks[0].legend, '', 'input not mutated');
+});
+
+test('fillMissingLegends: unseen champion, one legend with the same character name → used', () => {
+  const arts = { h: article('h', [mk('B', '', "Kai'Sa, Survivor")], {
+    legendMeta: [{ legend: 'Kai’sa, Daughter of the Void', day1: 1, day2: 0, pctDay1: '1%', pctDay2: '0%' }],
+  }) };
+  const out = fillMissingLegends(arts);
+  assert.equal(out.h.decks[0].legend, 'Kai’sa, Daughter of the Void');
+  assert.equal(out.h.decks[0].legendInferred, true);
+});
+
+test('fillMissingLegends: two possible legends → left blank', () => {
+  const arts = { h: article('h', [mk('C', '', 'Leona, Blah')], {
+    legendMeta: [
+      { legend: 'Leona, Radiant Dawn', day1: 1, day2: 0, pctDay1: '', pctDay2: '' },
+      { legend: 'Leona, Zealot', day1: 1, day2: 0, pctDay1: '', pctDay2: '' },
+    ],
+  }) };
+  const out = fillMissingLegends(arts);
+  assert.equal(out.h.decks[0].legend, '');
+  assert.equal(out.h.decks[0].legendInferred, undefined);
+});
+
+test('an inferred legend carries its flag into the deck and the player result', () => {
+  const arts = {
+    'a-top-decks': article('a-top-decks', [mk('Frodan', '', 'Leona, Determined', 234)]),
+    'b-top-decks': article('b-top-decks', [mk('A', 'Leona, Radiant Dawn', 'Leona, Determined', 1)]),
+  };
+  const { details, site } = buildSite({ ...input, articles: arts, rosters: {} });
+  const deck = details.find((x) => x.event.slug === 'aaa-rq').decks[0];
+  assert.equal(deck.legend, 'Leona, Radiant Dawn');
+  assert.equal(deck.legendInferred, true);
+  assert.equal(site.players.find((p) => p.slug === 'frodan').results[0].legendInferred, true);
+});
+
+test('fillMissingLegends: spelling variants of one legend are not "ambiguous"', () => {
+  const arts = {
+    x: article('x', [mk('A', "Kai'Sa, Daughter of the Void", "Kai'Sa, Evolutionary")]),
+    h: article('h', [mk('B', '', "Kai'Sa, Survivor")], {
+      legendMeta: [{ legend: 'Kai’sa, Daughter of the Void', day1: 1, day2: 0, pctDay1: '', pctDay2: '' }],
+    }),
+  };
+  const out = fillMissingLegends(arts);
+  assert.equal(out.h.decks[0].legend, "Kai'Sa, Daughter of the Void", 'deck spelling preferred');
+  assert.equal(out.h.decks[0].legendInferred, true);
+});
+
+test('fillMissingLegends: a bare name in a legend table does not compete with the full legend name', () => {
+  const arts = {
+    x: article('x', [mk('A', 'Diana, Scorn of the Moon', 'Diana, Bladed')]),
+    h: article('h', [mk('B', '', 'Diana, Pale')], {
+      legendMeta: [{ legend: 'Diana', day1: 1, day2: 0, pctDay1: '', pctDay2: '' }],
+    }),
+  };
+  assert.equal(fillMissingLegends(arts).h.decks[0].legend, 'Diana, Scorn of the Moon');
+});

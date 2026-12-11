@@ -1,6 +1,6 @@
 // Event registry (data/events.registry.json): one entry per results article. Entries the owner
 // has written or edited are never overwritten; unknown articles get a derived entry.
-import { slugify } from './identity.mjs';
+import { slugify, cmp } from './identity.mjs';
 
 /** @typedef {{ articleSlug: string, slug: string, name: string, kind: 'RC'|'RQ', city: string,
  *   location: string, date: string|null, rosterEventId?: string }} RegistryEntry */
@@ -45,6 +45,6 @@ export function upsertFromArticle(reg, a) {
     location: city,
     date: a.published,
   };
-  const entries = [...reg.entries, added].sort((x, y) => x.articleSlug.localeCompare(y.articleSlug));
+  const entries = [...reg.entries, added].sort((x, y) => cmp(x.articleSlug, y.articleSlug));
   return { registry: { ...reg, entries }, added };
 }

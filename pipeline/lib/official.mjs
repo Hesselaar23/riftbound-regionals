@@ -1,5 +1,6 @@
 // Helpers for official playriftbound.com pages: results-article discovery, event rosters, change hashing.
 import { createHash } from 'node:crypto';
+import { cmp } from './identity.mjs';
 
 export const INDEX_URL = 'https://playriftbound.com/en-us/news/';
 const ORIGIN = 'https://playriftbound.com';
@@ -18,7 +19,7 @@ export function listResultsArticles(newsHtml) {
     const [, path, slug] = m;
     if (RESULTS_SLUG.test(slug) && !bySlug.has(slug)) bySlug.set(slug, { slug, url: `${ORIGIN}${path}/` });
   }
-  return [...bySlug.values()].sort((a, b) => a.slug.localeCompare(b.slug));
+  return [...bySlug.values()].sort((a, b) => cmp(a.slug, b.slug));
 }
 
 /** @param {string} newsHtml @returns {boolean} */
@@ -34,7 +35,7 @@ export function parseRoster(eventHtml) {
   const unesc = eventHtml.replace(/\\"/g, '"');
   const names = new Set();
   for (const m of unesc.matchAll(/CompetePlayer","displayName":"([^"]+)"/g)) names.add(m[1]);
-  return [...names].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+  return [...names].sort((a, b) => cmp(a.toLowerCase(), b.toLowerCase()) || cmp(a, b));
 }
 
 /** @param {{ legendMeta: unknown[], decks: unknown[] }} parsed @returns {string} */

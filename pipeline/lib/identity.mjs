@@ -2,6 +2,9 @@
 // matches (plus owner-curated aliases) are treated as the same player.
 import { createHash } from 'node:crypto';
 
+/** Code-point string comparison: unlike localeCompare it gives the same order on every machine. */
+export const cmp = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+
 /**
  * @param {string} handle
  * @param {string[]} prefixes known team prefixes (data/team-prefixes.json)
@@ -67,5 +70,5 @@ export function suspectDuplicates(keys) {
     const m = k.match(/^(\S{2,5}) (.+)$/);
     if (m && set.has(m[2])) add(k, m[2]);
   }
-  return [...pairs.values()].sort((x, y) => (x[0] + '\u0000' + x[1]).localeCompare(y[0] + '\u0000' + y[1]));
+  return [...pairs.values()].sort((x, y) => cmp(x[0] + '\u0000' + x[1], y[0] + '\u0000' + y[1]));
 }
