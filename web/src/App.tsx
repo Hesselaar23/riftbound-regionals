@@ -1,11 +1,12 @@
-import { SITE, eventBySlug, playerBySlug } from "@/lib/data";
-import { shortName } from "@/lib/format";
+import { eventBySlug, playerBySlug } from "@/lib/data";
 import { href } from "@/lib/route";
 import { useRoute } from "@/lib/useRoute";
 import { EventView } from "@/components/EventView";
 import { NotFound } from "@/components/NotFound";
 import { PlayersIndex } from "@/components/PlayersIndex";
 import { PlayerPage } from "@/components/PlayerPage";
+import { Home } from "@/components/Home";
+import { EventsIndex } from "@/components/EventCard";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 
@@ -19,10 +20,10 @@ const pill = (active: boolean) =>
 
 export default function App() {
   const route = useRoute();
-  const currentEvent = route.name === "home" ? SITE.events[0]?.slug : route.name === "event" ? route.slug : null;
 
   let page: React.ReactNode;
-  if (route.name === "home") page = SITE.events[0] ? <EventView summary={SITE.events[0]} /> : <NotFound what="event" />;
+  if (route.name === "home") page = <Home />;
+  else if (route.name === "events") page = <EventsIndex />;
   else if (route.name === "event") {
     const e = eventBySlug(route.slug);
     page = e ? <EventView key={e.slug} summary={e} /> : <NotFound what="event" />;
@@ -39,18 +40,13 @@ export default function App() {
         <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur">
           <div className="mx-auto flex max-w-6xl items-center gap-4 px-5 py-3">
             <a href={href({ name: "home" })} className="flex shrink-0 items-baseline gap-2.5 font-extrabold tracking-tight">
-              <span className="rb-gold">◆</span> Riftbound Regionals
+              <span className="rb-gold">◆</span> <span className="hidden sm:inline">Riftbound Regionals</span>
             </a>
-            <nav className="-mx-1 flex min-w-0 flex-1 gap-1.5 overflow-x-auto px-1 py-1 [scrollbar-width:thin]">
-              {SITE.events.map((e) => (
-                <a key={e.slug} href={href({ name: "event", slug: e.slug })} className={pill(e.slug === currentEvent)}>
-                  {shortName(e.name)}
-                </a>
-              ))}
+            <nav className="ml-auto flex gap-1.5">
+              <a href={href({ name: "home" })} className={pill(route.name === "home")}>Home</a>
+              <a href={href({ name: "events" })} className={pill(route.name === "events" || route.name === "event")}>Events</a>
+              <a href={href({ name: "players" })} className={pill(route.name === "players" || route.name === "player")}>Players</a>
             </nav>
-            <a href={href({ name: "players" })} className={pill(route.name === "players" || route.name === "player")}>
-              Players
-            </a>
           </div>
         </header>
 

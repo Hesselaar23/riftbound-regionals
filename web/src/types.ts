@@ -1,5 +1,6 @@
 // Shapes of the generated data (pipeline/lib/site.mjs writes them).
-export type CardLine = { n: number; name: string };
+/** img: file name on Riot's CDN (see lib/cards.ts); land: landscape card (battlefields). */
+export type CardLine = { n: number; name: string; img?: string; land?: true };
 export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo";
 export type Kind = "RC" | "RQ";
 
@@ -33,7 +34,7 @@ export type PlayerResult = {
 };
 
 export type PlayerSummary = { slug: string; name: string; handles: string[]; results: PlayerResult[] };
-export type SiteData = { events: EventSummary[]; players: PlayerSummary[] };
+export type SiteData = { events: EventSummary[]; players: PlayerSummary[]; legendArt: Record<string, string> };
 
 export type Deck = {
   id: string;
@@ -41,7 +42,9 @@ export type Deck = {
   playerSlug: string;
   legend: string;
   legendInferred?: true;
+  legendImg?: string;
   champion: string;
+  championImg?: string;
   overallRank: number | null;
   placement: string;
   tier: Tier;

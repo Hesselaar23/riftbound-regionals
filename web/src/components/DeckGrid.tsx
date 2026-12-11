@@ -8,6 +8,7 @@ import { baseLegend } from "@/lib/format";
 import { InferredMark, splitLegend } from "./LegendName";
 import { TierBadge } from "./TierBadge";
 import { PlayerLink } from "./PlayerLink";
+import { artSrc } from "@/lib/cards";
 import { DeckDialog } from "./DeckDialog";
 import { Search } from "lucide-react";
 
@@ -18,9 +19,20 @@ function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
       onClick={onClick}
       className="relative cursor-pointer overflow-hidden p-4 gap-0 transition-all hover:-translate-y-0.5 hover:border-ring/60 hover:shadow-lg"
     >
-      <TierBadge tier={deck.tier} className="absolute top-0 right-0 rounded-none rounded-bl-lg">
+      <TierBadge tier={deck.tier} className="absolute top-0 right-0 z-10 rounded-none rounded-bl-lg">
         {deck.placement}
       </TierBadge>
+      <div className="-mx-4 -mt-4 mb-3 h-28 overflow-hidden bg-muted/40">
+        {deck.legendImg && (
+          <img
+            {...artSrc(deck.legendImg, 300)}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            className="size-full object-cover object-[50%_22%] opacity-90 [mask-image:linear-gradient(to_bottom,black_55%,transparent)]"
+          />
+        )}
+      </div>
       <div className="text-xs font-bold text-muted-foreground">
         {deck.overallRank ? `#${deck.overallRank} overall` : "Notable deck"}
       </div>

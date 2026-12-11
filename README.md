@@ -20,6 +20,7 @@ pipeline/lib/parse.mjs          tables → legend meta + decks
 data/articles/<slug>.json       committed cache, one per article (only rewritten when content changes)
 data/events.registry.json       one entry per article: slug, name, kind, city, location, date
 data/rosters/<event>.json       optional full rosters (see "RC rosters" below)
+data/cards.json                 card art index from Riot's official card gallery (kept if the gallery fails)
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
         ▼
@@ -62,6 +63,11 @@ To merge, map the variant key to the canonical key in `data/aliases.json`:
 **Team prefixes.** `data/team-prefixes.json` lists team tags that are stripped from the front of a
 handle ("CTCG Collin K" → "collin k"). Add a tag there when a team's players show up split.
 
+**Card art.** Images come from Riot's official card gallery
+(riftbound.leagueoflegends.com/en-us/card-gallery) and are loaded straight from Riot's image CDN at
+the size needed. The daily run refreshes `data/cards.json`, so new sets get art automatically; cards
+it can't match (usually typos in an article) show as a name tile.
+
 **Legends.** Some articles (e.g. Houston) list only the champion. The legend is then filled in
 when exactly one known legend matches that champion, and the site marks it "from champion".
 
@@ -86,7 +92,7 @@ npm install --prefix web && npm run dev --prefix web   # app with hot reload →
 ```
 pipeline/           updater, scraper and pure helpers (parse, official, identity, registry, site) + tests
 data/               committed caches and owner-edited registry/aliases/prefixes
-web/                React + Vite + Tailwind + shadcn/ui app (hash routes: #/event/<slug>, #/players, #/player/<slug>)
+web/                React + Vite + Tailwind + shadcn/ui app (hash routes: #/ home, #/events, #/event/<slug>, #/players, #/player/<slug>)
 wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftbound.hesselaar.dev
 ```
 
