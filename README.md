@@ -88,15 +88,16 @@ Fan-made; not affiliated with or endorsed by Riot Games.
 
 ## Deployment
 
-Live at **https://riftbound.hesselaar.dev** — Cloudflare Workers static assets, served
-straight from `web/dist` (see `wrangler.jsonc`), auto-deployed on every push to `main`.
-No build step runs on Cloudflare: the built site is committed.
+Live at **https://riftbound.hesselaar.dev** — a Cloudflare Worker (`riftbound-regionals`)
+serving the static assets in `web/dist` (see `wrangler.jsonc`), with the custom domain
+provisioned by the `routes` entry. Deployed by direct upload with Wrangler, not CI.
 
 **To update the live site** (e.g. after refreshing data):
 
 ```bash
 cd web && npm run build          # rebuild web/dist
-cd .. && git add -A && git commit -m "data: refresh" && git push
+cd .. && npx wrangler deploy     # upload to Cloudflare (needs `wrangler login` once)
+git add -A && git commit -m "data: refresh" && git push   # keep the repo in sync
 ```
 
-Cloudflare redeploys automatically. Linked from the hesselaar.dev portfolio.
+Linked from the hesselaar.dev portfolio.

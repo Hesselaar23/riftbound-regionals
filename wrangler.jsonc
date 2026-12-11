@@ -5,5 +5,8 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./web/dist"
-  }
+  },
+  "routes": [
+    { "pattern": "riftbound.hesselaar.dev", "custom_domain": true }
+  ]
 }
