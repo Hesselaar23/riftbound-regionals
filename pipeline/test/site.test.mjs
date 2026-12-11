@@ -197,3 +197,27 @@ test('a registry entry with no article but a roster is a roster-only event (revi
   const d = details.find((x) => x.event.slug === 'vegas-rc');
   assert.deepEqual(d.roster.map((p) => p.playerSlug), ['alanzq', null]);
 });
+
+test('with a card index, card lines, legends and champions carry their art; unknown cards stay plain', () => {
+  const cards = {
+    'legend:scorn of the moon': { img: 'diana-legend.png' },
+    'diana, bladed': { img: 'diana-unit.png' },
+    x: { img: 'x.png' },
+    b1: { img: 'b1.png', land: true },
+  };
+  const { site, details } = buildSite({ ...input, cards });
+  const deck = details.find((d) => d.event.slug === 'aaa-rq').decks.find((d) => d.player === 'Alanzq');
+  assert.equal(deck.legendImg, 'diana-legend.png');
+  assert.equal(deck.championImg, 'diana-unit.png');
+  assert.deepEqual(deck.main, [{ n: 3, name: 'X', img: 'x.png' }, { n: 2, name: 'Y' }]);
+  assert.deepEqual(deck.battlefields[0], { n: 1, name: 'B1', img: 'b1.png', land: true });
+  assert.deepEqual(site.legendArt, { 'Diana, Scorn of the Moon': 'diana-legend.png' });
+});
+
+test('without a card index the output has no art and an empty legendArt', () => {
+  const { site, details } = buildSite(input);
+  assert.deepEqual(site.legendArt, {});
+  const deck = details.find((d) => d.event.slug === 'aaa-rq').decks[0];
+  assert.equal('legendImg' in deck, false);
+  assert.equal('img' in deck.main[0], false);
+});

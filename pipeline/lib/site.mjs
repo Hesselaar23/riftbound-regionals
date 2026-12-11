@@ -1,6 +1,7 @@
 // Turn the committed caches (registry, parsed articles, rosters, aliases) into the site's data:
 // one small bundled SiteData plus one EventDetail per event. Pure and deterministic.
 import { playerKey, assignSlugs, cmp } from './identity.mjs';
+import { lookupCard } from './cards.mjs';
 
 /** @param {number|null} rank @returns {{ label: string, tier: 't1'|'t2'|'t4'|'t8'|'t16'|'bo' }} */
 export function placement(rank) {
@@ -84,9 +85,15 @@ const dateDesc = (a, b) => {
 
 /**
  * @param {{ registry: { entries: any[] }, articles: Record<string, any>, rosters: Record<string, { eventId: string, players: string[] }>,
- *   aliases: Record<string,string>, prefixes: string[] }} input
+ *   aliases: Record<string,string>, prefixes: string[], cards?: Record<string, {img: string, land?: true}> }} input
  */
-export function buildSite({ registry, articles, rosters, aliases, prefixes }) {
+export function buildSite({ registry, articles, rosters, aliases, prefixes, cards }) {
+  /** card line + its art (when the official gallery knows it) */
+  const withArt = (l) => {
+    const a = cards ? lookupCard(cards, l.name) : null;
+    return a ? { ...l, ...a } : l;
+  };
+  const legendArt = {};
   const filled = fillMissingLegends(articles);
   const keyOf = (handle) => playerKey(handle, prefixes, aliases);
 
@@ -153,8 +160,16 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes }) {
         _player: d.player,
       });
       players.set(key, pl);
+      const legendImg = cards && d.legend ? lookupCard(cards, d.legend, { legend: true })?.img : undefined;
+      const championImg = cards && d.champion ? lookupCard(cards, d.champion)?.img : undefined;
+      if (legendImg) legendArt[d.legend] = legendImg;
       return {
-        ...d, playerSlug: slug, placement: p.label, tier: p.tier,
+        ...d,
+        ...(legendImg ? { legendImg } : {}),
+        ...(championImg ? { championImg } : {}),
+        main: d.main.map(withArt), battlefields: d.battlefields.map(withArt),
+        runePool: d.runePool.map(withArt), sideboard: d.sideboard.map(withArt),
+        playerSlug: slug, placement: p.label, tier: p.tier,
         counts: { main: sum(d.main), battlefields: d.battlefields.length, sideboard: sum(d.sideboard) },
       };
     });
@@ -181,5 +196,7 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes }) {
     };
   }).sort((a, b) => cmp(a.slug, b.slug));
 
-  return { site: { events: summaries, players: playerList }, details };
+  const sortedArt = {};
+  for (const k of Object.keys(legendArt).sort(cmp)) sortedArt[k] = legendArt[k];
+  return { site: { events: summaries, players: playerList, legendArt: sortedArt }, details };
 }

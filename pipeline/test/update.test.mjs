@@ -158,6 +158,7 @@ test('a registry roster id without a roster file is fetched once; an existing fi
   ] } });
   const calls = [];
   const fetchText = async (url) => {
+    if (url.includes("card-gallery")) throw new Error("no gallery in this test");
     calls.push(url);
     return 'x{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"Alanzq\\"}{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"Zed\\"}';
   };
@@ -193,4 +194,39 @@ test('an article that lost its legend table is unparseable and keeps the good ca
   const r = await runUpdate(deps(dirs, { scrapeArticle: async (url) => structuredClone(noLegend[url]) }));
   assert.deepEqual(r.unparseable, ['vancouvers-top-decks']);
   assert.equal(readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8'), good);
+});
+
+// --- card gallery (official) ---
+const IMG = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
+const galleryHtml = (n) => {
+  const items = [{ name: 'Moonfall', publicCode: 'OGN-001/298', orientation: 'portrait', cardType: { type: [{ id: 'spell' }] }, cardImage: { url: `${IMG}moonfall.png?accountingTag=RB` } }];
+  for (let i = 1; i < n; i++) items.push({ name: `Filler ${i}`, publicCode: `OGN-${i}/999`, orientation: 'portrait', cardType: { type: [{ id: 'unit' }] }, cardImage: { url: `${IMG}f${i}.png` } });
+  return `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ cards: { items } })}</script>`;
+};
+const withGallery = (html) => async (url) => {
+  if (url.includes('card-gallery')) return html;
+  throw new Error('no network in tests');
+};
+
+test('the card gallery is cached in data/cards.json and its art reaches the decks', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs, { fetchText: withGallery(galleryHtml(600)) }));
+  const cards = readJSON(join(dirs.dataDir, 'cards.json'));
+  assert.deepEqual(cards.moonfall, { img: 'moonfall.png' });
+  const ev = readJSON(join(dirs.outDir, 'public', 'data', 'events', 'vancouver-rq.json'));
+  assert.deepEqual(ev.decks[0].main[0], { n: 3, name: 'Moonfall', img: 'moonfall.png' });
+});
+
+test('a failed or suspiciously small gallery keeps the cached cards and the run still succeeds', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs, { fetchText: withGallery(galleryHtml(600)) }));
+  const good = readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8');
+  const d1 = deps(dirs, { fetchText: withGallery(galleryHtml(3)) });
+  await runUpdate(d1);
+  assert.equal(readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8'), good);
+  assert.ok(d1.logs.some((l) => l.includes('card gallery')));
+  await runUpdate(deps(dirs)); // fetchText throws
+  assert.equal(readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8'), good);
+  const ev = readJSON(join(dirs.outDir, 'public', 'data', 'events', 'vancouver-rq.json'));
+  assert.equal(ev.decks[0].main[0].img, 'moonfall.png', 'art still comes from the cache');
 });

@@ -220,112 +220,142 @@
    "main": [
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Flash"
+     "name": "Flash",
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sneaky Deckhand"
+     "name": "Sneaky Deckhand",
+     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Traveling Merchant"
+     "name": "Traveling Merchant",
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Vi, Destructive"
+     "name": "Vi, Destructive",
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 2,
-     "name": "Draven, Showboat"
+     "name": "Draven, Showboat",
+     "img": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Fading Memories"
+     "name": "Fading Memories",
+     "img": "a2b366942f1a7ec1f4bd3c1b17e10356214705d7-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-15",
+   "legendImg": "89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png",
+   "championImg": "44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png",
    "playerSlug": "dhawally",
    "placement": "Champion",
    "tier": "t1",
@@ -343,116 +373,147 @@
    "main": [
     {
      "n": 3,
-     "name": "Catalyst of Aeons"
+     "name": "Catalyst of Aeons",
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Charm"
+     "name": "Charm",
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Dazzling Aurora"
+     "name": "Dazzling Aurora",
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Deadbloom Predator"
+     "name": "Deadbloom Predator",
+     "img": "112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Discipline"
+     "name": "Discipline",
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Find Your Center"
+     "name": "Find Your Center",
+     "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Mobilize"
+     "name": "Mobilize",
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Mountain Drake"
+     "name": "Mountain Drake",
+     "img": "8a9c1d334b217e9bd0b23dfca2054de4d0b90ff1-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rune Prison"
+     "name": "Rune Prison",
+     "img": "21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Tasty Faefolk"
+     "name": "Tasty Faefolk",
+     "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Volibear, Imposing"
+     "name": "Volibear, Imposing",
+     "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Whiteflame Protector"
+     "name": "Whiteflame Protector",
+     "img": "a5cdd793736f915fa1b4ea388af66de7b2bc00cb-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Wind Wall"
+     "name": "Wind Wall",
+     "img": "72c4dbe48d06916c847dab40340e5f05228fadfe-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Zhonya's Hourglass"
+     "name": "Zhonya's Hourglass",
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Calm Rune"
+     "name": "Calm Rune",
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 3,
-     "name": "Clockwork Keeper"
+     "name": "Clockwork Keeper",
+     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stalwart Poro"
+     "name": "Stalwart Poro",
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Wind Wall"
+     "name": "Wind Wall",
+     "img": "72c4dbe48d06916c847dab40340e5f05228fadfe-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-14",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "championImg": "0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png",
    "playerSlug": "blargh1111",
    "placement": "Top 4",
    "tier": "t4",
@@ -470,104 +531,132 @@
    "main": [
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Flash"
+     "name": "Flash",
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sneaky Deckhand"
+     "name": "Sneaky Deckhand",
+     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Traveling Merchant"
+     "name": "Traveling Merchant",
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vayne, Hunter"
+     "name": "Vayne, Hunter",
+     "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Vi, Destructive"
+     "name": "Vi, Destructive",
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vayne, Hunter"
+     "name": "Vayne, Hunter",
+     "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-20",
+   "legendImg": "89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png",
+   "championImg": "44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png",
    "playerSlug": "zent",
    "placement": "Top 4",
    "tier": "t4",
@@ -585,120 +674,152 @@
    "main": [
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Flash"
+     "name": "Flash",
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Legion Rearguard"
+     "name": "Legion Rearguard",
+     "img": "aedece01c7792c689050460db1670e6b9b15b61f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sneaky Deckhand"
+     "name": "Sneaky Deckhand",
+     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Traveling Merchant"
+     "name": "Traveling Merchant",
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Vi, Destructive"
+     "name": "Vi, Destructive",
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Flash"
+     "name": "Flash",
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Noxus Hopeful"
+     "name": "Noxus Hopeful",
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-19",
+   "legendImg": "89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png",
+   "championImg": "44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png",
    "playerSlug": "prymor",
    "placement": "Top 4",
    "tier": "t4",
@@ -716,104 +837,132 @@
    "main": [
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Hextech Ray"
+     "name": "Hextech Ray",
+     "img": "1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Noxus Hopeful"
+     "name": "Noxus Hopeful",
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ravenbloom Student"
+     "name": "Ravenbloom Student",
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Retreat"
+     "name": "Retreat",
+     "img": "71ecf6c06d3110a81ac0f01c726c06921f479a13-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Smoke Screen"
+     "name": "Smoke Screen",
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stupefy"
+     "name": "Stupefy",
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Thousand-Tailed Watcher"
+     "name": "Thousand-Tailed Watcher",
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Time Warp"
+     "name": "Time Warp",
+     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Watchful Sentry"
+     "name": "Watchful Sentry",
+     "img": "d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Mind Rune"
+     "name": "Mind Rune",
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Reaver's Row"
+     "name": "Reaver's Row",
+     "img": "364af10bac81e6ffb8658b0dc0db551608d207ce-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Candlelit Sanctum"
+     "name": "The Candlelit Sanctum",
+     "img": "f14fe78f2b7f3909eadb07bce24bd582e190653d-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Icathian Rain"
+     "name": "Icathian Rain",
+     "img": "8df37f633d3da734f3f2d85808a7cb9eadec1b04-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Lecturing Yordle"
+     "name": "Lecturing Yordle",
+     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Thermo Beam"
+     "name": "Thermo Beam",
+     "img": "88661e852b864491e6d7f5f087caf4263f61c361-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Time Warp"
+     "name": "Time Warp",
+     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-13",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "championImg": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
    "playerSlug": "alanzq1",
    "placement": "Top 8",
    "tier": "t8",
@@ -831,116 +980,147 @@
    "main": [
     {
      "n": 3,
-     "name": "Catalyst of Aeons"
+     "name": "Catalyst of Aeons",
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Charm"
+     "name": "Charm",
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Clockwork Keeper"
+     "name": "Clockwork Keeper",
+     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Deadbloom Predator"
+     "name": "Deadbloom Predator",
+     "img": "112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Discipline"
+     "name": "Discipline",
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
     },
     {
      "n": 3,
-     "name": "En Garde"
+     "name": "En Garde",
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Find Your Center"
+     "name": "Find Your Center",
+     "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pit Rookie"
+     "name": "Pit Rookie",
+     "img": "ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Primal Strength"
+     "name": "Primal Strength",
+     "img": "dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Qiyana, Victorious"
+     "name": "Qiyana, Victorious",
+     "img": "90d1a07ef0c6c8282e6eee77e479254f50752eb2-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stalwart Poro"
+     "name": "Stalwart Poro",
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Tasty Faefolk"
+     "name": "Tasty Faefolk",
+     "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Whiteflame Protector"
+     "name": "Whiteflame Protector",
+     "img": "a5cdd793736f915fa1b4ea388af66de7b2bc00cb-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Zhonya's Hourglass"
+     "name": "Zhonya's Hourglass",
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Calm Rune"
+     "name": "Calm Rune",
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 3,
-     "name": "Dazzling Aurora"
+     "name": "Dazzling Aurora",
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Mobilize"
+     "name": "Mobilize",
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Rune Prison"
+     "name": "Rune Prison",
+     "img": "21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Unyielding Spirit"
+     "name": "Unyielding Spirit",
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Volibear, Imposing"
+     "name": "Volibear, Imposing",
+     "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-18",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "championImg": "0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png",
    "playerSlug": "clyde",
    "placement": "Top 8",
    "tier": "t8",
@@ -958,124 +1138,157 @@
    "main": [
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Flash"
+     "name": "Flash",
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sneaky Deckhand"
+     "name": "Sneaky Deckhand",
+     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Traveling Merchant"
+     "name": "Traveling Merchant",
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vayne, Hunter"
+     "name": "Vayne, Hunter",
+     "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Vi, Destructive"
+     "name": "Vi, Destructive",
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fading Memories"
+     "name": "Fading Memories",
+     "img": "a2b366942f1a7ec1f4bd3c1b17e10356214705d7-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-17",
+   "legendImg": "89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png",
+   "championImg": "44eb968cf0c54e75970588b69eef5c5f5ccc9b24-744x1039.png",
    "playerSlug": "noveggies",
    "placement": "Top 8",
    "tier": "t8",
@@ -1093,63 +1306,78 @@
    "main": [
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Hextech Ray"
+     "name": "Hextech Ray",
+     "img": "1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Icathian Rain"
+     "name": "Icathian Rain",
+     "img": "8df37f633d3da734f3f2d85808a7cb9eadec1b04-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Lecturing Yordle"
+     "name": "Lecturing Yordle",
+     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Noxus Hopeful"
+     "name": "Noxus Hopeful",
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ravenbloom Student"
+     "name": "Ravenbloom Student",
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Retreat"
+     "name": "Retreat",
+     "img": "71ecf6c06d3110a81ac0f01c726c06921f479a13-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Smoke Screen"
+     "name": "Smoke Screen",
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stupefy"
+     "name": "Stupefy",
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Thousand-Tailed Watcher"
+     "name": "Thousand-Tailed Watcher",
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Time Warp"
+     "name": "Time Warp",
+     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Watchful Sentry"
+     "name": "Watchful Sentry",
+     "img": "d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png"
     },
     {
      "n": 1,
@@ -1157,52 +1385,67 @@
     },
     {
      "n": 7,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Mind Rune"
+     "name": "Mind Rune",
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Grove of the God-Willow"
+     "name": "Grove of the God-Willow",
+     "img": "1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Mega-Mech"
+     "name": "Mega-Mech",
+     "img": "f71db7b62798a2a10a1ab0d293c26ac9dd163c6a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Singularity"
+     "name": "Singularity",
+     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Smoke Screen"
+     "name": "Smoke Screen",
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-16",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "championImg": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
    "playerSlug": "georgeg",
    "placement": "Top 8",
    "tier": "t8",
@@ -1220,112 +1463,142 @@
    "main": [
     {
      "n": 2,
-     "name": "Acceptable Losses"
+     "name": "Acceptable Losses",
+     "img": "b2b470bab1ae511ab9de0b1ce576e2050532a081-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Bullet Time"
+     "name": "Bullet Time",
+     "img": "96ed7f6b121a7f46003534393350838efe2776f0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Catalyst of Aeons"
+     "name": "Catalyst of Aeons",
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Dazzling Aurora"
+     "name": "Dazzling Aurora",
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Deadbloom Predator"
+     "name": "Deadbloom Predator",
+     "img": "112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Invert Timelines"
+     "name": "Invert Timelines",
+     "img": "b916326fdcf61af4630d953c7540a4aa97e6db01-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Mindsplitter"
+     "name": "Mindsplitter",
+     "img": "8753058698cff6455da6cccd13a7fe901a164051-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Mobilize"
+     "name": "Mobilize",
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Pack of Wonders"
+     "name": "Pack of Wonders",
+     "img": "a0830f326c49abe7fb1d3c9787e7ce5d7b776eec-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Soulgorger"
+     "name": "Soulgorger",
+     "img": "439c4fa7c8c47cba41df8bce3fe3c8068d297382-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Treasure Trove"
+     "name": "Treasure Trove",
+     "img": "682f5ee828ede4dbaf428cd0666db64ee8bae722-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Volibear, Imposing"
+     "name": "Volibear, Imposing",
+     "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 2,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Possession"
+     "name": "Possession",
+     "img": "f26462174fd01407f25f7d49a70862d2b9af35cc-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Unyielding Spirit"
+     "name": "Unyielding Spirit",
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-12",
+   "legendImg": "e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png",
+   "championImg": "3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png",
    "playerSlug": "trinityjohn",
    "placement": "Top 16",
    "tier": "t16",
@@ -1343,116 +1616,147 @@
    "main": [
     {
      "n": 3,
-     "name": "Consult the Past"
+     "name": "Consult the Past",
+     "img": "198d950d3933972273ec714e9264cbd563ea6920-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Dr. Mundo, Expert"
+     "name": "Dr. Mundo, Expert",
+     "img": "cf51fe8bedf5139e8cc1fc062969949ea7b121f0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ember Monk"
+     "name": "Ember Monk",
+     "img": "0441f70a7acc377d8cbe08559b7a2fc3139c903b-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Flash"
+     "name": "Flash",
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ravenbloom Student"
+     "name": "Ravenbloom Student",
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Retreat"
+     "name": "Retreat",
+     "img": "71ecf6c06d3110a81ac0f01c726c06921f479a13-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Sprite Call"
+     "name": "Sprite Call",
+     "img": "ab3db48dcbb12b01151d3a08c2412020380b7ca5-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Sprite Mother"
+     "name": "Sprite Mother",
+     "img": "65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stupefy"
+     "name": "Stupefy",
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Thousand-Tailed Watcher"
+     "name": "Thousand-Tailed Watcher",
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Tideturner"
+     "name": "Tideturner",
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Mind Rune"
+     "name": "Mind Rune",
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Grove of the God-Willow"
+     "name": "Grove of the God-Willow",
+     "img": "1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Windswept Hillock"
+     "name": "Windswept Hillock",
+     "img": "aba557a4053fd76c6aa95b2b907ec682bad70d9f-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Convergent Mutation"
+     "name": "Convergent Mutation",
+     "img": "61d414fc67ff52b9082e282e628dd0916afd8454-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Lecturing Yordle"
+     "name": "Lecturing Yordle",
+     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Mega-Mech"
+     "name": "Mega-Mech",
+     "img": "f71db7b62798a2a10a1ab0d293c26ac9dd163c6a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Smoke Screen"
+     "name": "Smoke Screen",
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Sprite Mother"
+     "name": "Sprite Mother",
+     "img": "65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-11",
+   "legendImg": "9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png",
+   "championImg": "ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png",
    "playerSlug": "gorica",
    "placement": "Best of",
    "tier": "bo",
@@ -1470,108 +1774,137 @@
    "main": [
     {
      "n": 3,
-     "name": "Anivia, Primal"
+     "name": "Anivia, Primal",
+     "img": "ca1a56035333e31b3a04d67ee9131bb4d533e5db-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Catalyst of Aeons"
+     "name": "Catalyst of Aeons",
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Dazzling Aurora"
+     "name": "Dazzling Aurora",
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Deadbloom Predator"
+     "name": "Deadbloom Predator",
+     "img": "112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Get Excited!"
+     "name": "Get Excited!",
+     "img": "2906c932c482af17fbb2979a8c42a6992f95d6a6-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Incinerate"
+     "name": "Incinerate",
+     "img": "46e4eaada1412f9b6c24751bdb3932c6a51e905f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Iron Ballista"
+     "name": "Iron Ballista",
+     "img": "9b5cfe757b6067994e17e284eba46433880a1461-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Kadregrin the Infernal"
+     "name": "Kadregrin the Infernal",
+     "img": "733c32b1fccc7e2983cbb3586358152f90a6df04-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Magma Wurm"
+     "name": "Magma Wurm",
+     "img": "f6565b15f65f538804e6a56623c8aa2eedeffc22-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Mobilize"
+     "name": "Mobilize",
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sky Splitter"
+     "name": "Sky Splitter",
+     "img": "01faae468720dd5bf5e3fe12ba56c01af70263be-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 2,
-     "name": "Stormbringer"
+     "name": "Stormbringer",
+     "img": "d86c4137cc7f77f103cd7d6228125df8cb9a54e1-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Unyielding Spirit"
+     "name": "Unyielding Spirit",
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Void Seeker"
+     "name": "Void Seeker",
+     "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Warwick, Hunter"
+     "name": "Warwick, Hunter",
+     "img": "fcbf878905001fa81858e9f081346fd05425f264-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-10",
+   "legendImg": "8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png",
+   "championImg": "c9165d49b8caae9a856433cd5151e8b368eb80b5-744x1039.png",
    "playerSlug": "malakx",
    "placement": "Best of",
    "tier": "bo",
@@ -1589,132 +1922,167 @@
    "main": [
     {
      "n": 1,
-     "name": "Charm"
+     "name": "Charm",
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Clockwork Keeper"
+     "name": "Clockwork Keeper",
+     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Discipline"
+     "name": "Discipline",
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
     },
     {
      "n": 3,
-     "name": "En Garde"
+     "name": "En Garde",
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Mask of Foresight"
+     "name": "Mask of Foresight",
+     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Mindsplitter"
+     "name": "Mindsplitter",
+     "img": "8753058698cff6455da6cccd13a7fe901a164051-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rhasa the Sunderer"
+     "name": "Rhasa the Sunderer",
+     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stacked Deck"
+     "name": "Stacked Deck",
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stalwart Poro"
+     "name": "Stalwart Poro",
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Tideturner"
+     "name": "Tideturner",
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Traveling Merchant"
+     "name": "Traveling Merchant",
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Wielder of Water"
+     "name": "Wielder of Water",
+     "img": "5b38a7758705bd739caf07b5c0c49482a4a23015-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Zhonya's Hourglass"
+     "name": "Zhonya's Hourglass",
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Calm Rune"
+     "name": "Calm Rune",
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Targon's Peak"
+     "name": "Targon's Peak",
+     "img": "6ff1b34ad231645910f670496e1662de0b545a44-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Windswept Hillock"
+     "name": "Windswept Hillock",
+     "img": "aba557a4053fd76c6aa95b2b907ec682bad70d9f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Gust"
+     "name": "Gust",
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Mask of Foresight"
+     "name": "Mask of Foresight",
+     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Tideturner"
+     "name": "Tideturner",
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Zhonya's Hourglass"
+     "name": "Zhonya's Hourglass",
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-9",
+   "legendImg": "33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png",
+   "championImg": "1643a6c93626884c93363557e1a483642bda6c45-744x1039.png",
    "playerSlug": "ghael-winds",
    "placement": "Best of",
    "tier": "bo",
@@ -1732,116 +2100,147 @@
    "main": [
     {
      "n": 2,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Charm"
+     "name": "Charm",
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Clockwork Keeper"
+     "name": "Clockwork Keeper",
+     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Deadbloom Predator"
+     "name": "Deadbloom Predator",
+     "img": "112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Discipline"
+     "name": "Discipline",
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Dragon's Rage"
+     "name": "Dragon's Rage",
+     "img": "7f4cbd4fb340cc13b3fbe0ec0db706464d9b29f4-744x1039.png"
     },
     {
      "n": 2,
-     "name": "En Garde"
+     "name": "En Garde",
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Find Your Center"
+     "name": "Find Your Center",
+     "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pit Rookie"
+     "name": "Pit Rookie",
+     "img": "ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Qiyana, Victorious"
+     "name": "Qiyana, Victorious",
+     "img": "90d1a07ef0c6c8282e6eee77e479254f50752eb2-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Stalwart Poro"
+     "name": "Stalwart Poro",
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Sunlit Guardian"
+     "name": "Sunlit Guardian",
+     "img": "28bce7a662b9008f65565300f828d98790a641e1-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Tasty Faefolk"
+     "name": "Tasty Faefolk",
+     "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Udyr, Wildman"
+     "name": "Udyr, Wildman",
+     "img": "2e461e5d05b5ee86e47a425c42c6f3b3c12bc4cf-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Wizened Elder"
+     "name": "Wizened Elder",
+     "img": "7b98797789ad7e3a6cf52126b82a42ec6f269bb7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Zhonya's Hourglass"
+     "name": "Zhonya's Hourglass",
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Calm Rune"
+     "name": "Calm Rune",
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Grove of the God-Willow"
+     "name": "Grove of the God-Willow",
+     "img": "1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Monastery of Hirana"
+     "name": "Monastery of Hirana",
+     "img": "8767d9ed30e2873d3fa1045f973be229da56175d-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 2,
-     "name": "Primal Strength"
+     "name": "Primal Strength",
+     "img": "dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rune Prison"
+     "name": "Rune Prison",
+     "img": "21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Unyielding Spirit"
+     "name": "Unyielding Spirit",
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-8",
+   "legendImg": "ffe064e002d3b9a366748eb85102a769b2545835-744x1039.png",
+   "championImg": "eca1aec1304de9c237751eb0aeed620b9ad0408e-744x1039.png",
    "playerSlug": "lmjeffjones",
    "placement": "Best of",
    "tier": "bo",
@@ -1859,112 +2258,142 @@
    "main": [
     {
      "n": 3,
-     "name": "Call to Glory"
+     "name": "Call to Glory",
+     "img": "ced53bc3fb15f263471067fc3868295b09e62a07-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Cull the Weak"
+     "name": "Cull the Weak",
+     "img": "49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Daring Poro"
+     "name": "Daring Poro",
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Faithful Manufactor"
+     "name": "Faithful Manufactor",
+     "img": "b41107b7456a2a38d203983b1e504e3789d6b6ea-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Hidden Blade"
+     "name": "Hidden Blade",
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Lecturing Yordle"
+     "name": "Lecturing Yordle",
+     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Machine Evangel"
+     "name": "Machine Evangel",
+     "img": "ad15d4ff89548e83dcede9b209b12233652cf3a1-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Noxian Drummer"
+     "name": "Noxian Drummer",
+     "img": "45a69adf92b6951c8c8fa974273c22aade312068-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Ravenbloom Student"
+     "name": "Ravenbloom Student",
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Riptide Rex"
+     "name": "Riptide Rex",
+     "img": "e09bf1fb6d72da31d415ea31ae7413fe7f02d650-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Singularity"
+     "name": "Singularity",
+     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sprite Mother"
+     "name": "Sprite Mother",
+     "img": "65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stupefy"
+     "name": "Stupefy",
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Thousand-Tailed Watcher"
+     "name": "Thousand-Tailed Watcher",
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vanguard Attendant"
+     "name": "Vanguard Attendant",
+     "img": "4ce467c1d51a65ab4fbae918dca38ae90b510844-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Mind Rune"
+     "name": "Mind Rune",
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Order Rune"
+     "name": "Order Rune",
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Trifarian War Camp"
+     "name": "Trifarian War Camp",
+     "img": "3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 2,
-     "name": "Cruel Patron"
+     "name": "Cruel Patron",
+     "img": "c1c2c08fa0032a245c1ffee6ba29fff2826bd468-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Grand Strategem"
+     "name": "Grand Strategem",
+     "img": "bda7514aefa94ac3f368690cdd2d0f955d44c089-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Imperial Decree"
+     "name": "Imperial Decree",
+     "img": "fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Salvage"
+     "name": "Salvage",
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Smoke Screen"
+     "name": "Smoke Screen",
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-7",
+   "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
+   "championImg": "ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png",
    "playerSlug": "gambit01",
    "placement": "Best of",
    "tier": "bo",
@@ -1982,124 +2411,157 @@
    "main": [
     {
      "n": 3,
-     "name": "Baited Hook"
+     "name": "Baited Hook",
+     "img": "7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Daring Poro"
+     "name": "Daring Poro",
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Draven, Showboat"
+     "name": "Draven, Showboat",
+     "img": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Faithful Manufactor"
+     "name": "Faithful Manufactor",
+     "img": "b41107b7456a2a38d203983b1e504e3789d6b6ea-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Falling Star"
+     "name": "Falling Star",
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Hidden Blade"
+     "name": "Hidden Blade",
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Imperial Decree"
+     "name": "Imperial Decree",
+     "img": "fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Noxus Hopeful"
+     "name": "Noxus Hopeful",
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pouty Poro"
+     "name": "Pouty Poro",
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Seal of Unity"
+     "name": "Seal of Unity",
+     "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Spectral Matron"
+     "name": "Spectral Matron",
+     "img": "c8aebd03c8722d485ebfc38774488778c756ff5c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Trifarian Gloryseeker"
+     "name": "Trifarian Gloryseeker",
+     "img": "19ad6a0e743b56021b9651a2105034a488e172e8-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Vanguard Captain"
+     "name": "Vanguard Captain",
+     "img": "f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vayne, Hunter"
+     "name": "Vayne, Hunter",
+     "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Order Rune"
+     "name": "Order Rune",
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Trifarian War Camp"
+     "name": "Trifarian War Camp",
+     "img": "3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Facebreaker"
+     "name": "Facebreaker",
+     "img": "b7cddc717b886bb955b900ffaae4db9154a19280-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Grand Strategem"
+     "name": "Grand Strategem",
+     "img": "bda7514aefa94ac3f368690cdd2d0f955d44c089-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Imperial Decree"
+     "name": "Imperial Decree",
+     "img": "fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Salvage"
+     "name": "Salvage",
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Shen, Kinkou"
+     "name": "Shen, Kinkou",
+     "img": "25f3a9fa33201278ebf475b2d02dae8c0c0cb20c-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vayne, Hunter"
+     "name": "Vayne, Hunter",
+     "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-6",
+   "legendImg": "5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png",
+   "championImg": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
    "playerSlug": "puyshpii",
    "placement": "Best of",
    "tier": "bo",
@@ -2117,120 +2579,152 @@
    "main": [
     {
      "n": 3,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Discipline"
+     "name": "Discipline",
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
     },
     {
      "n": 3,
-     "name": "En Garde"
+     "name": "En Garde",
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Find Your Center"
+     "name": "Find Your Center",
+     "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Lecturing Yordle"
+     "name": "Lecturing Yordle",
+     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Ravenbloom Student"
+     "name": "Ravenbloom Student",
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Retreat"
+     "name": "Retreat",
+     "img": "71ecf6c06d3110a81ac0f01c726c06921f479a13-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Sona, Harmonious"
+     "name": "Sona, Harmonious",
+     "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Sprite Mother"
+     "name": "Sprite Mother",
+     "img": "65c06528f88de1ac207b382d4830ccfdd08a2d12-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stalwart Poro"
+     "name": "Stalwart Poro",
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stupefy"
+     "name": "Stupefy",
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Tasty Faefolk"
+     "name": "Tasty Faefolk",
+     "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Thousand-Tailed Watcher"
+     "name": "Thousand-Tailed Watcher",
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Time Warp"
+     "name": "Time Warp",
+     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Watchful Sentry"
+     "name": "Watchful Sentry",
+     "img": "d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Wind Wall"
+     "name": "Wind Wall",
+     "img": "72c4dbe48d06916c847dab40340e5f05228fadfe-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Calm Rune"
+     "name": "Calm Rune",
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Mind Rune"
+     "name": "Mind Rune",
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Grove of the God-Willow"
+     "name": "Grove of the God-Willow",
+     "img": "1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Ahri, Inquisitive"
+     "name": "Ahri, Inquisitive",
+     "img": "cfa28e1abcac1db780d11e82985e13ee5978290d-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Charm"
+     "name": "Charm",
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Dr. Mundo, Expert"
+     "name": "Dr. Mundo, Expert",
+     "img": "cf51fe8bedf5139e8cc1fc062969949ea7b121f0-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Fox-Fire"
+     "name": "Fox-Fire",
+     "img": "7ad9d6a46a1c54080d54950a0044da3a82e32b45-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Mystic Reversal"
+     "name": "Mystic Reversal",
+     "img": "298fe91f9d76086b7d77880e11016ed46389b61b-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rune Prison"
+     "name": "Rune Prison",
+     "img": "21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-5",
+   "legendImg": "56457c7986d3f140b7123a988149cc30a83493a7-744x1039.png",
+   "championImg": "fabbcc2f83f397cf07299236a702db05a151053b-744x1039.png",
    "playerSlug": "kale",
    "placement": "Best of",
    "tier": "bo",
@@ -2248,116 +2742,147 @@
    "main": [
     {
      "n": 3,
-     "name": "Arena Bar"
+     "name": "Arena Bar",
+     "img": "519306d1d4a36f2d54fe0982268a197a257f5e5d-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Call to Glory"
+     "name": "Call to Glory",
+     "img": "ced53bc3fb15f263471067fc3868295b09e62a07-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Cithria of Cloudfield"
+     "name": "Cithria of Cloudfield",
+     "img": "6f0931db65e25e0a8d8351ffb97f8deed5dc0aa9-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Daring Poro"
+     "name": "Daring Poro",
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Fiora, Victorious"
+     "name": "Fiora, Victorious",
+     "img": "24d4d1997e6a5b145412e402fc69399d590ecda0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "First Mate"
+     "name": "First Mate",
+     "img": "85e2b436ea482d53563cc5fa955f2a867ee6c32f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Hidden Blade"
+     "name": "Hidden Blade",
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Kinkou Monk"
+     "name": "Kinkou Monk",
+     "img": "648b22c6f419ee55723247bbf4c3ac10f0be9ab5-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Pit Rookie"
+     "name": "Pit Rookie",
+     "img": "ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Primal Strength"
+     "name": "Primal Strength",
+     "img": "dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Qiyana, Victorious"
+     "name": "Qiyana, Victorious",
+     "img": "90d1a07ef0c6c8282e6eee77e479254f50752eb2-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Sett, Brawler"
+     "name": "Sett, Brawler",
+     "img": "00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Sett, Kingpin"
+     "name": "Sett, Kingpin",
+     "img": "bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Showstopper"
+     "name": "Showstopper",
+     "img": "c9b6f7a7cca1589fb53276f74ac8bc547b31e5ec-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Order Rune"
+     "name": "Order Rune",
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Grove of the God-Willow"
+     "name": "Grove of the God-Willow",
+     "img": "1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Monastery of Hirana"
+     "name": "Monastery of Hirana",
+     "img": "8767d9ed30e2873d3fa1045f973be229da56175d-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Dreaming Tree"
+     "name": "The Dreaming Tree",
+     "img": "82a30070a1461db889539b4b4b3c678990e19b6c-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Daring Poro"
+     "name": "Daring Poro",
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Salvage"
+     "name": "Salvage",
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Sett, Kingpin"
+     "name": "Sett, Kingpin",
+     "img": "bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Unyielding Spirit"
+     "name": "Unyielding Spirit",
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Vengeance"
+     "name": "Vengeance",
+     "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-4",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "championImg": "bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png",
    "playerSlug": "boiwaffle",
    "placement": "Best of",
    "tier": "bo",
@@ -2375,112 +2900,142 @@
    "main": [
     {
      "n": 3,
-     "name": "Chemtech Enforcer"
+     "name": "Chemtech Enforcer",
+     "img": "19dcf211457d9c9c6e9ea0cd32af76c2c92a3160-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Cleave"
+     "name": "Cleave",
+     "img": "95d476a1e88ff547fb846149619177bc7e3cea9f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Darius, Trifarian"
+     "name": "Darius, Trifarian",
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Flame Chompers"
+     "name": "Flame Chompers",
+     "img": "1f6f5ebd18e5daac30d62626fddd785c4b457c2b-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Jinx, Rebel"
+     "name": "Jinx, Rebel",
+     "img": "a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Kai'Sa, Survivor"
+     "name": "Kai'Sa, Survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Legion Rearguard"
+     "name": "Legion Rearguard",
+     "img": "aedece01c7792c689050460db1670e6b9b15b61f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Noxus Hopeful"
+     "name": "Noxus Hopeful",
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Ride the Wind"
+     "name": "Ride the Wind",
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Scrapheap"
+     "name": "Scrapheap",
+     "img": "198088dda16a95186a597433c3a62e8d982e666c-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Super Mega Death Rocket!"
+     "name": "Super Mega Death Rocket!",
+     "img": "95d6fd4d7944e759cfe7ee5e208fa329b719333b-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Traveling Merchant"
+     "name": "Traveling Merchant",
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Unlicensed Armory"
+     "name": "Unlicensed Armory",
+     "img": "1a80bedd893d9024fc90f108da36b4fd1d496ad6-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Vi, Destructive"
+     "name": "Vi, Destructive",
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
     },
     {
      "n": 5,
-     "name": "Chaos Rune"
+     "name": "Chaos Rune",
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
     },
     {
      "n": 7,
-     "name": "Fury Rune"
+     "name": "Fury Rune",
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "The Arena's Greatest"
+     "name": "The Arena's Greatest",
+     "img": "2afd8bdfdd42b1595af0746a6c6b92879ac770d6-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Windswept Hillock"
+     "name": "Windswept Hillock",
+     "img": "aba557a4053fd76c6aa95b2b907ec682bad70d9f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Zaun Warrens"
+     "name": "Zaun Warrens",
+     "img": "458ee40086c77b43b98c2decbaf33a4aa2359bb9-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Fight or Flight"
+     "name": "Fight or Flight",
+     "img": "2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Rebuke"
+     "name": "Rebuke",
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sneaky Deckhand"
+     "name": "Sneaky Deckhand",
+     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Super Mega Death Rocket!"
+     "name": "Super Mega Death Rocket!",
+     "img": "95d6fd4d7944e759cfe7ee5e208fa329b719333b-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vi, Destructive"
+     "name": "Vi, Destructive",
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-3",
+   "legendImg": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
+   "championImg": "a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png",
    "playerSlug": "eric",
    "placement": "Best of",
    "tier": "bo",
@@ -2498,116 +3053,147 @@
    "main": [
     {
      "n": 3,
-     "name": "Blast of Power"
+     "name": "Blast of Power",
+     "img": "026f851a703601fce4142c0791e913377c170b47-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Carnivorous Snapvine"
+     "name": "Carnivorous Snapvine",
+     "img": "5ceaec3452d623931b5ac93d0af26b180b9646de-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Catalyst of Aeons"
+     "name": "Catalyst of Aeons",
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Challenge"
+     "name": "Challenge",
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Confront"
+     "name": "Confront",
+     "img": "691a38a7c344fdb5ee86e34d41321d99754286a7-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Cull the Weak"
+     "name": "Cull the Weak",
+     "img": "49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Dazzling Aurora"
+     "name": "Dazzling Aurora",
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Deadbloom Predator"
+     "name": "Deadbloom Predator",
+     "img": "112b4b3847b26ea2d245ac0976717d109be7b032-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Divine Judgment"
+     "name": "Divine Judgment",
+     "img": "995778eea2e24fdc62ade38c2baa25b9f1e6ab79-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Forge of the Future"
+     "name": "Forge of the Future",
+     "img": "8e6a76d28590bcd835b0a9a1e806fe0fa6883141-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Harnessed Dragon"
+     "name": "Harnessed Dragon",
+     "img": "00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Hidden Blade"
+     "name": "Hidden Blade",
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Mobilize"
+     "name": "Mobilize",
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Mountain Drake"
+     "name": "Mountain Drake",
+     "img": "8a9c1d334b217e9bd0b23dfca2054de4d0b90ff1-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Primal Strength"
+     "name": "Primal Strength",
+     "img": "dfd910a9836cd36340d0ffdb5fe8cb92a1069963-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Seal of Unity"
+     "name": "Seal of Unity",
+     "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Stormclaw Ursine"
+     "name": "Stormclaw Ursine",
+     "img": "137e5a1faec1c8b26a5a0abc7802f6461cc725c8-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Body Rune"
+     "name": "Body Rune",
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Order Rune"
+     "name": "Order Rune",
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Obelisk of Power"
+     "name": "Obelisk of Power",
+     "img": "649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Sigil of the Storm"
+     "name": "Sigil of the Storm",
+     "img": "9b795e7a2af421aabc01dc6f35c0b5d547fe3c0e-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 1,
-     "name": "Carnivorous Snapvine"
+     "name": "Carnivorous Snapvine",
+     "img": "5ceaec3452d623931b5ac93d0af26b180b9646de-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sabotage"
+     "name": "Sabotage",
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Salvage"
+     "name": "Salvage",
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Unyielding Spirit"
+     "name": "Unyielding Spirit",
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-2",
+   "legendImg": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
+   "championImg": "67c22dc29a7a28dabe0f169a7848c25bef1fbda4-744x1039.png",
    "playerSlug": "riftboundtee",
    "placement": "Best of",
    "tier": "bo",
@@ -2625,116 +3211,147 @@
    "main": [
     {
      "n": 3,
-     "name": "Blast of Power"
+     "name": "Blast of Power",
+     "img": "026f851a703601fce4142c0791e913377c170b47-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Consult the Past"
+     "name": "Consult the Past",
+     "img": "198d950d3933972273ec714e9264cbd563ea6920-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Cull the Weak"
+     "name": "Cull the Weak",
+     "img": "49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Daring Poro"
+     "name": "Daring Poro",
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Faithful Manufactor"
+     "name": "Faithful Manufactor",
+     "img": "b41107b7456a2a38d203983b1e504e3789d6b6ea-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Falling Comet"
+     "name": "Falling Comet",
+     "img": "eaaf300a07d5b2927fe9a601d70f2a01b512cc7e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Final Spark"
+     "name": "Final Spark",
+     "img": "4558a2dc1bb1f1b8a73ec0d82244654e84b12687-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Harnessed Dragon"
+     "name": "Harnessed Dragon",
+     "img": "00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Hidden Blade"
+     "name": "Hidden Blade",
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Machine Evangel"
+     "name": "Machine Evangel",
+     "img": "ad15d4ff89548e83dcede9b209b12233652cf3a1-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Noxian Drummer"
+     "name": "Noxian Drummer",
+     "img": "45a69adf92b6951c8c8fa974273c22aade312068-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Recruit the Vanguard"
+     "name": "Recruit the Vanguard",
+     "img": "81d1c47459606f7b627778cce9b5f0e44d80f7fa-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Singularity"
+     "name": "Singularity",
+     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Soaring Scout"
+     "name": "Soaring Scout",
+     "img": "75b6ce420888035b566c3795cabe0999a9a918b0-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Time Warp"
+     "name": "Time Warp",
+     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Unchecked Power"
+     "name": "Unchecked Power",
+     "img": "c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Watchful Sentry"
+     "name": "Watchful Sentry",
+     "img": "d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Mind Rune"
+     "name": "Mind Rune",
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Order Rune"
+     "name": "Order Rune",
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Aspirant's Climb"
+     "name": "Aspirant's Climb",
+     "img": "9301593f3800e68427469d38181b578a672473c3-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "The Grand Plaza"
+     "name": "The Grand Plaza",
+     "img": "f9ca8d04cb269ad99bca7e6dae874cad1bec336a-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Vilemaw's Lair"
+     "name": "Vilemaw's Lair",
+     "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 3,
-     "name": "Imperial Decree"
+     "name": "Imperial Decree",
+     "img": "fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Machine Evangel"
+     "name": "Machine Evangel",
+     "img": "ad15d4ff89548e83dcede9b209b12233652cf3a1-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Recruit the Vanguard"
+     "name": "Recruit the Vanguard",
+     "img": "81d1c47459606f7b627778cce9b5f0e44d80f7fa-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Salvage"
+     "name": "Salvage",
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-1",
+   "legendImg": "44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png",
+   "championImg": "17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png",
    "playerSlug": "ryanempire",
    "placement": "Best of",
    "tier": "bo",
@@ -2752,112 +3369,142 @@
    "main": [
     {
      "n": 3,
-     "name": "Call to Glory"
+     "name": "Call to Glory",
+     "img": "ced53bc3fb15f263471067fc3868295b09e62a07-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Clockwork Keeper"
+     "name": "Clockwork Keeper",
+     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Defy"
+     "name": "Defy",
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Discipline"
+     "name": "Discipline",
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
     },
     {
      "n": 3,
-     "name": "En Garde"
+     "name": "En Garde",
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Facebreaker"
+     "name": "Facebreaker",
+     "img": "b7cddc717b886bb955b900ffaae4db9154a19280-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Fiora, Victorious"
+     "name": "Fiora, Victorious",
+     "img": "24d4d1997e6a5b145412e402fc69399d590ecda0-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Leona, Determined"
+     "name": "Leona, Determined",
+     "img": "39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Rune Prison"
+     "name": "Rune Prison",
+     "img": "21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sett, Kingpin"
+     "name": "Sett, Kingpin",
+     "img": "bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Solari Shieldbearer"
+     "name": "Solari Shieldbearer",
+     "img": "9387ea6480c9fd6991760b07a178c07a5fcf1c57-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Stalwart Poro"
+     "name": "Stalwart Poro",
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Sunlit Guardian"
+     "name": "Sunlit Guardian",
+     "img": "28bce7a662b9008f65565300f828d98790a641e1-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Zenith Blade"
+     "name": "Zenith Blade",
+     "img": "a572f0bc3ed1bd47c5759d36f5b951b15338e57e-744x1039.png"
     },
     {
      "n": 2,
-     "name": "Zhonya's Hourglass"
+     "name": "Zhonya's Hourglass",
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Calm Rune"
+     "name": "Calm Rune",
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
     },
     {
      "n": 6,
-     "name": "Order Rune"
+     "name": "Order Rune",
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
     }
    ],
    "battlefields": [
     {
      "n": 1,
-     "name": "Grove of the God-Willow"
+     "name": "Grove of the God-Willow",
+     "img": "1574863000ab23d69cbd388a32b1a09f29f78d5f-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Monastery of Hirana"
+     "name": "Monastery of Hirana",
+     "img": "8767d9ed30e2873d3fa1045f973be229da56175d-1038x744.png",
+     "land": true
     },
     {
      "n": 1,
-     "name": "Windswept Hillock"
+     "name": "Windswept Hillock",
+     "img": "aba557a4053fd76c6aa95b2b907ec682bad70d9f-1038x744.png",
+     "land": true
     }
    ],
    "runePool": [],
    "sideboard": [
     {
      "n": 2,
-     "name": "Hidden Blade"
+     "name": "Hidden Blade",
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Leona, Zealot"
+     "name": "Leona, Zealot",
+     "img": "3bd1e924bec41b0f733fc8b93dc8918ce5a53ba4-744x1039.png"
     },
     {
      "n": 3,
-     "name": "Salvage"
+     "name": "Salvage",
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Vengeance"
+     "name": "Vengeance",
+     "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Wind Wall"
+     "name": "Wind Wall",
+     "img": "72c4dbe48d06916c847dab40340e5f05228fadfe-744x1039.png"
     }
    ],
    "legendInferred": true,
    "id": "houston-rq-0",
+   "legendImg": "822b8bc7987a47498550708b18ef166b121fd620-744x1039.png",
+   "championImg": "39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png",
    "playerSlug": "frodan",
    "placement": "Best of",
    "tier": "bo",

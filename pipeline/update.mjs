@@ -9,6 +9,10 @@ import { INDEX_URL, listResultsArticles, indexTruncated, parseRoster, contentHas
 import { playerKey, suspectDuplicates } from './lib/identity.mjs';
 import { upsertFromArticle } from './lib/registry.mjs';
 import { buildSite } from './lib/site.mjs';
+import { GALLERY_URL, parseGallery, buildCardIndex } from './lib/cards.mjs';
+
+/** Fewer cards than this means the gallery page changed shape; keep the cached art instead. */
+const MIN_GALLERY_CARDS = 500;
 
 const readJSON = (p, fallback) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback);
 const toText = (x) => JSON.stringify(x, null, 1) + '\n';
@@ -102,6 +106,20 @@ export async function runUpdate(deps) {
     }
   }
 
+  // Card art from the official gallery; any problem keeps the cached index (art is never wiped).
+  const cardsPath = join(dataDir, 'cards.json');
+  try {
+    const gallery = parseGallery(await fetchText(GALLERY_URL));
+    if (gallery.length >= MIN_GALLERY_CARDS) {
+      if (writeJSON(cardsPath, buildCardIndex(gallery))) log(`card gallery: updated (${gallery.length} cards)`);
+    } else {
+      log(`card gallery: only ${gallery.length} cards found — keeping the cached art`);
+    }
+  } catch (err) {
+    log(`card gallery failed (${err.message}) — keeping the cached art`);
+  }
+  const cards = readJSON(cardsPath, undefined);
+
   // Regenerate the site data from every cached article.
   const articles = {};
   if (existsSync(articlesDir)) {
@@ -110,7 +128,7 @@ export async function runUpdate(deps) {
       articles[a.articleSlug] = a;
     }
   }
-  const { site, details } = buildSite({ registry, articles, rosters, aliases, prefixes });
+  const { site, details } = buildSite({ registry, articles, rosters, aliases, prefixes, cards });
   writeJSON(join(outDir, 'src', 'data', 'site.json'), site);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });
