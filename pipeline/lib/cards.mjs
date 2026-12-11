@@ -1,0 +1,87 @@
+// Official card gallery → card art lookup. Images are hotlinked from Riot's CDN, so the index
+// only stores the file name after IMG_BASE (the client adds the base and resize params).
+import { cmp } from './identity.mjs';
+
+export const GALLERY_URL = 'https://riftbound.leagueoflegends.com/en-us/card-gallery/';
+export const IMG_BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
+
+/** @typedef {{ name: string, subtitle: string|null, type: string, orientation: string, code: string, img: string }} GalleryCard */
+/** @typedef {{ img: string, land?: true }} CardArt */
+
+/** @param {string} html @returns {GalleryCard[]} */
+export function parseGallery(html) {
+  const m = html.match(/<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/);
+  if (!m) return [];
+  let items = null;
+  const find = (o) => {
+    if (items || !o || typeof o !== 'object') return;
+    if (o.cards && Array.isArray(o.cards.items)) { items = o.cards.items; return; }
+    for (const v of Array.isArray(o) ? o : Object.values(o)) find(v);
+  };
+  find(JSON.parse(m[1]));
+  if (!items) return [];
+  const out = [];
+  for (const it of items) {
+    const url = it?.cardImage?.url;
+    if (!it?.name || typeof url !== 'string' || !url.startsWith(IMG_BASE)) continue;
+    out.push({
+      name: it.name,
+      subtitle: it.subtitle ?? null,
+      type: it.cardType?.type?.[0]?.id ?? 'unknown',
+      orientation: it.orientation ?? 'portrait',
+      code: it.publicCode ?? it.id ?? '',
+      img: url.slice(IMG_BASE.length).split('?')[0],
+    });
+  }
+  return out;
+}
+
+/** Case-, quote- and apostrophe-insensitive key ("Hunter's Circle" = "Hunters’ Circle"). */
+const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/['’‘`]/g, '').replace(/\s+/g, ' ').trim();
+
+/** Base printing ("SFD-185/221") before alt art ("146a"), signatures ("309*") and overnumbered prints. */
+const printRank = (code) => {
+  const m = code.match(/^[A-Z]+-(\d+)\/(\d+)$/);
+  return m && Number(m[1]) <= Number(m[2]) ? 0 : 1;
+};
+
+/** @param {GalleryCard[]} cards @returns {Record<string, CardArt>} */
+export function buildCardIndex(cards) {
+  const best = new Map();
+  const offer = (key, c) => {
+    const cur = best.get(key);
+    if (!cur || printRank(c.code) - printRank(cur.code) < 0 || (printRank(c.code) === printRank(cur.code) && cmp(c.code, cur.code) < 0)) {
+      best.set(key, c);
+    }
+  };
+  for (const c of cards) {
+    if (c.type === 'legend') offer(`legend:${norm(c.name)}`, c);
+    else if (c.subtitle) {
+      offer(norm(`${c.name}, ${c.subtitle}`), c);
+      // signature spells/gear carry their champion as subtitle but decklists name them bare
+      if (c.type !== 'unit') offer(norm(c.name), c);
+    } else offer(norm(c.name), c);
+  }
+  const index = {};
+  for (const key of [...best.keys()].sort(cmp)) {
+    const c = best.get(key);
+    index[key] = c.orientation === 'landscape' ? { img: c.img, land: true } : { img: c.img };
+  }
+  return index;
+}
+
+/**
+ * @param {Record<string, CardArt>} index
+ * @param {string} name a decklist name ("Moonfall", "Vex, Cheerless", "Draven, Glorious Executioner")
+ * @param {{ legend?: boolean }} [opts] legends are matched on their title (the part after the comma)
+ * @returns {CardArt|null}
+ */
+export function lookupCard(index, name, opts = {}) {
+  if (!name) return null;
+  if (opts.legend) {
+    const title = name.includes(',') ? name.slice(name.indexOf(',') + 1) : name;
+    const hit = index[`legend:${norm(title)}`];
+    if (hit) return hit;
+  }
+  return index[norm(name)] ?? null;
+}

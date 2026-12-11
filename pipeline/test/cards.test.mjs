@@ -1,0 +1,72 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { parseGallery, buildCardIndex, lookupCard } from '../lib/cards.mjs';
+
+const BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
+const card = (name, subtitle, type, code, file, orientation = 'portrait') => ({
+  id: code.toLowerCase(), name, ...(subtitle ? { subtitle } : {}), publicCode: code, orientation,
+  cardType: { type: [{ id: type }] },
+  cardImage: { url: `${BASE}${file}?accountingTag=RB`, dimensions: { width: 744, height: 1039 } },
+});
+const gallery = (items) =>
+  `<html><script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: { page: { blades: [{ cards: { items } }] } } } })}</script></html>`;
+
+const ITEMS = [
+  card('Vex', 'Cheerless', 'unit', 'SFD-146/221', 'vexbase-744x1039.png'),
+  card('Vex', 'Cheerless', 'unit', 'SFD-146a/221', 'vexalt-744x1039.png'),
+  card('Glorious Executioner', null, 'legend', 'SFD-242/221', 'draven-over-744x1039.png'),
+  card('Glorious Executioner', null, 'legend', 'SFD-185/221', 'draven-base-744x1039.png'),
+  card('Hunters’ Circle', null, 'battlefield', 'RAD-163/167', 'circle-1039x744.png', 'landscape'),
+  card('Moonfall', null, 'spell', 'OGN-010/298', 'moonfall-744x1039.png'),
+];
+
+test('parseGallery reads every card with its image path', () => {
+  const cards = parseGallery(gallery(ITEMS));
+  assert.equal(cards.length, 6);
+  assert.deepEqual(cards[0], { name: 'Vex', subtitle: 'Cheerless', type: 'unit', orientation: 'portrait', code: 'SFD-146/221', img: 'vexbase-744x1039.png' });
+});
+
+test('parseGallery returns [] when the page has no card list', () => {
+  assert.deepEqual(parseGallery('<html>nothing</html>'), []);
+});
+
+test('the base printing wins over alt-art and overnumbered prints', () => {
+  const idx = buildCardIndex(parseGallery(gallery(ITEMS)));
+  assert.equal(lookupCard(idx, 'Vex, Cheerless').img, 'vexbase-744x1039.png');
+  assert.equal(lookupCard(idx, 'Draven, Glorious Executioner', { legend: true }).img, 'draven-base-744x1039.png');
+});
+
+test('legends match on their title; units on name + subtitle', () => {
+  const idx = buildCardIndex(parseGallery(gallery(ITEMS)));
+  assert.ok(lookupCard(idx, 'Draven, Glorious Executioner', { legend: true }));
+  assert.equal(lookupCard(idx, 'Vex, Cheerless', { legend: true }).img, 'vexbase-744x1039.png', 'falls back to the full name');
+  assert.equal(lookupCard(idx, 'Moonfall').img, 'moonfall-744x1039.png');
+});
+
+test('matching ignores case, curly quotes and apostrophe position', () => {
+  const idx = buildCardIndex(parseGallery(gallery(ITEMS)));
+  const c = lookupCard(idx, "Hunter's Circle");
+  assert.equal(c.img, 'circle-1039x744.png');
+  assert.equal(c.land, true);
+  assert.equal(lookupCard(idx, 'MOONFALL').img, 'moonfall-744x1039.png');
+});
+
+test('an unknown card gives null', () => {
+  const idx = buildCardIndex(parseGallery(gallery(ITEMS)));
+  assert.equal(lookupCard(idx, 'Not A Card'), null);
+  assert.equal(lookupCard(idx, ''), null);
+});
+
+test('the index is deterministic: keys sorted, independent of input order', () => {
+  const a = buildCardIndex(parseGallery(gallery(ITEMS)));
+  const b = buildCardIndex(parseGallery(gallery([...ITEMS].reverse())));
+  assert.equal(JSON.stringify(a), JSON.stringify(b));
+  const keys = Object.keys(a);
+  assert.deepEqual(keys, [...keys].sort());
+});
+
+test('signature spells (subtitle = champion) also match on their bare name', () => {
+  const idx = buildCardIndex(parseGallery(gallery([...ITEMS, card('Stormbringer', 'Volibear', 'spell', 'OGN-250/298', 'storm-744x1039.png')])));
+  assert.equal(lookupCard(idx, 'Stormbringer').img, 'storm-744x1039.png');
+  assert.equal(lookupCard(idx, 'Vex'), null, 'a unit is never matched without its title');
+});
