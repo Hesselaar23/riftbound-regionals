@@ -1,0 +1,12 @@
+{
+  "name": "riftbound-regionals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"pipeline/test/*.test.mjs\"",
+    "update": "node pipeline/update.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
