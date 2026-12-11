@@ -1,13 +1,50 @@
+// Shapes of the generated data (pipeline/lib/site.mjs writes them).
 export type CardLine = { n: number; name: string };
+export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo";
+export type Kind = "RC" | "RQ";
+
+export type LegendMeta = { legend: string; day1: number; day2: number; pctDay1: string; pctDay2: string };
+
+export type EventSummary = {
+  slug: string;
+  name: string;
+  kind: Kind;
+  date: string | null;
+  location: string;
+  deckCount: number;
+  rosterCount: number | null;
+  hasDecks: boolean;
+  champion: { player: string; playerSlug: string; legend: string } | null;
+  sourceUrl: string | null;
+};
+
+export type PlayerResult = {
+  eventSlug: string;
+  eventName: string;
+  date: string | null;
+  kind: Kind;
+  deckId: string;
+  placement: string;
+  tier: Tier;
+  overallRank: number | null;
+  legend: string;
+  champion: string;
+  legendInferred?: true;
+};
+
+export type PlayerSummary = { slug: string; name: string; handles: string[]; results: PlayerResult[] };
+export type SiteData = { events: EventSummary[]; players: PlayerSummary[] };
 
 export type Deck = {
   id: string;
   player: string;
+  playerSlug: string;
   legend: string;
+  legendInferred?: true;
   champion: string;
   overallRank: number | null;
   placement: string;
-  tier: "t1" | "t2" | "t4" | "t8" | "t16" | "bo";
+  tier: Tier;
   counts: { main: number; battlefields: number; sideboard: number };
   main: CardLine[];
   battlefields: CardLine[];
@@ -15,41 +52,10 @@ export type Deck = {
   sideboard: CardLine[];
 };
 
-export type LegendMeta = {
-  legend: string;
-  day1: number;
-  day2: number;
-  pctDay1: string;
-  pctDay2: string;
-};
-
-export type EventMeta = {
-  name: string;
-  slug: string;
-  kind: "championship" | "rq";
-  date: string;
-  dateRange?: string;
-  dateNote?: string;
-  location: string;
-  format?: string;
-  source: string;
-  sourceUrl: string;
-  capturedAt: string;
-  live?: boolean;
-  decksHidden?: boolean;
-  registered?: number;
-  capacity?: number;
-  stats?: {
-    publishedDecks?: number;
-    uniqueLegends?: number;
-    champion?: { player: string; legend: string } | null;
-  };
-};
-
-export type EventData = {
-  event: EventMeta;
-  players?: string[];
-  legendMeta?: LegendMeta[];
-  legendSpotlight?: { legend: string; decks: number; best: number }[];
-  decks?: Deck[];
+export type EventDetail = {
+  event: EventSummary;
+  legendMeta: LegendMeta[];
+  legendSpotlight: { legend: string; decks: number; best: number }[];
+  decks: Deck[];
+  roster: { name: string; playerSlug: string | null }[] | null;
 };

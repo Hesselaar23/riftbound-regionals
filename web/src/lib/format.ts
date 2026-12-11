@@ -1,0 +1,26 @@
+import type { Tier } from "@/types";
+
+export const shortName = (name: string) =>
+  name.replace("Regional Championship", "RC").replace("Regional Qualifier", "RQ");
+
+export const baseLegend = (s: string) => s.split(",")[0].trim();
+
+export const fmtDate = (s: string | null) => {
+  if (!s) return "Date unknown";
+  try {
+    return new Date(s).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+  } catch {
+    return s;
+  }
+};
+
+export const TIER_LABEL: Record<Tier, string> = {
+  t1: "Champion",
+  t2: "Finalist",
+  t4: "Top 4",
+  t8: "Top 8",
+  t16: "Top 16",
+  bo: "Best of",
+};
+
+export const KIND_LABEL = { RC: "Regional Championship", RQ: "Regional Qualifier" } as const;

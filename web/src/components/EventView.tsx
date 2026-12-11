@@ -1,13 +1,15 @@
-import type { EventData } from "@/types";
-import { Card, CardContent } from "@/components/ui/card";
+import { useEffect, useState } from "react";
+import type { EventDetail, EventSummary } from "@/types";
+import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
-import { baseLegend, fmtDate } from "@/lib/events";
+import { baseLegend, fmtDate, KIND_LABEL } from "@/lib/format";
+import { loadEvent } from "@/lib/data";
 import { Roster } from "./Roster";
 import { LegendMeta } from "./LegendMeta";
 import { DeckGrid } from "./DeckGrid";
 import { CalendarDays, MapPin } from "lucide-react";
 
-function Stat({ k, v, sub, highlight }: { k: string; v: React.ReactNode; sub?: string; highlight?: boolean }) {
+export function Stat({ k, v, sub, highlight }: { k: string; v: React.ReactNode; sub?: string; highlight?: boolean }) {
   return (
     <Card className={cn("gap-0 p-4", highlight && "border-[color-mix(in_oklab,var(--rb-gold)_35%,transparent)] bg-[color-mix(in_oklab,var(--rb-gold)_8%,transparent)]")}>
       <div className="text-[11px] uppercase tracking-wide text-muted-foreground">{k}</div>
@@ -18,71 +20,78 @@ function Stat({ k, v, sub, highlight }: { k: string; v: React.ReactNode; sub?: s
   );
 }
 
-export function EventView({ data }: { data: EventData }) {
-  const e = data.event;
-  const isRoster = !!data.players;
-  const champ = e.stats?.champion;
+export function Pill({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <span className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-xs text-muted-foreground">
+      {icon}{children}
+    </span>
+  );
+}
+
+function ChampionValue({ e }: { e: EventSummary }) {
+  return <>{e.champion ? e.champion.player : "—"}</>;
+}
+
+export function EventView({ summary: e }: { summary: EventSummary }) {
+  const [detail, setDetail] = useState<EventDetail | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => {
+    let live = true;
+    loadEvent(e.slug).then((d) => live && setDetail(d), (err: Error) => live && setError(err.message));
+    return () => { live = false; };
+  }, [e.slug]);
 
   return (
     <div className="space-y-8">
       <header>
-        <div className="text-xs font-bold uppercase tracking-[0.2em] rb-gold">
-          {e.kind === "championship" ? "Regional Championship" : "Regional Qualifier"}
-        </div>
+        <div className="text-xs font-bold uppercase tracking-[0.2em] rb-gold">{KIND_LABEL[e.kind]}</div>
         <h1 className="mt-2 text-3xl sm:text-4xl font-extrabold leading-none rb-title">{e.name}</h1>
-        {e.format && <p className="mt-2 text-sm text-muted-foreground">{e.format}</p>}
-
         <div className="mt-4 flex flex-wrap items-center gap-2">
-          {e.live && (
-            <span className="inline-flex items-center gap-2 rounded-full border border-[rgba(255,107,122,.4)] px-3 py-1 text-xs text-[#ff6b7a]">
-              <span className="live-dot size-1.5 rounded-full bg-[#ff6b7a]" /> Live now
-            </span>
-          )}
-          <Pill icon={<CalendarDays className="size-3.5" />}>{e.dateRange || fmtDate(e.date)}</Pill>
-          <Pill icon={<MapPin className="size-3.5" />}>{e.location}</Pill>
+          <Pill icon={<CalendarDays className="size-3.5" />}>{fmtDate(e.date)}</Pill>
+          {e.location && <Pill icon={<MapPin className="size-3.5" />}>{e.location}</Pill>}
         </div>
 
         <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
-          {isRoster ? (
+          {e.hasDecks ? (
             <>
-              <Stat k="Enrolled players" v={e.registered ?? data.players!.length} sub={`/ ${e.capacity ?? ""}`} highlight />
-              <Stat k="Status" v={e.live ? "In progress" : "Complete"} />
-              <Stat k="Decklists" v="Hidden" />
-              <Stat k="Format" v="Best of 3" />
+              <Stat k="Champion" v={<ChampionValue e={e} />} highlight />
+              <Stat k="Winning legend" v={e.champion?.legend ? baseLegend(e.champion.legend) : "—"} />
+              <Stat k="Published decks" v={e.deckCount} />
+              <Stat k={e.rosterCount != null ? "Players enrolled" : "Legends in top decks"}
+                v={e.rosterCount ?? (detail ? detail.legendSpotlight.length : "…")} />
             </>
           ) : (
             <>
-              <Stat k="Champion" v={champ ? champ.player : "—"} highlight />
-              <Stat k="Winning legend" v={champ ? baseLegend(champ.legend) : "—"} />
-              <Stat k="Published decks" v={data.decks!.length} />
-              <Stat k="Legends in field" v={`${e.stats?.uniqueLegends ?? 0}+`} />
+              <Stat k="Players enrolled" v={e.rosterCount ?? "—"} highlight />
+              <Stat k="Decklists" v="Not yet published" />
             </>
           )}
         </div>
       </header>
 
-      {isRoster ? (
-        <Roster data={data} />
-      ) : (
+      {error && <Card className="p-5 text-sm text-destructive">Couldn't load this event's details: {error}</Card>}
+      {!detail && !error && (
+        <div className="space-y-3" aria-busy="true">
+          <Card className="h-40 animate-pulse bg-muted/40" />
+          <Card className="h-64 animate-pulse bg-muted/40" />
+        </div>
+      )}
+      {detail && (
         <>
-          {data.legendMeta && <LegendMeta legendMeta={data.legendMeta} />}
-          {data.decks && <DeckGrid decks={data.decks} event={e} />}
+          {detail.legendMeta.length > 0 && <LegendMeta legendMeta={detail.legendMeta} />}
+          {detail.decks.length > 0 && <DeckGrid decks={detail.decks} event={e} />}
+          {detail.roster && <Roster detail={detail} />}
         </>
       )}
 
-      <CardContent className="px-0 text-xs text-muted-foreground">
-        Source:{" "}
-        <a className="underline hover:text-foreground" href={e.sourceUrl} target="_blank" rel="noopener">{e.source}</a>{" "}
-        · captured {new Date(e.capturedAt).toLocaleString()}
-      </CardContent>
+      {e.sourceUrl && (
+        <p className="text-xs text-muted-foreground">
+          Source:{" "}
+          <a className="underline hover:text-foreground" href={e.sourceUrl} target="_blank" rel="noopener">
+            Riot Organized Play: Top Decks article
+          </a>
+        </p>
+      )}
     </div>
-  );
-}
-
-function Pill({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
-  return (
-    <span className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3 py-1 text-xs text-muted-foreground">
-      {icon}{children}
-    </span>
   );
 }

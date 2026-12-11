@@ -1,7 +1,8 @@
-import type { CardLine, Deck, EventMeta } from "@/types";
+import type { CardLine, Deck, EventSummary } from "@/types";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { TierBadge } from "./TierBadge";
+import { InferredMark, splitLegend } from "./LegendName";
 
 function CardColumn({ title, cards }: { title: string; cards: CardLine[] }) {
   if (!cards?.length) return null;
@@ -26,22 +27,24 @@ function CardColumn({ title, cards }: { title: string; cards: CardLine[] }) {
 
 export function DeckDialog({ deck, event, open, onOpenChange }: {
   deck: Deck | null;
-  event: EventMeta;
+  event: EventSummary;
   open: boolean;
   onOpenChange: (v: boolean) => void;
 }) {
   if (!deck) return null;
-  const [legendName, ...rest] = deck.legend.split(",");
-  const legendSub = rest.join(",").trim();
+  const { name: legendName, sub: legendSub } = splitLegend(deck.legend);
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-[720px] p-0 gap-0">
         <DialogHeader className="p-5 border-b space-y-0 flex-row items-start gap-4">
           <div className="flex-1">
             <TierBadge tier={deck.tier} className="mb-2">{deck.placement}</TierBadge>
-            <DialogTitle className="text-xl">{legendName}</DialogTitle>
+            <DialogTitle className="text-xl">
+              {legendName || <span className="italic text-muted-foreground">Legend not listed</span>}
+              {deck.legendInferred && <InferredMark />}
+            </DialogTitle>
             <p className="text-sm text-muted-foreground">
-              {legendSub}{deck.champion ? ` · ${deck.champion}` : ""}
+              {[legendSub, deck.champion && `Champion: ${deck.champion}`].filter(Boolean).join(" · ")}
             </p>
           </div>
           <div className="text-right pr-6">
@@ -60,10 +63,15 @@ export function DeckDialog({ deck, event, open, onOpenChange }: {
               </div>
             </div>
             <p className="mt-5 text-[11px] text-muted-foreground">
-              {event.name} · from{" "}
-              <a className="underline hover:text-foreground" href={event.sourceUrl} target="_blank" rel="noopener">
-                {event.source}
-              </a>
+              {event.name}
+              {event.sourceUrl && (
+                <>
+                  {" "}· from{" "}
+                  <a className="underline hover:text-foreground" href={event.sourceUrl} target="_blank" rel="noopener">
+                    Riot's Top Decks article
+                  </a>
+                </>
+              )}
             </p>
           </div>
         </ScrollArea>

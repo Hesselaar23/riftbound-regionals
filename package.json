@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test \"pipeline/test/*.test.mjs\"",
+    "test": "node --test \"pipeline/test/*.test.mjs\" \"web/src/lib/*.test.ts\"",
     "update": "node pipeline/update.mjs"
   },
   "devDependencies": {

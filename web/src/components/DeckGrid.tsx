@@ -1,17 +1,17 @@
 import { useMemo, useState } from "react";
-import type { Deck, EventMeta } from "@/types";
+import type { Deck, EventSummary } from "@/types";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { baseLegend } from "@/lib/events";
+import { baseLegend } from "@/lib/format";
+import { InferredMark, splitLegend } from "./LegendName";
 import { TierBadge } from "./TierBadge";
 import { DeckDialog } from "./DeckDialog";
 import { Search } from "lucide-react";
 
 function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
-  const [legendName, ...rest] = deck.legend.split(",");
-  const legendSub = rest.join(",").trim();
+  const { name: legendName, sub: legendSub } = splitLegend(deck.legend);
   return (
     <Card
       onClick={onClick}
@@ -23,7 +23,10 @@ function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
       <div className="text-xs font-bold text-muted-foreground">
         {deck.overallRank ? `#${deck.overallRank} overall` : "Notable deck"}
       </div>
-      <div className="mt-1 pr-14 text-lg font-extrabold leading-tight">{legendName}</div>
+      <div className="mt-1 pr-14 text-lg font-extrabold leading-tight">
+        {legendName || <span className="italic font-semibold text-muted-foreground">Legend not listed</span>}
+        {deck.legendInferred && <InferredMark />}
+      </div>
       {legendSub && <div className="text-xs font-semibold text-muted-foreground">{legendSub}</div>}
       <div className="mt-2 text-sm font-semibold rb-teal">▸ {deck.player}</div>
       <div className="mt-2.5 flex gap-3 text-[11px] text-muted-foreground">
@@ -35,14 +38,14 @@ function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
   );
 }
 
-export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventMeta }) {
+export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventSummary }) {
   const [q, setQ] = useState("");
   const [legend, setLegend] = useState("");
   const [active, setActive] = useState<Deck | null>(null);
   const [open, setOpen] = useState(false);
 
   const legends = useMemo(
-    () => [...new Set(decks.map((d) => baseLegend(d.legend)))].sort(),
+    () => [...new Set(decks.map((d) => baseLegend(d.legend)).filter(Boolean))].sort(),
     [decks]
   );
 
