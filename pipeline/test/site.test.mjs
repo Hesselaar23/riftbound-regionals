@@ -185,3 +185,15 @@ test('fillMissingLegends: a bare name in a legend table does not compete with th
   };
   assert.equal(fillMissingLegends(arts).h.decks[0].legend, 'Diana, Scorn of the Moon');
 });
+
+test('a registry entry with no article but a roster is a roster-only event (review #1: RC before its results)', () => {
+  const reg = { entries: [...registry.entries, { slug: 'vegas-rc', name: 'North American Regional Championship', kind: 'RC', city: 'Las Vegas', location: 'LV', date: '2026-12-11', rosterEventId: '1' }] };
+  const { site, details } = buildSite({ ...input, registry: reg, rosters: { ...rosters, 'vegas-rc': { eventId: '1', players: ['Alanzq', 'Nobody'] } } });
+  const ev = site.events.find((e) => e.slug === 'vegas-rc');
+  assert.equal(ev.hasDecks, false);
+  assert.equal(ev.champion, null);
+  assert.equal(ev.sourceUrl, null);
+  assert.equal(ev.rosterCount, 2);
+  const d = details.find((x) => x.event.slug === 'vegas-rc');
+  assert.deepEqual(d.roster.map((p) => p.playerSlug), ['alanzq', null]);
+});

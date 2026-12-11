@@ -1,6 +1,15 @@
 {
  "entries": [
   {
+   "slug": "vegas-rc",
+   "name": "North American Regional Championship",
+   "kind": "RC",
+   "city": "Las Vegas",
+   "location": "Las Vegas Convention Center, NV, USA",
+   "date": "2026-12-11",
+   "rosterEventId": "117670866933751199"
+  },
+  {
    "articleSlug": "atlantas-top-decks",
    "slug": "atlanta-rq",
    "name": "Atlanta Regional Qualifier",
@@ -110,13 +119,12 @@
   },
   {
    "articleSlug": "vegas-top-decks",
-   "slug": "vegas-rc",
-   "name": "North American Regional Championship",
-   "kind": "RC",
+   "slug": "vegas-rq",
+   "name": "Las Vegas Regional Qualifier",
+   "kind": "RQ",
    "city": "Las Vegas",
-   "location": "Las Vegas Convention Center, NV, USA",
-   "date": "2026-12-11",
-   "rosterEventId": "117670866933751199"
+   "location": "Las Vegas, NV, USA",
+   "date": null
   }
  ]
 }

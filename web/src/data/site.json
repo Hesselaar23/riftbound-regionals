@@ -6,15 +6,11 @@
    "kind": "RC",
    "date": "2026-12-11",
    "location": "Las Vegas Convention Center, NV, USA",
-   "deckCount": 33,
+   "deckCount": 0,
    "rosterCount": 391,
-   "hasDecks": true,
-   "champion": {
-    "player": "SAMDSHERMAN",
-    "playerSlug": "samdsherman",
-    "legend": "Draven, Glorious Executioner"
-   },
-   "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vegas-top-decks/"
+   "hasDecks": false,
+   "champion": null,
+   "sourceUrl": null
   },
   {
    "slug": "stuttgart-rc",
@@ -177,6 +173,22 @@
    "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/"
   },
   {
+   "slug": "vegas-rq",
+   "name": "Las Vegas Regional Qualifier",
+   "kind": "RQ",
+   "date": "2026-03-04",
+   "location": "Las Vegas, NV, USA",
+   "deckCount": 33,
+   "rosterCount": null,
+   "hasDecks": true,
+   "champion": {
+    "player": "SAMDSHERMAN",
+    "playerSlug": "samdsherman",
+    "legend": "Draven, Glorious Executioner"
+   },
+   "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vegas-top-decks/"
+  },
+  {
    "slug": "bologna-rq",
    "name": "Bologna Regional Qualifier",
    "kind": "RQ",
@@ -323,11 +335,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-22",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-22",
      "placement": "Top 16",
      "tier": "t16",
      "overallRank": 11,
@@ -365,11 +377,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-24",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-24",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 8,
@@ -474,11 +486,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-32",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-32",
      "placement": "Champion",
      "tier": "t1",
      "overallRank": 1,
@@ -516,11 +528,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-30",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-30",
      "placement": "Top 4",
      "tier": "t4",
      "overallRank": 3,
@@ -1376,11 +1388,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-8",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-8",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 112,
@@ -1860,11 +1872,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-20",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-20",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 19,
@@ -1902,11 +1914,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-15",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-15",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 56,
@@ -2049,11 +2061,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-26",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-26",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 6,
@@ -2496,18 +2508,6 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-0",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 362,
-     "legend": "Garen, Might of Demacia",
-     "champion": "Garen, Commander"
-    },
-    {
      "eventSlug": "sydney-rq",
      "eventName": "Sydney Regional Qualifier",
      "date": "2026-05-21",
@@ -2516,6 +2516,18 @@
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 288,
+     "legend": "Garen, Might of Demacia",
+     "champion": "Garen, Commander"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-0",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 362,
      "legend": "Garen, Might of Demacia",
      "champion": "Garen, Commander"
     }
@@ -2637,11 +2649,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-9",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-9",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 87,
@@ -2880,11 +2892,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-18",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-18",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 36,
@@ -3094,11 +3106,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-14",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-14",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 63,
@@ -3255,11 +3267,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-5",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-5",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 178,
@@ -3697,11 +3709,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-11",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-11",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 70,
@@ -4362,11 +4374,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-12",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-12",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 69,
@@ -4467,11 +4479,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-10",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-10",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 77,
@@ -4626,11 +4638,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-3",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-3",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 263,
@@ -4870,18 +4882,6 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-16",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 54,
-     "legend": "Ornn, Fire Below the Mountain",
-     "champion": "Ornn, Forge God"
-    },
-    {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
      "date": "2026-06-04",
@@ -4892,6 +4892,18 @@
      "overallRank": 64,
      "legend": "Teemo, Swift Scout",
      "champion": "Teemo, Strategist"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-16",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 54,
+     "legend": "Ornn, Fire Below the Mountain",
+     "champion": "Ornn, Forge God"
     }
    ]
   },
@@ -5567,24 +5579,12 @@
   },
   {
    "slug": "noveggies",
-   "name": "NoVeggies",
+   "name": "TSS NoVeggies",
    "handles": [
     "NoVeggies",
     "TSS NoVeggies"
    ],
    "results": [
-    {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-23",
-     "placement": "Top 16",
-     "tier": "t16",
-     "overallRank": 9,
-     "legend": "Sivir, Battle Mistress",
-     "champion": "Sivir, Mercenary"
-    },
     {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
@@ -5608,6 +5608,18 @@
      "overallRank": 35,
      "legend": "Poppy, Keeper of the Hammer",
      "champion": "Poppy, Paragon"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-23",
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 9,
+     "legend": "Sivir, Battle Mistress",
+     "champion": "Sivir, Mercenary"
     },
     {
      "eventSlug": "houston-rq",
@@ -5884,18 +5896,6 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-28",
-     "placement": "Top 8",
-     "tier": "t8",
-     "overallRank": 5,
-     "legend": "Draven, Glorious Executioner",
-     "champion": "Draven, Vanquisher"
-    },
-    {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
      "date": "2026-06-24",
@@ -5968,6 +5968,18 @@
      "champion": "Annie, Stubborn"
     },
     {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-28",
+     "placement": "Top 8",
+     "tier": "t8",
+     "overallRank": 5,
+     "legend": "Draven, Glorious Executioner",
+     "champion": "Draven, Vanquisher"
+    },
+    {
      "eventSlug": "bologna-rq",
      "eventName": "Bologna Regional Qualifier",
      "date": "2026-02-25",
@@ -5989,11 +6001,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-2",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-2",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 268,
@@ -6461,18 +6473,6 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-21",
-     "placement": "Top 16",
-     "tier": "t16",
-     "overallRank": 13,
-     "legend": "Azir, Emperor of the Sands",
-     "champion": "Azir, Sovereign"
-    },
-    {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
      "date": "2026-06-04",
@@ -6493,6 +6493,18 @@
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 27,
+     "legend": "Azir, Emperor of the Sands",
+     "champion": "Azir, Sovereign"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-21",
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 13,
      "legend": "Azir, Emperor of the Sands",
      "champion": "Azir, Sovereign"
     },
@@ -6615,11 +6627,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-4",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-4",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 218,
@@ -6672,24 +6684,12 @@
   },
   {
    "slug": "samdsherman",
-   "name": "SAMDSHERMAN",
+   "name": "samdsherman",
    "handles": [
     "SAMDSHERMAN",
     "samdsherman"
    ],
    "results": [
-    {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-27",
-     "placement": "Champion",
-     "tier": "t1",
-     "overallRank": 1,
-     "legend": "Draven, Glorious Executioner",
-     "champion": "Draven, Vanquisher"
-    },
     {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
@@ -6701,6 +6701,18 @@
      "overallRank": 2,
      "legend": "Rengar, Pridestalker",
      "champion": "Rengar, Trophy Hunter"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-27",
+     "placement": "Champion",
+     "tier": "t1",
+     "overallRank": 1,
+     "legend": "Draven, Glorious Executioner",
+     "champion": "Draven, Vanquisher"
     }
    ]
   },
@@ -6946,11 +6958,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-29",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-29",
      "placement": "Top 4",
      "tier": "t4",
      "overallRank": 4,
@@ -6988,11 +7000,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-1",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-1",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 324,
@@ -7105,11 +7117,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-6",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-6",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 134,
@@ -7854,11 +7866,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-25",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-25",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 7,
@@ -8077,11 +8089,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-31",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-31",
      "placement": "Finalist",
      "tier": "t2",
      "overallRank": 2,
@@ -8173,11 +8185,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-13",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-13",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 67,
@@ -8236,11 +8248,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-7",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-7",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 117,
@@ -8251,24 +8263,12 @@
   },
   {
    "slug": "villionaire",
-   "name": "Villionaire",
+   "name": "CTCG Villionaire",
    "handles": [
     "CTCG Villionaire",
     "Villionaire"
    ],
    "results": [
-    {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-19",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 27,
-     "legend": "Master Yi, Wuju Bladesman",
-     "champion": "Master Yi, Honed"
-    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
@@ -8316,6 +8316,18 @@
      "overallRank": 40,
      "legend": "Volibear, Relentless Storm",
      "champion": "Volibear, Furious"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-19",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 27,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "Master Yi, Honed"
     }
    ]
   },
@@ -8369,11 +8381,11 @@
    ],
    "results": [
     {
-     "eventSlug": "vegas-rc",
-     "eventName": "North American Regional Championship",
-     "date": "2026-12-11",
-     "kind": "RC",
-     "deckId": "vegas-rc-17",
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-17",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 49,

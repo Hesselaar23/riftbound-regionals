@@ -64,9 +64,11 @@ export async function runUpdate(deps) {
     const parsed = parseArticleTables(page.tables);
     const hash = contentHash(parsed);
     const meta = { articleSlug: slug, url, hash, title: page.title, lead: page.lead, published: page.published };
-    if (!parsed.decks.length) {
+    // Every results article so far has a legend table and decks; missing either means the layout changed.
+    if (!parsed.decks.length || !parsed.legendMeta.length) {
       result.unparseable.push(slug);
-      log(`unparseable: ${slug} — ${existing?.status === 'ok' ? 'keeping the cached version' : 'no decks found'}`);
+      const why = !parsed.decks.length ? 'no decks found' : 'no legend table found';
+      log(`unparseable: ${slug} (${why})${existing?.status === 'ok' ? ' — keeping the cached version' : ''}`);
       if (!existing || (existing.status !== 'ok' && existing.hash !== hash)) {
         writeJSON(cachePath, { ...meta, status: 'unparseable', ...parsed, capturedAt: now() });
       }

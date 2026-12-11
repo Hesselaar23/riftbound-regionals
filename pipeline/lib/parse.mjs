@@ -77,13 +77,24 @@ function parseDeckTable(table) {
   };
 }
 
-/** @param {string[][][]} tables @returns {{ legendMeta: LegendMeta[], decks: RawDeck[] }} */
+/** @param {string[][]} t */
+const isLegendTable = (t) => t.some((row) => row.filter((c) => /%\s*$/.test(c)).length >= 2);
+
+/**
+ * Each table is classified by shape, not position: a row with two or more percentage cells marks the
+ * legend table (deck tables have none); everything else is tried as a deck. A missing legend table
+ * therefore never eats a deck.
+ * @param {string[][][]} tables @returns {{ legendMeta: LegendMeta[], decks: RawDeck[] }}
+ */
 export function parseArticleTables(tables) {
-  if (!tables.length) return { legendMeta: [], decks: [] };
-  const legendMeta = parseLegendTable(tables[0]);
+  let legendMeta = [];
   const seen = new Set();
   const decks = [];
-  for (const t of tables.slice(1)) {
+  for (const t of tables) {
+    if (isLegendTable(t)) {
+      if (!legendMeta.length) legendMeta = parseLegendTable(t);
+      continue;
+    }
     const d = parseDeckTable(t);
     if (!d) continue;
     const k = `${d.player}|${d.legend}|${d.champion}`;

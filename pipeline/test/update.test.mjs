@@ -184,3 +184,13 @@ test('stale event detail files are removed', async () => {
   await runUpdate(deps(dirs));
   assert.deepEqual(readdirSync(join(dirs.outDir, 'public', 'data', 'events')).sort(), ['lille-rq.json', 'vancouver-rq.json']);
 });
+
+test('an article that lost its legend table is unparseable and keeps the good cache (review #2)', async () => {
+  const dirs = setup();
+  await runUpdate(deps(dirs));
+  const good = readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8');
+  const noLegend = { ...pages, 'https://playriftbound.com/en-us/news/organizedplay/vancouvers-top-decks/': { title: 'Vancouver’s Top Decks', lead: '', published: null, tables: [deckTable('Alanzq', 1), deckTable('Bob', 5)] } };
+  const r = await runUpdate(deps(dirs, { scrapeArticle: async (url) => structuredClone(noLegend[url]) }));
+  assert.deepEqual(r.unparseable, ['vancouvers-top-decks']);
+  assert.equal(readFileSync(join(dirs.dataDir, 'articles', 'vancouvers-top-decks.json'), 'utf8'), good);
+});

@@ -8,7 +8,7 @@ export const baseLegend = (s: string) => s.split(",")[0].trim();
 export const fmtDate = (s: string | null) => {
   if (!s) return "Date unknown";
   try {
-    return new Date(s).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+    return new Date(s).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
   } catch {
     return s;
   }

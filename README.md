@@ -67,7 +67,10 @@ when exactly one known legend matches that champion, and the site marks it "from
 
 **RC rosters.** The full player list of an RC is only on its event page. Add the event's id as
 `"rosterEventId"` to its registry entry and the next run fetches the roster once into
-`data/rosters/<event>.json`.
+`data/rosters/<event>.json`. An event whose results aren't published yet (like the NA Regional
+Championship, `vegas-rc`) is an entry with no `articleSlug`; it shows its roster only. When Riot
+publishes its results article, the updater registers that article as a new entry: move its
+`articleSlug` onto the existing entry and delete the new one, so the roster and the decks share one page.
 
 ## Local commands
 

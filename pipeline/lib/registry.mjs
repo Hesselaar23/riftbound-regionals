@@ -2,7 +2,7 @@
 // has written or edited are never overwritten; unknown articles get a derived entry.
 import { slugify, cmp } from './identity.mjs';
 
-/** @typedef {{ articleSlug: string, slug: string, name: string, kind: 'RC'|'RQ', city: string,
+/** @typedef {{ articleSlug?: string, slug: string, name: string, kind: 'RC'|'RQ', city: string,
  *   location: string, date: string|null, rosterEventId?: string }} RegistryEntry */
 /** @typedef {{ entries: RegistryEntry[] }} Registry */
 
@@ -46,6 +46,6 @@ export function upsertFromArticle(reg, a) {
     location: city,
     date: a.published,
   };
-  const entries = [...reg.entries, added].sort((x, y) => cmp(x.articleSlug, y.articleSlug));
+  const entries = [...reg.entries, added].sort((x, y) => cmp(x.articleSlug ?? '', y.articleSlug ?? '') || cmp(x.slug, y.slug));
   return { registry: { ...reg, entries }, added };
 }

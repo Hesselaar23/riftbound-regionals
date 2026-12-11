@@ -92,7 +92,7 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes }) {
 
   // 1. events with their decks (article order gives stable deck ids)
   const events = [];
-  for (const entry of [...registry.entries].sort((a, b) => cmp(a.articleSlug, b.articleSlug))) {
+  for (const entry of [...registry.entries].sort((a, b) => cmp(a.articleSlug ?? '', b.articleSlug ?? '') || cmp(a.slug, b.slug))) {
     const art = filled[entry.articleSlug];
     const okArt = art && art.status === 'ok' ? art : null;
     const roster = rosters[entry.slug] ?? null;

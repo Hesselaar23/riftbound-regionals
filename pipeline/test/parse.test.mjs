@@ -97,3 +97,20 @@ test('Hartford head: rank and overall on one line', () => {
   assert.equal(out.decks[0].player, 'ghost of fyrat');
   assert.equal(out.decks[0].overallRank, 406);
 });
+
+// Final review #2: the legend table is found by shape, not position, so a missing legend table never eats a deck.
+const LEGEND_T = [['Legend', '# Day 1', '# Day 2', '% Day 1', '% Day 2'], ['Diana', '10', '2', '5%', '6%']];
+const deckT = (p) => [[`${p}\nOverall Ranking: #1`], ['Legend:\nDiana, Scorn of the Moon\nChampion:\nDiana, Bladed\nMain Deck:\n3 Moonfall', 'Battlefields:\n1 Star Spring']];
+
+test('with no legend table, the first deck table is still a deck and legendMeta is empty', () => {
+  const r = parseArticleTables([deckT('A'), deckT('B')]);
+  assert.deepEqual(r.decks.map((d) => d.player), ['A', 'B']);
+  assert.deepEqual(r.legendMeta, []);
+});
+
+test('a legend table that is not first is still found, and no deck is lost', () => {
+  const r = parseArticleTables([deckT('A'), LEGEND_T, deckT('B')]);
+  assert.deepEqual(r.decks.map((d) => d.player), ['A', 'B']);
+  assert.equal(r.legendMeta.length, 1);
+  assert.equal(r.legendMeta[0].legend, 'Diana');
+});
