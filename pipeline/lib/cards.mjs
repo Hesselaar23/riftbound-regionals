@@ -79,9 +79,28 @@ export function buildCardIndex(cards) {
 export function lookupCard(index, name, opts = {}) {
   if (!name) return null;
   if (opts.legend) {
-    const title = name.includes(',') ? name.slice(name.indexOf(',') + 1) : name;
-    const hit = index[`legend:${norm(title)}`];
+    const title = legendTitle(name);
+    const hit = index[`legend:${norm(title)}`] ?? index[`legend:${norm(dropThe(title))}`];
     if (hit) return hit;
   }
   return index[norm(name)] ?? null;
+}
+
+const legendTitle = (name) => (name.includes(',') ? name.slice(name.indexOf(',') + 1) : name);
+const dropThe = (title) => title.replace(/^\s*the\s+/i, '');
+
+/**
+ * The official spelling of a legend whose title an article prefixed with a stray "the"
+ * ("Ornn, the Fire Below the Mountain" -> "Ornn, Fire Below the Mountain"); any other name is returned as is.
+ * @param {Record<string, CardArt>|undefined} index
+ * @param {string} name
+ * @returns {string}
+ */
+export function canonicalLegend(index, name) {
+  if (!index || !name || !name.includes(',')) return name;
+  const title = legendTitle(name);
+  if (index[`legend:${norm(title)}`]) return name;
+  const fixed = dropThe(title);
+  if (fixed === title || !index[`legend:${norm(fixed)}`]) return name;
+  return `${name.slice(0, name.indexOf(','))}, ${fixed.trim()}`;
 }

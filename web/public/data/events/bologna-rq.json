@@ -5258,7 +5258,7 @@
   },
   {
    "player": "Ghostfunk",
-   "legend": "Ornn, the Fire Below the Mountain",
+   "legend": "Ornn, Fire Below the Mountain",
    "champion": "Ornn, Forge God",
    "overallRank": 490,
    "main": [
@@ -5412,6 +5412,7 @@
     }
    ],
    "id": "bologna-rq-0",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
    "championImg": "f33c4ea9010ea5f440d4470554845c0ecae2c893-744x1039.png",
    "playerSlug": "ghostfunk",
    "placement": "Best of",

@@ -221,3 +221,17 @@ test('without a card index the output has no art and an empty legendArt', () => 
   assert.equal('legendImg' in deck, false);
   assert.equal('img' in deck.main[0], false);
 });
+
+test('a legend misspelled with a leading "the" is shown and counted as the official legend', () => {
+  const cards = { 'legend:fire below the mountain': { img: 'ornn-legend.png' } };
+  const arts = { 'a-top-decks': article('a-top-decks', [
+    mk('A', 'Ornn, the Fire Below the Mountain', 'Ornn, Forge God', 1),
+    mk('B', 'Ornn, Fire Below the Mountain', 'Ornn, Forge God', 2),
+  ]) };
+  const { site, details } = buildSite({ ...input, articles: arts, rosters: {}, cards });
+  const decks = details.find((d) => d.event.slug === 'aaa-rq').decks;
+  assert.deepEqual(decks.map((d) => d.legend), ['Ornn, Fire Below the Mountain', 'Ornn, Fire Below the Mountain']);
+  assert.deepEqual(decks.map((d) => d.legendImg), ['ornn-legend.png', 'ornn-legend.png']);
+  assert.deepEqual(site.legendArt, { 'Ornn, Fire Below the Mountain': 'ornn-legend.png' });
+  assert.equal(site.players.find((p) => p.name === 'A').results[0].legend, 'Ornn, Fire Below the Mountain');
+});

@@ -1,7 +1,7 @@
 // Turn the committed caches (registry, parsed articles, rosters, aliases) into the site's data:
 // one small bundled SiteData plus one EventDetail per event. Pure and deterministic.
 import { playerKey, assignSlugs, cmp } from './identity.mjs';
-import { lookupCard } from './cards.mjs';
+import { lookupCard, canonicalLegend } from './cards.mjs';
 
 /** @param {number|null} rank @returns {{ label: string, tier: 't1'|'t2'|'t4'|'t8'|'t16'|'bo' }} */
 export function placement(rank) {
@@ -94,7 +94,11 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes, card
     return a ? { ...l, ...a } : l;
   };
   const legendArt = {};
-  const filled = fillMissingLegends(articles);
+  // fix legend spellings first, so a misspelled legend counts with the real one (also when inferring legends)
+  const spelled = Object.fromEntries(Object.entries(articles).map(([k, a]) => [k, a?.decks
+    ? { ...a, decks: a.decks.map((d) => (d.legend ? { ...d, legend: canonicalLegend(cards, d.legend) } : d)) }
+    : a]));
+  const filled = fillMissingLegends(spelled);
   const keyOf = (handle) => playerKey(handle, prefixes, aliases);
 
   // 1. events with their decks (article order gives stable deck ids)

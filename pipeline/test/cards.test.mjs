@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseGallery, buildCardIndex, lookupCard } from '../lib/cards.mjs';
+import { parseGallery, buildCardIndex, lookupCard, canonicalLegend } from '../lib/cards.mjs';
 
 const BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
 const card = (name, subtitle, type, code, file, orientation = 'portrait') => ({
@@ -69,4 +69,14 @@ test('signature spells (subtitle = champion) also match on their bare name', () 
   const idx = buildCardIndex(parseGallery(gallery([...ITEMS, card('Stormbringer', 'Volibear', 'spell', 'OGN-250/298', 'storm-744x1039.png')])));
   assert.equal(lookupCard(idx, 'Stormbringer').img, 'storm-744x1039.png');
   assert.equal(lookupCard(idx, 'Vex'), null, 'a unit is never matched without its title');
+});
+
+test('a legend title with a stray leading "the" resolves to the official spelling', () => {
+  const idx = buildCardIndex(parseGallery(gallery(ITEMS)));
+  assert.equal(lookupCard(idx, 'Draven, the Glorious Executioner', { legend: true }).img, 'draven-base-744x1039.png');
+  assert.equal(canonicalLegend(idx, 'Draven, the Glorious Executioner'), 'Draven, Glorious Executioner');
+  assert.equal(canonicalLegend(idx, 'Draven, Glorious Executioner'), 'Draven, Glorious Executioner');
+  assert.equal(canonicalLegend(idx, 'Zed, the Unknown'), 'Zed, the Unknown', 'unknown legends keep their spelling');
+  assert.equal(canonicalLegend(undefined, 'Draven, the Glorious Executioner'), 'Draven, the Glorious Executioner');
+  assert.equal(canonicalLegend(idx, ''), '');
 });
