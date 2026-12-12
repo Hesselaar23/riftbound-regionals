@@ -286,27 +286,6 @@
    ]
   },
   {
-   "slug": "acad-frodan",
-   "name": "ACAD Frodan",
-   "handles": [
-    "ACAD Frodan"
-   ],
-   "results": [
-    {
-     "eventSlug": "singapore-rq",
-     "eventName": "Singapore Regional Qualifier",
-     "date": "2026-09-09",
-     "kind": "RQ",
-     "deckId": "singapore-rq-8",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 305,
-     "legend": "Zed, Master of Shadows",
-     "champion": "Zed, Without a Sound"
-    }
-   ]
-  },
-  {
    "slug": "afrozial",
    "name": "Afrozial",
    "handles": [
@@ -3085,11 +3064,24 @@
   },
   {
    "slug": "frodan",
-   "name": "Frodan",
+   "name": "ACAD Frodan",
    "handles": [
+    "ACAD Frodan",
     "Frodan"
    ],
    "results": [
+    {
+     "eventSlug": "singapore-rq",
+     "eventName": "Singapore Regional Qualifier",
+     "date": "2026-09-09",
+     "kind": "RQ",
+     "deckId": "singapore-rq-8",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 305,
+     "legend": "Zed, Master of Shadows",
+     "champion": "Zed, Without a Sound"
+    },
     {
      "eventSlug": "houston-rq",
      "eventName": "Houston Regional Qualifier",
