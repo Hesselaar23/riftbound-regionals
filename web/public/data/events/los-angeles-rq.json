@@ -10,7 +10,7 @@
   "hasDecks": true,
   "champion": {
    "player": "DSG Prismaticism",
-   "playerSlug": "dsg-prismaticism",
+   "playerSlug": "prismaticismism",
    "legend": "Rengar, Pridestalker"
   },
   "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/los-angeles-top-decks/"
@@ -657,7 +657,7 @@
    "id": "los-angeles-rq-32",
    "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
    "championImg": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-   "playerSlug": "dsg-prismaticism",
+   "playerSlug": "prismaticismism",
    "placement": "Champion",
    "tier": "t1",
    "counts": {
@@ -1176,7 +1176,7 @@
    "id": "los-angeles-rq-35",
    "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
    "championImg": "088970936fc800bd2c4b36636734e16c83e1c8f9-744x1039.png",
-   "playerSlug": "nrw-rocklho",
+   "playerSlug": "rocklho",
    "placement": "Top 4",
    "tier": "t4",
    "counts": {
@@ -2244,7 +2244,7 @@
    "id": "los-angeles-rq-26",
    "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
    "championImg": "2f27c99f3df2940940dddd65105e5e42bbeeab3d-744x1039.png",
-   "playerSlug": "dsg-awesumrosum",
+   "playerSlug": "awesumrosum",
    "placement": "Top 16",
    "tier": "t16",
    "counts": {
@@ -6494,7 +6494,7 @@
    "id": "los-angeles-rq-2",
    "legendImg": "2e9e60b3f161b41219c40ef0426049634fb7ba1a-744x1039.png",
    "championImg": "7d794234d8efef9ad647046d1e2cd3736441899f-744x1039.png",
-   "playerSlug": "dsg-alanzq",
+   "playerSlug": "alanzq",
    "placement": "Best of",
    "tier": "bo",
    "counts": {

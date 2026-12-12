@@ -39,7 +39,7 @@
    "hasDecks": true,
    "champion": {
     "player": "DSG Prismaticism",
-    "playerSlug": "dsg-prismaticism",
+    "playerSlug": "prismaticismism",
     "legend": "Rengar, Pridestalker"
    },
    "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/los-angeles-top-decks/"
@@ -199,7 +199,7 @@
    "hasDecks": true,
    "champion": {
     "player": "Alanzq1",
-    "playerSlug": "alanzq1",
+    "playerSlug": "alanzq",
     "legend": "Ezreal, Prodigal Explorer"
    },
    "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/the-best-decks-out-of-bologna/"
@@ -350,11 +350,50 @@
   },
   {
    "slug": "alanzq",
-   "name": "Alanzq",
+   "name": "DSG Alanzq",
    "handles": [
-    "Alanzq"
+    "Alanzq",
+    "Alanzq1",
+    "CTG Alanzq",
+    "DSG Alanzq"
    ],
    "results": [
+    {
+     "eventSlug": "los-angeles-rq",
+     "eventName": "Los Angeles Regional Qualifier",
+     "date": "2026-09-30",
+     "kind": "RQ",
+     "deckId": "los-angeles-rq-2",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 480,
+     "legend": "Mel, Soul's Reflection",
+     "champion": "Mel, Newly Awakened"
+    },
+    {
+     "eventSlug": "singapore-rq",
+     "eventName": "Singapore Regional Qualifier",
+     "date": "2026-09-09",
+     "kind": "RQ",
+     "deckId": "singapore-rq-22",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 25,
+     "legend": "Mel, Soul's Reflection",
+     "champion": "Mel, Defiant Soul"
+    },
+    {
+     "eventSlug": "barcelona-rq",
+     "eventName": "Barcelona Regional Qualifier",
+     "date": "2026-08-26",
+     "kind": "RQ",
+     "deckId": "barcelona-rq-25",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 19,
+     "legend": "Mel, Soul's Reflection",
+     "champion": "Mel, Defiant Soul"
+    },
     {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
@@ -366,16 +405,31 @@
      "overallRank": 1,
      "legend": "Diana, Scorn of the Moon",
      "champion": "Diana, Lunari"
-    }
-   ]
-  },
-  {
-   "slug": "alanzq1",
-   "name": "Alanzq1",
-   "handles": [
-    "Alanzq1"
-   ],
-   "results": [
+    },
+    {
+     "eventSlug": "sydney-rq",
+     "eventName": "Sydney Regional Qualifier",
+     "date": "2026-05-21",
+     "kind": "RQ",
+     "deckId": "sydney-rq-40",
+     "placement": "Top 8",
+     "tier": "t8",
+     "overallRank": 8,
+     "legend": "Diana, Scorn of the Moon",
+     "champion": "Diana, Lunari"
+    },
+    {
+     "eventSlug": "atlanta-rq",
+     "eventName": "Atlanta Regional Qualifier",
+     "date": "2026-05-01",
+     "kind": "RQ",
+     "deckId": "atlanta-rq-25",
+     "placement": "Top 4",
+     "tier": "t4",
+     "overallRank": 3,
+     "legend": "Ezreal, Prodigal Explorer",
+     "champion": "Ezreal, Prodigy"
+    },
     {
      "eventSlug": "vegas-rq",
      "eventName": "Las Vegas Regional Qualifier",
@@ -475,27 +529,6 @@
      "overallRank": 261,
      "legend": "Jhin, Virtuoso",
      "champion": "Jhin, Murderous Artist"
-    }
-   ]
-  },
-  {
-   "slug": "amdsherman",
-   "name": "AMDSHERMAN",
-   "handles": [
-    "AMDSHERMAN"
-   ],
-   "results": [
-    {
-     "eventSlug": "vegas-rq",
-     "eventName": "Las Vegas Regional Qualifier",
-     "date": "2026-03-04",
-     "kind": "RQ",
-     "deckId": "vegas-rq-32",
-     "placement": "Champion",
-     "tier": "t1",
-     "overallRank": 1,
-     "legend": "Draven, Glorious Executioner",
-     "champion": "Draven, Vanquisher"
     }
    ]
   },
@@ -730,6 +763,39 @@
      "overallRank": 60,
      "legend": "Kha'Zix, Voidreaver",
      "champion": "Kha'Zix, Mutating Horror"
+    }
+   ]
+  },
+  {
+   "slug": "awesumrosum",
+   "name": "DSG AwesumRosum",
+   "handles": [
+    "DSG AwesumRosum"
+   ],
+   "results": [
+    {
+     "eventSlug": "los-angeles-rq",
+     "eventName": "Los Angeles Regional Qualifier",
+     "date": "2026-09-30",
+     "kind": "RQ",
+     "deckId": "los-angeles-rq-26",
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 13,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "Kennen, Storm of Shuriken"
+    },
+    {
+     "eventSlug": "singapore-rq",
+     "eventName": "Singapore Regional Qualifier",
+     "date": "2026-09-09",
+     "kind": "RQ",
+     "deckId": "singapore-rq-31",
+     "placement": "Finalist",
+     "tier": "t2",
+     "overallRank": 2,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "Kennen, Storm of Shuriken"
     }
    ]
   },
@@ -1787,63 +1853,6 @@
    ]
   },
   {
-   "slug": "ctg-alanzq",
-   "name": "CTG Alanzq",
-   "handles": [
-    "CTG Alanzq"
-   ],
-   "results": [
-    {
-     "eventSlug": "singapore-rq",
-     "eventName": "Singapore Regional Qualifier",
-     "date": "2026-09-09",
-     "kind": "RQ",
-     "deckId": "singapore-rq-22",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 25,
-     "legend": "Mel, Soul's Reflection",
-     "champion": "Mel, Defiant Soul"
-    },
-    {
-     "eventSlug": "barcelona-rq",
-     "eventName": "Barcelona Regional Qualifier",
-     "date": "2026-08-26",
-     "kind": "RQ",
-     "deckId": "barcelona-rq-25",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 19,
-     "legend": "Mel, Soul's Reflection",
-     "champion": "Mel, Defiant Soul"
-    },
-    {
-     "eventSlug": "sydney-rq",
-     "eventName": "Sydney Regional Qualifier",
-     "date": "2026-05-21",
-     "kind": "RQ",
-     "deckId": "sydney-rq-40",
-     "placement": "Top 8",
-     "tier": "t8",
-     "overallRank": 8,
-     "legend": "Diana, Scorn of the Moon",
-     "champion": "Diana, Lunari"
-    },
-    {
-     "eventSlug": "atlanta-rq",
-     "eventName": "Atlanta Regional Qualifier",
-     "date": "2026-05-01",
-     "kind": "RQ",
-     "deckId": "atlanta-rq-25",
-     "placement": "Top 4",
-     "tier": "t4",
-     "overallRank": 3,
-     "legend": "Ezreal, Prodigal Explorer",
-     "champion": "Ezreal, Prodigy"
-    }
-   ]
-  },
-  {
    "slug": "cuoemrei",
    "name": "Cuoemrei",
    "handles": [
@@ -2398,105 +2407,6 @@
      "legend": "Lucian, Purifier",
      "champion": "Lucian, Merciless",
      "legendInferred": true
-    }
-   ]
-  },
-  {
-   "slug": "dsg-alanzq",
-   "name": "DSG Alanzq",
-   "handles": [
-    "DSG Alanzq"
-   ],
-   "results": [
-    {
-     "eventSlug": "los-angeles-rq",
-     "eventName": "Los Angeles Regional Qualifier",
-     "date": "2026-09-30",
-     "kind": "RQ",
-     "deckId": "los-angeles-rq-2",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 480,
-     "legend": "Mel, Soul's Reflection",
-     "champion": "Mel, Newly Awakened"
-    }
-   ]
-  },
-  {
-   "slug": "dsg-awesumrosum",
-   "name": "DSG AwesumRosum",
-   "handles": [
-    "DSG AwesumRosum"
-   ],
-   "results": [
-    {
-     "eventSlug": "los-angeles-rq",
-     "eventName": "Los Angeles Regional Qualifier",
-     "date": "2026-09-30",
-     "kind": "RQ",
-     "deckId": "los-angeles-rq-26",
-     "placement": "Top 16",
-     "tier": "t16",
-     "overallRank": 13,
-     "legend": "Kennen, Heart of the Tempest",
-     "champion": "Kennen, Storm of Shuriken"
-    },
-    {
-     "eventSlug": "singapore-rq",
-     "eventName": "Singapore Regional Qualifier",
-     "date": "2026-09-09",
-     "kind": "RQ",
-     "deckId": "singapore-rq-31",
-     "placement": "Finalist",
-     "tier": "t2",
-     "overallRank": 2,
-     "legend": "Kennen, Heart of the Tempest",
-     "champion": "Kennen, Storm of Shuriken"
-    }
-   ]
-  },
-  {
-   "slug": "dsg-prismaticism",
-   "name": "DSG Prismaticism",
-   "handles": [
-    "DSG Prismaticism"
-   ],
-   "results": [
-    {
-     "eventSlug": "los-angeles-rq",
-     "eventName": "Los Angeles Regional Qualifier",
-     "date": "2026-09-30",
-     "kind": "RQ",
-     "deckId": "los-angeles-rq-32",
-     "placement": "Champion",
-     "tier": "t1",
-     "overallRank": 1,
-     "legend": "Rengar, Pridestalker",
-     "champion": "Rengar, Trophy Hunter"
-    },
-    {
-     "eventSlug": "singapore-rq",
-     "eventName": "Singapore Regional Qualifier",
-     "date": "2026-09-09",
-     "kind": "RQ",
-     "deckId": "singapore-rq-28",
-     "placement": "Top 16",
-     "tier": "t16",
-     "overallRank": 11,
-     "legend": "Rengar, Pridestalker",
-     "champion": "Rengar, Trophy Hunter"
-    },
-    {
-     "eventSlug": "barcelona-rq",
-     "eventName": "Barcelona Regional Qualifier",
-     "date": "2026-08-26",
-     "kind": "RQ",
-     "deckId": "barcelona-rq-29",
-     "placement": "Top 8",
-     "tier": "t8",
-     "overallRank": 6,
-     "legend": "Rengar, Pridestalker",
-     "champion": "Rengar, Trophy Hunter"
     }
    ]
   },
@@ -3324,31 +3234,10 @@
    ]
   },
   {
-   "slug": "ghael-winds",
-   "name": "Ghael Winds",
-   "handles": [
-    "Ghael Winds"
-   ],
-   "results": [
-    {
-     "eventSlug": "houston-rq",
-     "eventName": "Houston Regional Qualifier",
-     "date": "2025-12-07",
-     "kind": "RQ",
-     "deckId": "houston-rq-9",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 50,
-     "legend": "Yasuo, Unforgiven",
-     "champion": "Yasuo, Remorseful",
-     "legendInferred": true
-    }
-   ]
-  },
-  {
    "slug": "ghaelwinds",
    "name": "TSS GhaelWinds",
    "handles": [
+    "Ghael Winds",
     "TSS GhaelWinds"
    ],
    "results": [
@@ -3363,6 +3252,19 @@
      "overallRank": 77,
      "legend": "Lillia, Bashful Bloom",
      "champion": "Lillia, Fae Fawn"
+    },
+    {
+     "eventSlug": "houston-rq",
+     "eventName": "Houston Regional Qualifier",
+     "date": "2025-12-07",
+     "kind": "RQ",
+     "deckId": "houston-rq-9",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 50,
+     "legend": "Yasuo, Unforgiven",
+     "champion": "Yasuo, Remorseful",
+     "legendInferred": true
     }
    ]
   },
@@ -5637,27 +5539,6 @@
    ]
   },
   {
-   "slug": "nrw-rocklho",
-   "name": "NRW Rocklho",
-   "handles": [
-    "NRW Rocklho"
-   ],
-   "results": [
-    {
-     "eventSlug": "los-angeles-rq",
-     "eventName": "Los Angeles Regional Qualifier",
-     "date": "2026-09-30",
-     "kind": "RQ",
-     "deckId": "los-angeles-rq-35",
-     "placement": "Top 4",
-     "tier": "t4",
-     "overallRank": 4,
-     "legend": "Azir, Emperor of the Sands",
-     "champion": "Azir, Sovereign"
-    }
-   ]
-  },
-  {
    "slug": "obscurity",
    "name": "Obscurity",
    "handles": [
@@ -5890,11 +5771,48 @@
   },
   {
    "slug": "prismaticismism",
-   "name": "Prismaticismism",
+   "name": "DSG Prismaticism",
    "handles": [
+    "DSG Prismaticism",
     "Prismaticismism"
    ],
    "results": [
+    {
+     "eventSlug": "los-angeles-rq",
+     "eventName": "Los Angeles Regional Qualifier",
+     "date": "2026-09-30",
+     "kind": "RQ",
+     "deckId": "los-angeles-rq-32",
+     "placement": "Champion",
+     "tier": "t1",
+     "overallRank": 1,
+     "legend": "Rengar, Pridestalker",
+     "champion": "Rengar, Trophy Hunter"
+    },
+    {
+     "eventSlug": "singapore-rq",
+     "eventName": "Singapore Regional Qualifier",
+     "date": "2026-09-09",
+     "kind": "RQ",
+     "deckId": "singapore-rq-28",
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 11,
+     "legend": "Rengar, Pridestalker",
+     "champion": "Rengar, Trophy Hunter"
+    },
+    {
+     "eventSlug": "barcelona-rq",
+     "eventName": "Barcelona Regional Qualifier",
+     "date": "2026-08-26",
+     "kind": "RQ",
+     "deckId": "barcelona-rq-29",
+     "placement": "Top 8",
+     "tier": "t8",
+     "overallRank": 6,
+     "legend": "Rengar, Pridestalker",
+     "champion": "Rengar, Trophy Hunter"
+    },
     {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
@@ -6097,27 +6015,6 @@
      "legend": "Darius, Hand of Noxus",
      "champion": "Darius, Trifarian",
      "legendInferred": true
-    }
-   ]
-  },
-  {
-   "slug": "qck-sanan",
-   "name": "QCK Sanan",
-   "handles": [
-    "QCK Sanan"
-   ],
-   "results": [
-    {
-     "eventSlug": "stuttgart-rc",
-     "eventName": "European Regional Championship",
-     "date": "2026-11-11",
-     "kind": "RC",
-     "deckId": "stuttgart-rc-4",
-     "placement": "Best of",
-     "tier": "bo",
-     "overallRank": 172,
-     "legend": "Mordekaiser, Iron Revenant",
-     "champion": "Mordekaiser, Dominating"
     }
    ]
   },
@@ -6467,11 +6364,24 @@
   },
   {
    "slug": "rocklho",
-   "name": "Rocklho",
+   "name": "NRW Rocklho",
    "handles": [
+    "NRW Rocklho",
     "Rocklho"
    ],
    "results": [
+    {
+     "eventSlug": "los-angeles-rq",
+     "eventName": "Los Angeles Regional Qualifier",
+     "date": "2026-09-30",
+     "kind": "RQ",
+     "deckId": "los-angeles-rq-35",
+     "placement": "Top 4",
+     "tier": "t4",
+     "overallRank": 4,
+     "legend": "Azir, Emperor of the Sands",
+     "champion": "Azir, Sovereign"
+    },
     {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
@@ -6686,6 +6596,7 @@
    "slug": "samdsherman",
    "name": "samdsherman",
    "handles": [
+    "AMDSHERMAN",
     "SAMDSHERMAN",
     "samdsherman"
    ],
@@ -6713,16 +6624,41 @@
      "overallRank": 1,
      "legend": "Draven, Glorious Executioner",
      "champion": "Draven, Vanquisher"
+    },
+    {
+     "eventSlug": "vegas-rq",
+     "eventName": "Las Vegas Regional Qualifier",
+     "date": "2026-03-04",
+     "kind": "RQ",
+     "deckId": "vegas-rq-32",
+     "placement": "Champion",
+     "tier": "t1",
+     "overallRank": 1,
+     "legend": "Draven, Glorious Executioner",
+     "champion": "Draven, Vanquisher"
     }
    ]
   },
   {
    "slug": "sanan",
-   "name": "Sanan",
+   "name": "QCK Sanan",
    "handles": [
+    "QCK Sanan",
     "Sanan"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-11",
+     "kind": "RC",
+     "deckId": "stuttgart-rc-4",
+     "placement": "Best of",
+     "tier": "bo",
+     "overallRank": 172,
+     "legend": "Mordekaiser, Iron Revenant",
+     "champion": "Mordekaiser, Dominating"
+    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
